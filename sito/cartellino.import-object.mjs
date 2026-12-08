@@ -113,11 +113,24 @@ const js_code = {
     'kotlin.wasm.internal.getJsFalse' : () => false,
     'kotlin.wasm.internal.kotlinUIntToJsNumberUnsafe' : (x) => x >>> 0,
     'kotlin.wasm.internal.kotlinULongToJsBigIntUnsafe' : (x) => x & 0xFFFFFFFFFFFFFFFFn,
+    'kotlin.wasm.internal.newJsArray' : () => [],
+    'kotlin.wasm.internal.jsArrayPush' : (array, element) => { array.push(element); },
     'kotlin.wasm.internal.getCachedJsObject_$external_fun' : (p0, p1) => getCachedJsObject(p0, p1),
     'kotlin.wasm.internal.utoa32_$external_fun' : (p0) => String(p0),
     'kotlin.wasm.internal.utoa64_$external_fun' : (p0) => String(p0),
     'kotlin.wasm.internal.itoa32_$external_fun' : (p0) => String(p0),
     'kotlin.wasm.internal.itoa64_$external_fun' : (p0) => String(p0),
+    'kotlin.js.jsCatch' : (f) => { 
+        let result = null;
+        try { 
+            f();
+        } catch (e) {
+           result = e;
+        }
+        return result;
+         },
+    'kotlin.js.__convertKotlinClosureToJsClosure_0' : (f, trampoline) => getCachedJsObject(f, () => trampoline(f, )),
+    'kotlin.js.jsThrow' : (e) => { throw e; },
     'kotlin.io.printlnImpl' : (message) => console.log(message),
     'kotlin.js.jsArrayGet' : (array, index) => array[index],
     'kotlin.js.jsArraySet' : (array, index, value) => { array[index] = value },
@@ -135,16 +148,14 @@ const js_code = {
     'kotlin.js.then_$external_fun' : (_this, p0) => _this.then(p0),
     'kotlin.js.__convertKotlinClosureToJsClosure_1' : (f, trampoline) => getCachedJsObject(f, (p0) => trampoline(f, p0)),
     'kotlin.js.then_$external_fun_1' : (_this, p0, p1) => _this.then(p0, p1),
+    'kotlin.js.catch_$external_fun' : (_this, p0) => _this.catch(p0),
     'kotlin.random.initialSeed' : () => ((Math.random() * Math.pow(2, 32)) | 0),
     'kotlin.wasm.internal.getJsClassName' : (jsKlass) => jsKlass.name,
     'kotlin.wasm.internal.instanceOf' : (ref, jsKlass) => ref instanceof jsKlass,
     'kotlin.wasm.internal.getConstructor' : (obj) => obj.constructor,
-    'kotlin.time.Date_$external_fun' : () => new Date(),
-    'kotlin.time.getTime_$external_fun' : (_this, ) => _this.getTime(),
     'kotlinx.coroutines.tryGetProcess' : () => (typeof(process) !== 'undefined' && typeof(process.nextTick) === 'function') ? process : null,
     'kotlinx.coroutines.tryGetWindow' : () => (typeof(window) !== 'undefined' && window != null && typeof(window.addEventListener) === 'function') ? window : null,
     'kotlinx.coroutines.nextTick_$external_fun' : (_this, p0) => _this.nextTick(p0),
-    'kotlinx.coroutines.__convertKotlinClosureToJsClosure_0' : (f, trampoline) => getCachedJsObject(f, () => trampoline(f, )),
     'kotlinx.coroutines.createScheduleMessagePoster' : (process) => () => Promise.resolve(0).then(process),
     'kotlinx.coroutines.__callJsClosure_(()->Unit)' : (f, ) => f(),
     'kotlinx.coroutines.createRescheduleMessagePoster' : (window) => () => window.postMessage('dispatchCoroutine', '*'),
@@ -181,6 +192,8 @@ const js_code = {
     'org.khronos.webgl.getParameter_$external_fun' : (_this, p0) => _this.getParameter(p0),
     'org.khronos.webgl.SAMPLES_$external_prop_getter' : (_this) => _this.SAMPLES,
     'org.khronos.webgl.Companion_$external_object_getInstance' : () => WebGLRenderingContext,
+    'org.w3c.dom.clipboard.clipboardData_$external_prop_getter' : (_this) => _this.clipboardData,
+    'org.w3c.dom.clipboard.ClipboardEvent_$external_class_instanceof' : (x) => x instanceof ClipboardEvent,
     'org.w3c.dom.css.cursor_$external_prop_setter' : (_this, v) => _this.cursor = v,
     'org.w3c.dom.css.display_$external_prop_setter' : (_this, v) => _this.display = v,
     'org.w3c.dom.css.fontSize_$external_prop_getter' : (_this) => _this.fontSize,
@@ -208,6 +221,8 @@ const js_code = {
     'org.w3c.dom.events.shiftKey_$external_prop_getter' : (_this) => _this.shiftKey,
     'org.w3c.dom.events.altKey_$external_prop_getter' : (_this) => _this.altKey,
     'org.w3c.dom.events.metaKey_$external_prop_getter' : (_this) => _this.metaKey,
+    'org.w3c.dom.events.isComposing_$external_prop_getter' : (_this) => _this.isComposing,
+    'org.w3c.dom.events.keyCode_$external_prop_getter' : (_this) => _this.keyCode,
     'org.w3c.dom.events.KeyboardEvent_$external_class_instanceof' : (x) => x instanceof KeyboardEvent,
     'org.w3c.dom.events.KeyboardEvent_$external_class_get' : () => KeyboardEvent,
     'org.w3c.dom.events.deltaX_$external_prop_getter' : (_this) => _this.deltaX,
@@ -221,7 +236,9 @@ const js_code = {
     'org.w3c.dom.events.WheelEvent_$external_class_get' : () => WheelEvent,
     'org.w3c.dom.events.addEventListener_$external_fun' : (_this, p0, p1, p2) => _this.addEventListener(p0, p1, p2),
     'org.w3c.dom.events.addEventListener_$external_fun_1' : (_this, p0, p1) => _this.addEventListener(p0, p1),
+    'org.w3c.dom.events.addEventListener_$external_fun_2' : (_this, p0, p1) => _this.addEventListener(p0, p1),
     'org.w3c.dom.events.removeEventListener_$external_fun' : (_this, p0, p1) => _this.removeEventListener(p0, p1),
+    'org.w3c.dom.events.removeEventListener_$external_fun_1' : (_this, p0, p1) => _this.removeEventListener(p0, p1),
     'org.w3c.dom.events.ctrlKey_$external_prop_getter_1' : (_this) => _this.ctrlKey,
     'org.w3c.dom.events.shiftKey_$external_prop_getter_1' : (_this) => _this.shiftKey,
     'org.w3c.dom.events.altKey_$external_prop_getter_1' : (_this) => _this.altKey,
@@ -230,12 +247,19 @@ const js_code = {
     'org.w3c.dom.events.buttons_$external_prop_getter' : (_this) => _this.buttons,
     'org.w3c.dom.events.offsetX_$external_prop_getter' : (_this) => _this.offsetX,
     'org.w3c.dom.events.offsetY_$external_prop_getter' : (_this) => _this.offsetY,
+    'org.w3c.dom.events.isComposing_$external_prop_getter_1' : (_this) => _this.isComposing,
+    'org.w3c.dom.events.InputEvent_$external_class_instanceof' : (x) => x instanceof InputEvent,
+    'org.w3c.dom.events.InputEvent_$external_class_get' : () => InputEvent,
+    'org.w3c.dom.events.data_$external_prop_getter' : (_this) => _this.data,
+    'org.w3c.dom.events.CompositionEvent_$external_class_instanceof' : (x) => x instanceof CompositionEvent,
+    'org.w3c.dom.events.CompositionEvent_$external_class_get' : () => CompositionEvent,
     'org.w3c.dom.ShadowRootInit' : (mode) => ({ mode: mode }),
     'org.w3c.dom.location_$external_prop_getter' : (_this) => _this.location,
     'org.w3c.dom.navigator_$external_prop_getter' : (_this) => _this.navigator,
     'org.w3c.dom.innerWidth_$external_prop_getter' : (_this) => _this.innerWidth,
     'org.w3c.dom.innerHeight_$external_prop_getter' : (_this) => _this.innerHeight,
     'org.w3c.dom.devicePixelRatio_$external_prop_getter' : (_this) => _this.devicePixelRatio,
+    'org.w3c.dom.open_$external_fun' : (_this, p0, p1, p2, isDefault0, isDefault1, isDefault2) => _this.open(isDefault0 ? undefined : p0, isDefault1 ? undefined : p1, isDefault2 ? undefined : p2, ),
     'org.w3c.dom.requestAnimationFrame_$external_fun' : (_this, p0) => _this.requestAnimationFrame(p0),
     'org.w3c.dom.matchMedia_$external_fun' : (_this, p0) => _this.matchMedia(p0),
     'org.w3c.dom.getComputedStyle_$external_fun' : (_this, p0, p1, isDefault0) => _this.getComputedStyle(p0, isDefault0 ? undefined : p1, ),
@@ -248,6 +272,7 @@ const js_code = {
     'org.w3c.dom.tabIndex_$external_prop_setter' : (_this, v) => _this.tabIndex = v,
     'org.w3c.dom.click_$external_fun' : (_this, ) => _this.click(),
     'org.w3c.dom.focus_$external_fun' : (_this, ) => _this.focus(),
+    'org.w3c.dom.blur_$external_fun' : (_this, ) => _this.blur(),
     'org.w3c.dom.HTMLElement_$external_class_instanceof' : (x) => x instanceof HTMLElement,
     'org.w3c.dom.HTMLElement_$external_class_get' : () => HTMLElement,
     'org.w3c.dom.readyState_$external_prop_getter' : (_this) => _this.readyState,
@@ -258,6 +283,7 @@ const js_code = {
     'org.w3c.dom.hasFocus_$external_fun' : (_this, ) => _this.hasFocus(),
     'org.w3c.dom.getElementById_$external_fun' : (_this, p0) => _this.getElementById(p0),
     'org.w3c.dom.id_$external_prop_setter' : (_this, v) => _this.id = v,
+    'org.w3c.dom.classList_$external_prop_getter' : (_this) => _this.classList,
     'org.w3c.dom.shadowRoot_$external_prop_getter' : (_this) => _this.shadowRoot,
     'org.w3c.dom.scrollTop_$external_prop_getter' : (_this) => _this.scrollTop,
     'org.w3c.dom.scrollTop_$external_prop_setter' : (_this, v) => _this.scrollTop = v,
@@ -282,6 +308,7 @@ const js_code = {
     'org.w3c.dom.removeChild_$external_fun' : (_this, p0) => _this.removeChild(p0),
     'org.w3c.dom.dropEffect_$external_prop_setter' : (_this, v) => _this.dropEffect = v,
     'org.w3c.dom.setDragImage_$external_fun' : (_this, p0, p1, p2) => _this.setDragImage(p0, p1, p2),
+    'org.w3c.dom.getData_$external_fun' : (_this, p0) => _this.getData(p0),
     'org.w3c.dom.setData_$external_fun' : (_this, p0, p1) => _this.setData(p0, p1),
     'org.w3c.dom.width_$external_prop_getter' : (_this) => _this.width,
     'org.w3c.dom.width_$external_prop_setter' : (_this, v) => _this.width = v,
@@ -302,6 +329,7 @@ const js_code = {
     'org.w3c.dom.matches_$external_prop_getter_1' : (_this) => _this.matches,
     'org.w3c.dom.MediaQueryListEvent_$external_class_instanceof' : (x) => x instanceof MediaQueryListEvent,
     'org.w3c.dom.MediaQueryListEvent_$external_class_get' : () => MediaQueryListEvent,
+    'org.w3c.dom.add_$external_fun' : (_this, p0) => _this.add(...p0),
     'org.w3c.dom.userAgent_$external_prop_getter' : (_this) => _this.userAgent,
     'org.w3c.dom.language_$external_prop_getter' : (_this) => _this.language,
     'org.w3c.dom.caches_$external_prop_getter' : (_this) => _this.caches,
@@ -443,6 +471,9 @@ const js_code = {
     'androidx.compose.ui.internal.weakMap_js_code' : () => (new WeakMap()),
     'androidx.compose.ui.internal.set_$external_fun' : (_this, p0, p1) => _this.set(p0, p1),
     'androidx.compose.ui.internal.get_$external_fun' : (_this, p0) => _this.get(p0),
+    'androidx.compose.ui.platform.createClipboardItemWithPlainText' : (text) => [new ClipboardItem({'text/plain': new Blob([text], { type: 'text/plain' })})],
+    'androidx.compose.ui.platform.emptyClipboardItems' : () => [new ClipboardItem({'text/plain': new Blob([''], { type: 'text/plain' })})],
+    'androidx.compose.ui.platform.invalidClipboardItems' : () => [],
     'androidx.compose.ui.platform.warn' : (text) => { console.warn(text) },
     'androidx.compose.ui.events.withSignal' : (signal) => ({signal: signal}),
     'androidx.compose.ui.events.withSignalAndPassive' : (signal, passive) => ({signal: signal, passive: passive}),
@@ -452,12 +483,83 @@ const js_code = {
     'androidx.compose.ui.internal.focusExt' : (element, _preventScroll) => element.focus({ preventScroll: _preventScroll }),
     'androidx.compose.ui.node.WeakRef_$external_fun' : (p0) => new WeakRef(p0),
     'androidx.compose.ui.node.deref_$external_fun' : (_this, ) => _this.deref(),
+    'androidx.compose.ui.platform.setBackingInputBox' : (container, left, top, width, height) => { 
+        container.style.setProperty("--compose-internal-web-backing-input-left", left);
+        container.style.setProperty("--compose-internal-web-backing-input-top", top);
+        container.style.setProperty("--compose-internal-web-backing-input-width", width);
+        container.style.setProperty("--compose-internal-web-backing-input-height", height)
+     },
     'androidx.compose.ui.platform.isVibrationSupported' : () => 
             typeof window !== 'undefined' &&
             window.navigator != null &&
             typeof window.navigator.vibrate === 'function'
         ,
     'androidx.compose.ui.platform.vibrate' : (pattern) => { window.navigator.vibrate(pattern) },
+    'androidx.compose.ui.platform.getSelectionRange' : (element) => {
+            var selection = window.getSelection();
+            if (selection == null) return null;
+            var root = element.getRootNode();
+            if (root == null) return null;
+
+            if (typeof selection.getComposedRanges === 'function') {
+                try {
+                    // The modern standard approach
+                    var composedRanges = selection.getComposedRanges({ shadowRoots: [root] });
+                    if (composedRanges.length > 0) {
+                        return composedRanges[0];
+                    }
+                    return null;
+                } catch (e) {
+                    // Fallback for early Safari 17 point-releases
+                    var composedRanges = selection.getComposedRanges(root);
+                    if (composedRanges.length > 0) {
+                        return composedRanges[0];
+                    }
+                    return null;
+                }
+            }
+
+            if (typeof root.getSelection === 'function') {
+                var rootSelection = root.getSelection();
+                if (rootSelection == null) return [0, 0];
+                if (rootSelection.rangeCount > 0) {
+                    return rootSelection.getRangeAt(0);
+                }
+                return null;
+            }
+
+            if (selection.rangeCount > 0) {
+                return selection.getRangeAt(0);
+            }
+            return null;
+        },
+    'androidx.compose.ui.platform.computeSelectionOffset' : (container, offset) => {          
+        // container.nodeType stands for textNodes                   
+        if (container.nodeType == 3) return offset;
+        var chars = 0;
+        var n = Math.min(offset, container.childNodes.length);
+        for (var i = 0; i < n; i++) {
+            var c = container.childNodes[i];
+            chars += (c.nodeType == 3)
+                ? c.nodeValue.length
+                : ((c.textContent && c.textContent.length) || 0);
+        }
+        return chars;
+        },
+    'androidx.compose.ui.platform.isTypedEvent' : (evt) => !evt.metaKey && !evt.ctrlKey && evt.key.charAt(0) === evt.key,
+    'androidx.compose.ui.platform.data_$external_prop_getter' : (_this) => _this.data,
+    'androidx.compose.ui.platform.inputType_$external_prop_getter' : (_this) => _this.inputType,
+    'androidx.compose.ui.platform.firstRange_$external_prop_getter' : (_this) => _this.firstRange,
+    'androidx.compose.ui.platform.firstRange_$external_prop_setter' : (_this, v) => _this.firstRange = v,
+    'androidx.compose.ui.platform.getTargetRanges_$external_fun' : (_this, ) => _this.getTargetRanges(),
+    'androidx.compose.ui.platform.startContainer_$external_prop_getter' : (_this) => _this.startContainer,
+    'androidx.compose.ui.platform.startOffset_$external_prop_getter' : (_this) => _this.startOffset,
+    'androidx.compose.ui.platform.endContainer_$external_prop_getter' : (_this) => _this.endContainer,
+    'androidx.compose.ui.platform.endOffset_$external_prop_getter' : (_this) => _this.endOffset,
+    'androidx.compose.ui.platform.activeElement_$external_prop_getter' : (_this) => _this.activeElement,
+    'androidx.compose.ui.platform.getRootNode_$external_fun' : (_this, ) => _this.getRootNode(),
+    'androidx.compose.ui.platform.setBaseAndExtent_$external_fun' : (_this, p0, p1, p2, p3) => _this.setBaseAndExtent(p0, p1, p2, p3),
+    'androidx.compose.ui.platform.getSelection_$external_fun' : (_this, ) => _this.getSelection(),
     'androidx.compose.ui.platform.getW3CClipboard' : () => window.navigator.clipboard,
     'androidx.compose.ui.platform.isSecureContext' : () => window.isSecureContext === true,
     'androidx.compose.ui.platform.isFullClipboardApiSupported' : () => Boolean(
@@ -468,8 +570,13 @@ const js_code = {
             )
         ,
     'androidx.compose.ui.platform.isFallbackWriteTextApiAvailable' : () => Boolean(window.navigator.clipboard && window.navigator.clipboard.writeText),
+    'androidx.compose.ui.platform.read_$external_fun' : (_this, ) => _this.read(),
+    'androidx.compose.ui.platform.write_$external_fun' : (_this, p0) => _this.write(p0),
+    'androidx.compose.ui.platform.writeText_$external_fun' : (_this, p0) => _this.writeText(p0),
     'androidx.compose.ui.platform.W3CTemporaryClipboard_$external_class_instanceof' : (x) => x instanceof Clipboard,
     'androidx.compose.ui.platform.W3CTemporaryClipboard_$external_class_get' : () => Clipboard,
+    'androidx.compose.ui.platform.types_$external_prop_getter' : (_this) => _this.types,
+    'androidx.compose.ui.platform.getType_$external_fun' : (_this, p0) => _this.getType(p0),
     'androidx.compose.ui.platform.isSchedulerApiSupported' : () => Boolean('scheduler' in window),
     'androidx.compose.ui.platform.schedulerPostTask' : (block) => scheduler.postTask(block, { priority: 'user-blocking',}),
     'androidx.compose.ui.platform.isIdleApiSupported' : () => Boolean('requestIdleCallback' in window),
@@ -657,6 +764,11 @@ const js_code = {
     'androidx.compose.ui.window.observe_$external_fun' : (_this, p0) => _this.observe(p0),
     'androidx.compose.ui.window.disconnect_$external_fun' : (_this, ) => _this.disconnect(),
     'androidx.compose.ui.window.isMatchMediaSupported' : () => window.matchMedia != undefined,
+    'androidx.compose.foundation.internal.isClipboardWriteSupported' : () => Boolean(window.navigator.clipboard && (window.navigator.clipboard.write || window.navigator.clipboard.writeText)),
+    'androidx.compose.foundation.internal.isClipboardReadSupported' : () => Boolean(window.navigator.clipboard && window.navigator.clipboard.read),
+    'androidx.compose.foundation.internal.getTextFromBlob' : (blob) => blob.text(),
+    'androidx.compose.foundation.internal.doesJsArrayContainValue' : (jsArray, value) => jsArray.includes(value),
+    'androidx.compose.foundation.text.EventListener' : (handler) => (event) => { handler(event) },
     'androidx.compose.foundation.gestures.legacyWheelDeltaX' : (event) => (event.wheelDeltaX == null) ? NaN : event.wheelDeltaX,
     'androidx.compose.foundation.gestures.legacyWheelDeltaY' : (event) => (event.wheelDeltaY == null) ? NaN : event.wheelDeltaY,
     'org.jetbrains.compose.resources.Locale_$external_fun' : (p0) => new Intl.Locale(p0),
@@ -690,7 +802,17 @@ const js_code = {
     'kotlinx.datetime.internal.getExceptionMessage' : (jsException) => jsException.message,
     'kotlinx.datetime.internal.getZones' : (rulesProvider) => rulesProvider.getTzdbData().zones,
     'kotlinx.datetime.internal.getLinks' : (rulesProvider) => rulesProvider.getTzdbData().links,
-    'app.cartellino.ui.performanceNow' : () => performance.now()
+    'app.cartellino.shared.jsLocaleCompare' : (a, b) => a.localeCompare(b),
+    'app.cartellino.shared.normalizeNfd' : (s) => s.normalize('NFD'),
+    'app.cartellino.ui.cercaProva' : () => { const m = /[?&]prova=([a-z0-9-]+)/.exec(location.search); return m ? m[1] : null; },
+    'app.cartellino.ui.leggi' : (key) => { try { return localStorage.getItem(key); } catch (e) { return null; } },
+    'app.cartellino.ui.scrivi' : (key, value) => { try { localStorage.setItem(key, value); } catch (e) {} },
+    'app.cartellino.ui.dateNow' : () => Date.now(),
+    'app.cartellino.ui.cercaData' : () => { const m = /[?&]data=(\d{4}-\d{2}-\d{2})/.exec(location.search); return m ? m[1] : null; },
+    'app.cartellino.ui.cercaScena' : () => { const m = /[?&]scena=(\d+)/.exec(location.search); return m ? Number(m[1]) : -1; },
+    'app.cartellino.ui.performanceNow' : () => performance.now(),
+    'app.cartellino.ui.ridotto' : () => { try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } },
+    'app.cartellino.ui.vibra' : (ms) => { try { if (navigator.vibrate) navigator.vibrate(ms); } catch (e) {} }
 }
 
 const StringConstantsProxy = new Proxy({}, {
