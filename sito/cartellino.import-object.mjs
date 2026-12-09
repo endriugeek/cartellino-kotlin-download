@@ -804,15 +804,69 @@ const js_code = {
     'kotlinx.datetime.internal.getLinks' : (rulesProvider) => rulesProvider.getTzdbData().links,
     'app.cartellino.shared.jsLocaleCompare' : (a, b) => a.localeCompare(b),
     'app.cartellino.shared.normalizeNfd' : (s) => s.normalize('NFD'),
+    'app.cartellino.shared.jsGraphemes' : (s) => Array.from(new Intl.Segmenter('it', { granularity: 'grapheme' }).segment(s), (p) => p.segment.length).join(','),
+    'app.cartellino.ui.outfitScritto' : (w) => (globalThis.cartellinoOutfit && globalThis.cartellinoOutfit[w]) || null,
+    'app.cartellino.ui.dateNow' : () => Date.now(),
+    'app.cartellino.ui.cercaData' : () => { const m = /[?&]data=(\d{4}-\d{2}-\d{2})/.exec(location.search); return m ? m[1] : null; },
     'app.cartellino.ui.cercaProva' : () => { const m = /[?&]prova=([a-z0-9-]+)/.exec(location.search); return m ? m[1] : null; },
     'app.cartellino.ui.leggi' : (key) => { try { return localStorage.getItem(key); } catch (e) { return null; } },
     'app.cartellino.ui.scrivi' : (key, value) => { try { localStorage.setItem(key, value); } catch (e) {} },
-    'app.cartellino.ui.dateNow' : () => Date.now(),
-    'app.cartellino.ui.cercaData' : () => { const m = /[?&]data=(\d{4}-\d{2}-\d{2})/.exec(location.search); return m ? m[1] : null; },
     'app.cartellino.ui.cercaScena' : () => { const m = /[?&]scena=(\d+)/.exec(location.search); return m ? Number(m[1]) : -1; },
     'app.cartellino.ui.performanceNow' : () => performance.now(),
     'app.cartellino.ui.ridotto' : () => { try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } },
-    'app.cartellino.ui.vibra' : (ms) => { try { if (navigator.vibrate) navigator.vibrate(ms); } catch (e) {} }
+    'app.cartellino.ui.vibra' : (ms) => { try { if (navigator.vibrate) navigator.vibrate(ms); } catch (e) {} },
+    'app.cartellino.ui.condividiJs' : (b64, nome, titolo, esito) => {
+      const bin = atob(b64); const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      const blob = new Blob([bytes], { type: "image/png" });
+      const file = new File([blob], nome, { type: "image/png" });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        navigator.share({ files: [file], title: titolo }).then(() => esito("fatto"), () => esito("no"));
+        return;
+      }
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(blob);
+      link.download = nome;
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(link.href), 4000);
+      esito("scaricata");
+    },
+    'app.cartellino.ui.scaricaJs' : (b64, nome, mime) => {
+      const bin = atob(b64); const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      const url = URL.createObjectURL(new Blob([bytes], { type: mime }));
+      const link = document.createElement("a");
+      link.href = url; link.download = nome;
+      document.body.appendChild(link); link.click(); link.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1500);
+    },
+    'app.cartellino.ui.suonoAcceso' : (id) => {
+      const w = window; w.__cartellinoBip = w.__cartellinoBip || {};
+      if (w.__cartellinoBip[id] !== undefined) return;
+      const beep = () => {
+        try {
+          w.__cartellinoAudio = w.__cartellinoAudio || new AudioContext();
+          const audio = w.__cartellinoAudio; const start = audio.currentTime;
+          for (const at of [0, 0.25, 0.5]) {
+            const tone = audio.createOscillator(); const gain = audio.createGain();
+            tone.frequency.value = 880;
+            gain.gain.setValueAtTime(0.0001, start + at);
+            gain.gain.exponentialRampToValueAtTime(0.3, start + at + 0.02);
+            gain.gain.exponentialRampToValueAtTime(0.0001, start + at + 0.18);
+            tone.connect(gain).connect(audio.destination);
+            tone.start(start + at); tone.stop(start + at + 0.2);
+          }
+        } catch (e) {}
+        try { if (navigator.vibrate) navigator.vibrate([300, 150, 300]); } catch (e) {}
+      };
+      beep();
+      w.__cartellinoBip[id] = setInterval(beep, 1500);
+    },
+    'app.cartellino.ui.suonoSpento' : (id) => {
+      const w = window; const all = w.__cartellinoBip || {};
+      if (all[id] === undefined) return;
+      clearInterval(all[id]); delete all[id];
+    }
 }
 
 const StringConstantsProxy = new Proxy({}, {
