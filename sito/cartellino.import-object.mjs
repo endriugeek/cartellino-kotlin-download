@@ -153,6 +153,8 @@ const js_code = {
     'kotlin.wasm.internal.getJsClassName' : (jsKlass) => jsKlass.name,
     'kotlin.wasm.internal.instanceOf' : (ref, jsKlass) => ref instanceof jsKlass,
     'kotlin.wasm.internal.getConstructor' : (obj) => obj.constructor,
+    'kotlin.uuid.cryptoGetRandomValues' : (size) => crypto.getRandomValues(new Int8Array(size)),
+    'kotlin.uuid.get' : (array, index) => array[index],
     'kotlinx.coroutines.tryGetProcess' : () => (typeof(process) !== 'undefined' && typeof(process.nextTick) === 'function') ? process : null,
     'kotlinx.coroutines.tryGetWindow' : () => (typeof(window) !== 'undefined' && window != null && typeof(window.addEventListener) === 'function') ? window : null,
     'kotlinx.coroutines.nextTick_$external_fun' : (_this, p0) => _this.nextTick(p0),
@@ -811,9 +813,16 @@ const js_code = {
     'app.cartellino.ui.cercaProva' : () => { const m = /[?&]prova=([a-z0-9-]+)/.exec(location.search); return m ? m[1] : null; },
     'app.cartellino.ui.leggi' : (key) => { try { return localStorage.getItem(key); } catch (e) { return null; } },
     'app.cartellino.ui.scrivi' : (key, value) => { try { localStorage.setItem(key, value); } catch (e) {} },
+    'app.cartellino.ui.togli' : (key) => { try { localStorage.removeItem(key); } catch (e) {} },
     'app.cartellino.ui.cercaScena' : () => { const m = /[?&]scena=(\d+)/.exec(location.search); return m ? Number(m[1]) : -1; },
     'app.cartellino.ui.performanceNow' : () => performance.now(),
+    'app.cartellino.ui.ascoltaVisibilitaJs' : (cambio) => {
+      document.addEventListener("visibilitychange", () => cambio(document.visibilityState !== "hidden"));
+      window.addEventListener("focus", () => cambio(document.visibilityState !== "hidden"));
+      window.addEventListener("blur", () => cambio(false));
+    },
     'app.cartellino.ui.ridotto' : () => { try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } },
+    'app.cartellino.ui.fusoJs' : () => (function(){try{return Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){return ''}})(),
     'app.cartellino.ui.vibra' : (ms) => { try { if (navigator.vibrate) navigator.vibrate(ms); } catch (e) {} },
     'app.cartellino.ui.condividiJs' : (b64, nome, titolo, esito) => {
       const bin = atob(b64); const bytes = new Uint8Array(bin.length);
@@ -839,6 +848,71 @@ const js_code = {
       link.href = url; link.download = nome;
       document.body.appendChild(link); link.click(); link.remove();
       setTimeout(() => URL.revokeObjectURL(url), 1500);
+    },
+    'app.cartellino.ui.fermaDettaturaJs' : () => { if (window.__cartellinoDettatura) window.__cartellinoDettatura.stop(); },
+    'app.cartellino.ui.avviaDettaturaJs' : (evento) => {
+      const Speech = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!Speech) return false;
+      const recognition = new Speech();
+      recognition.lang = "it-IT";
+      recognition.interimResults = true;
+      recognition.continuous = false;
+      recognition.onresult = (event) => evento("result", Array.from(event.results, (result) => (result[0] && result[0].transcript) || "").join(""));
+      recognition.onerror = (event) => evento("error", String(event.error || "error"));
+      recognition.onend = () => { if (window.__cartellinoDettatura === recognition) window.__cartellinoDettatura = null; evento("end", ""); };
+      window.__cartellinoDettatura = recognition;
+      recognition.start();
+      return true;
+    },
+    'app.cartellino.ui.__convertKotlinClosureToJsClosure_2' : (f, trampoline) => getCachedJsObject(f, (p0, p1) => trampoline(f, p0, p1)),
+    'app.cartellino.ui.scegliTestoJs' : (esito) => {
+      const input = document.createElement("input");
+      input.type = "file"; input.accept = "application/json,.json";
+      input.style.position = "fixed"; input.style.opacity = "0"; input.style.pointerEvents = "none";
+      document.body.append(input);
+      let done = false;
+      const finish = (value) => { if (done) return; done = true; input.remove(); esito(value); };
+      input.addEventListener("change", async () => {
+        const file = input.files && input.files[0];
+        if (!file) { finish(null); return; }
+        try { finish(await file.text()); } catch (e) { finish(null); }
+      });
+      input.addEventListener("cancel", () => finish(null));
+      input.click();
+    },
+    'app.cartellino.ui.scegliFotoJs' : (esito) => {
+      const input = document.createElement("input");
+      input.type = "file"; input.accept = "image/*";
+      input.style.position = "fixed"; input.style.opacity = "0"; input.style.pointerEvents = "none";
+      document.body.append(input);
+      let done = false;
+      const finish = (value) => { if (done) return; done = true; input.remove(); esito(value); };
+      input.addEventListener("change", async () => {
+        const file = input.files && input.files[0];
+        if (!file) { finish(null); return; }
+        const url = URL.createObjectURL(file);
+        try {
+          const image = new Image();
+          image.src = url;
+          await image.decode();
+          const scale = Math.min(1, 2400 / Math.max(image.naturalWidth, image.naturalHeight));
+          const canvas = document.createElement("canvas");
+          canvas.width = Math.round(image.naturalWidth * scale);
+          canvas.height = Math.round(image.naturalHeight * scale);
+          const context = canvas.getContext("2d");
+          context.fillStyle = "#fff";
+          context.fillRect(0, 0, canvas.width, canvas.height);
+          context.drawImage(image, 0, 0, canvas.width, canvas.height);
+          const data = canvas.toDataURL("image/jpeg", 0.9);
+          finish(data.slice(data.indexOf(",") + 1));
+        } catch (e) {
+          finish(null);
+        } finally {
+          URL.revokeObjectURL(url);
+        }
+      });
+      input.addEventListener("cancel", () => finish(null));
+      input.click();
     },
     'app.cartellino.ui.suonoAcceso' : (id) => {
       const w = window; w.__cartellinoBip = w.__cartellinoBip || {};
@@ -866,6 +940,36 @@ const js_code = {
       const w = window; const all = w.__cartellinoBip || {};
       if (all[id] === undefined) return;
       clearInterval(all[id]); delete all[id];
+    },
+    'app.cartellino.ui.ricaricaJs' : () => { location.reload(); },
+    'app.cartellino.ui.fetchTuttoJs' : (url, metodo, intestazioni, corpo, attesa, esito) => {
+      let headers = {};
+      try { headers = JSON.parse(intestazioni); } catch (e) {}
+      const stop = new AbortController();
+      let scaduto = false;
+      const timer = setTimeout(() => { scaduto = true; stop.abort(); }, attesa);
+      const init = { method: metodo, headers, cache: "no-store", signal: stop.signal };
+      if (corpo != null) init.body = corpo;
+      fetch(url, init).then(
+        (r) => {
+          const h = {};
+          r.headers.forEach((v, k) => { h[k.toLowerCase()] = v; });
+          return r.text().then((t) => { clearTimeout(timer); esito(r.status, t, JSON.stringify(h)); }, () => { clearTimeout(timer); esito(scaduto ? -2 : -1, "", "{}"); });
+        },
+        () => { clearTimeout(timer); esito(scaduto ? -2 : -1, "", "{}"); },
+      );
+    },
+    'app.cartellino.ui.__convertKotlinClosureToJsClosure_3' : (f, trampoline) => getCachedJsObject(f, (p0, p1, p2) => trampoline(f, p0, p1, p2)),
+    'app.cartellino.ui.fetchJs' : (url, intestazioni, esito) => {
+      let headers = {};
+      try { headers = JSON.parse(intestazioni); } catch (e) {}
+      // Come Cartellino: niente copia del browser (`cache: "no-store"`) e al massimo 10 s di attesa (`FEED_WAIT`).
+      const stop = new AbortController();
+      const timer = setTimeout(() => stop.abort(), 10000);
+      fetch(url, { headers, cache: "no-store", signal: stop.signal }).finally(() => clearTimeout(timer)).then(
+        (r) => r.text().then((t) => esito(r.status, t), () => esito(r.status, "")),
+        () => esito(-1, ""),
+      );
     }
 }
 
