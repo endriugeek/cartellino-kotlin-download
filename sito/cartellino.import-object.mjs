@@ -810,10 +810,10 @@ const js_code = {
     'app.cartellino.ui.outfitScritto' : (w) => (globalThis.cartellinoOutfit && globalThis.cartellinoOutfit[w]) || null,
     'app.cartellino.ui.dateNow' : () => Date.now(),
     'app.cartellino.ui.cercaData' : () => { const m = /[?&]data=(\d{4}-\d{2}-\d{2})/.exec(location.search); return m ? m[1] : null; },
-    'app.cartellino.ui.cercaProva' : () => { const m = /[?&]prova=([a-z0-9-]+)/.exec(location.search); return m ? m[1] : null; },
     'app.cartellino.ui.leggi' : (key) => { try { return localStorage.getItem(key); } catch (e) { return null; } },
     'app.cartellino.ui.scrivi' : (key, value) => { try { localStorage.setItem(key, value); } catch (e) {} },
     'app.cartellino.ui.togli' : (key) => { try { localStorage.removeItem(key); } catch (e) {} },
+    'app.cartellino.ui.cercaProva' : () => { const m = /[?&]prova=([a-z0-9-]+)/.exec(location.search); return m ? m[1] : null; },
     'app.cartellino.ui.cercaScena' : () => { const m = /[?&]scena=(\d+)/.exec(location.search); return m ? Number(m[1]) : -1; },
     'app.cartellino.ui.performanceNow' : () => performance.now(),
     'app.cartellino.ui.ascoltaVisibilitaJs' : (cambio) => {
@@ -840,6 +840,21 @@ const js_code = {
       setTimeout(() => URL.revokeObjectURL(link.href), 4000);
       esito("scaricata");
     },
+    'app.cartellino.ui.togliSplash' : () => { try {
+      var a = document.getElementById('splash'); if (a) a.remove();
+      var b = document.getElementById('splash-card'); if (b) b.remove();
+      document.documentElement.style.background = '';
+    } catch (e) {} },
+    'app.cartellino.ui.chiediJs' : () => { if (typeof Notification !== "undefined" && Notification.permission === "default") { try { Notification.requestPermission(); } catch (e) {} } },
+    'app.cartellino.ui.notificaJs' : (id, titolo, testo) => (function(){
+      if (typeof Notification === "undefined" || Notification.permission !== "granted") return false;
+      try {
+        var note = new Notification(titolo, { body: testo, tag: id });
+        note.onclick = function () { window.focus(); };
+        return true;
+      } catch (e) { return false; }
+    })(),
+    'app.cartellino.ui.ricaricaJs' : () => { location.reload(); },
     'app.cartellino.ui.scaricaJs' : (b64, nome, mime) => {
       const bin = atob(b64); const bytes = new Uint8Array(bin.length);
       for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
@@ -941,7 +956,6 @@ const js_code = {
       if (all[id] === undefined) return;
       clearInterval(all[id]); delete all[id];
     },
-    'app.cartellino.ui.ricaricaJs' : () => { location.reload(); },
     'app.cartellino.ui.fetchTuttoJs' : (url, metodo, intestazioni, corpo, attesa, esito) => {
       let headers = {};
       try { headers = JSON.parse(intestazioni); } catch (e) {}
