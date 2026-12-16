@@ -4,6 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cartellino Kotlin</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#f3efe6">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Cartellino">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  /* Il banner «Powered by Netlify» nascosto (`styles.css` di Cartellino, dopo la 7.28): serve solo su Netlify. */
+  #nl-badge-frame, iframe[id^="nl-"], iframe[title*="Netlify" i] { display: none !important; }
+</style>
 <style>html,body{margin:0;height:100%;overflow:hidden}html{background:var(--splash-paper,#f3efe6)}#splash{z-index:2147483646;background:var(--splash-paper,#f3efe6);position:fixed;inset:0}#splash-card{z-index:2147483647;background:var(--splash-sheet,#fffdf8);border-radius:30px;place-items:center;width:132px;height:132px;margin:-66px 0 0 -66px;display:grid;position:fixed;top:50%;left:50%;overflow:hidden;box-shadow:0 18px 40px -18px #00000059}#splash-card svg{width:132px;height:132px}</style>
 <script>
   // L'avvio di Cartellino (offline.html): il logo nei colori del tema dipinto per ultimo, finché l'app non disegna il suo.
@@ -30,6 +40,72 @@
     <path id="splash-hands" d="M256 178V258L194 298" style="transform-origin: 256px 258px" />
   </svg>
 </div>
-<script type="module" src="cartellino.mjs"></script>
+<script>
+  // `hideNetlifyBadge` di Cartellino (`src/lib/netlify-badge.ts`): lo script di Netlify perde `data-nf-variant` prima di
+  // partire (si ferma da solo) e viene tolto, e un riquadro che crea comunque se ne va. Guarda solo i figli della pagina.
+  (function () {
+    var NETLIFY_SCRIPT = /\/\.netlify\/scripts\//;
+    function strip(node) {
+      if (!(node instanceof HTMLElement)) return;
+      if (node instanceof HTMLScriptElement && (node.hasAttribute("data-nf-variant") || NETLIFY_SCRIPT.test(node.src))) {
+        node.removeAttribute("data-nf-variant");
+        node.remove();
+        return;
+      }
+      if (node instanceof HTMLIFrameElement && (/^nl-/.test(node.id) || /netlify/i.test(node.title))) node.remove();
+    }
+    function look() {
+      document.querySelectorAll("script[data-nf-variant], script[src*='/.netlify/scripts/'], iframe[id^='nl-']").forEach(strip);
+    }
+    function watch(parent) {
+      new MutationObserver(function (changes) {
+        changes.forEach(function (change) { change.addedNodes.forEach(strip); });
+      }).observe(parent, { childList: true });
+    }
+    look();
+    watch(document.documentElement);
+    watch(document.body);
+  })();
+
+  // `genuinePlace` di Cartellino (`src/lib/genuine.ts`): il sito, i file, il computer di chi ci lavora, il visualizzatore
+  // di Claude e, solo per le prove, la cartella del sito di prova su GitHub Pages. Altrove la copia non parte.
+  // Se il sito cambia indirizzo, va aggiunto qui prima di pubblicare.
+  var HOME_URL = "https://cartellinoorari.netlify.app/";
+  function genuinePlace(place) {
+    if (["file:", "about:", "blob:", "data:", "content:"].indexOf(place.protocol) >= 0) return true;
+    var host = place.hostname.toLowerCase().replace(/^\[|\]$/g, "");
+    if (host === "" || host === "localhost" || host === "127.0.0.1" || host === "::1") return true;
+    if (host === "cartellinoorari.netlify.app" || host.endsWith("--cartellinoorari.netlify.app")) return true;
+    if (host === "endriugeek.github.io" && place.pathname.indexOf("/cartellino-kotlin-download/") === 0) return true;
+    return host === "claude.ai" || host.endsWith(".claude.ai") || host.endsWith(".claudeusercontent.com") || host.endsWith(".anthropic.com");
+  }
+  if (!genuinePlace(location)) {
+    // `showCopyNotice`, con le stesse parole e lo stesso aspetto.
+    ["splash", "splash-card"].forEach(function (id) { var el = document.getElementById(id); if (el) el.remove(); });
+    document.title = "Cartellino";
+    document.documentElement.style.background = "#fffdf8";
+    document.documentElement.style.overflow = "auto";
+    document.body.style.overflow = "auto";
+    var box = document.createElement("main");
+    box.setAttribute("style", "max-width:28rem;margin:18vh auto 0;padding:0 1.25rem;font-family:system-ui,sans-serif;color:#1c1914;text-align:center;line-height:1.5");
+    var title = document.createElement("h1");
+    title.textContent = "Questa è una copia non autorizzata di Cartellino";
+    title.setAttribute("style", "font-size:1.35rem;margin:0 0 .75rem");
+    var text = document.createElement("p");
+    text.textContent = "Cartellino si usa dal suo sito o dall'app scaricata da lì.";
+    var link = document.createElement("a");
+    link.href = HOME_URL;
+    link.textContent = "Vai a Cartellino";
+    link.setAttribute("style", "display:inline-block;margin-top:1rem;padding:.7rem 1.4rem;border-radius:999px;background:#1c1914;color:#fffdf8;text-decoration:none;font-weight:600");
+    box.append(title, text, link);
+    document.body.append(box);
+  } else {
+    // Come `offline.tsx`: il funzionamento senza rete solo nel sito vero in https.
+    if (location.protocol === "https:" && "serviceWorker" in navigator) {
+      window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js"); });
+    }
+    import("./cartellino.mjs");
+  }
+</script>
 </body>
 </html>

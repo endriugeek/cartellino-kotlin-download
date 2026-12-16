@@ -855,6 +855,7 @@ const js_code = {
       } catch (e) { return false; }
     })(),
     'app.cartellino.ui.ricaricaJs' : () => { location.reload(); },
+    'app.cartellino.ui.apriInformativaJs' : () => { window.location.assign("privacy.html"); },
     'app.cartellino.ui.scaricaJs' : (b64, nome, mime) => {
       const bin = atob(b64); const bytes = new Uint8Array(bin.length);
       for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
