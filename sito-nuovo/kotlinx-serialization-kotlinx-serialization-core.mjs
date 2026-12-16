@@ -557,7 +557,7 @@ function _get__hashCode__tgwhef($this) {
   var tmp = KProperty1;
   // Inline function 'kotlin.getValue' call
   getPropertyCallableRef('_hashCode', 1, tmp, SerialDescriptorImpl$_get__hashCode_$ref_2v7wzp(), null);
-  return tmp0.s1();
+  return tmp0.y();
 }
 function SerialDescriptorImpl$_hashCode$delegate$lambda(this$0) {
   return function () {
@@ -617,7 +617,7 @@ protoOf(SerialDescriptorImpl).cm = function (index) {
   return getChecked(this.zm_1, index);
 };
 protoOf(SerialDescriptorImpl).dm = function (name) {
-  var tmp0_elvis_lhs = this.dn_1.v1(name);
+  var tmp0_elvis_lhs = this.dn_1.w1(name);
   return tmp0_elvis_lhs == null ? -3 : tmp0_elvis_lhs;
 };
 protoOf(SerialDescriptorImpl).em = function (index) {
@@ -900,7 +900,7 @@ protoOf(AbstractDecoder).pn = function () {
 };
 protoOf(AbstractDecoder).qn = function () {
   var tmp = this.gn();
-  return tmp instanceof Char ? tmp.d1_1 : THROW_CCE();
+  return tmp instanceof Char ? tmp.g1_1 : THROW_CCE();
 };
 protoOf(AbstractDecoder).rn = function () {
   var tmp = this.gn();
@@ -1303,9 +1303,9 @@ protoOf(MapLikeSerializer).fq = function (decoder, builder, startIndex, size) {
     throw IllegalArgumentException_init_$Create$(toString(message));
   }
   var progression = step(until(0, imul(size, 2)), 2);
-  var inductionVariable = progression.y_1;
-  var last = progression.z_1;
-  var step_0 = progression.a1_1;
+  var inductionVariable = progression.b1_1;
+  var last = progression.c1_1;
+  var step_0 = progression.d1_1;
   if (step_0 > 0 && inductionVariable <= last || (step_0 < 0 && last <= inductionVariable))
     do {
       var index = inductionVariable;
@@ -1335,7 +1335,7 @@ protoOf(MapLikeSerializer).gq = function (decoder, index, builder, checkIndex) {
   var vIndex = tmp;
   var tmp_0;
   var tmp_1;
-  if (builder.t1(key)) {
+  if (builder.u1(key)) {
     var tmp_2 = this.eq_1.ml().xl();
     tmp_1 = !(tmp_2 instanceof PrimitiveKind);
   } else {
@@ -1717,7 +1717,7 @@ protoOf(ObjectSerializer).ml = function () {
   var tmp = KProperty1;
   // Inline function 'kotlin.getValue' call
   getPropertyCallableRef('descriptor', 1, tmp, ObjectSerializer$_get_descriptor_$ref_7z4xb6(), null);
-  return tmp0.s1();
+  return tmp0.y();
 };
 protoOf(ObjectSerializer).nl = function (decoder) {
   // Inline function 'kotlinx.serialization.encoding.decodeStructure' call
@@ -1822,14 +1822,14 @@ function _get_childSerializers__7vnyfa($this) {
   var tmp = KProperty1;
   // Inline function 'kotlin.getValue' call
   getPropertyCallableRef('childSerializers', 1, tmp, PluginGeneratedSerialDescriptor$_get_childSerializers_$ref_e7suca(), null);
-  return tmp0.s1();
+  return tmp0.y();
 }
 function _get__hashCode__tgwhef_0($this) {
   var tmp0 = $this.yr_1;
   var tmp = KProperty1;
   // Inline function 'kotlin.getValue' call
   getPropertyCallableRef('_hashCode', 1, tmp, PluginGeneratedSerialDescriptor$_get__hashCode_$ref_cmj4vz(), null);
-  return tmp0.s1();
+  return tmp0.y();
 }
 function PluginGeneratedSerialDescriptor$childSerializers$delegate$lambda(this$0) {
   return function () {
@@ -1933,7 +1933,7 @@ protoOf(PluginGeneratedSerialDescriptor).zr = function () {
   var tmp = KProperty1;
   // Inline function 'kotlin.getValue' call
   getPropertyCallableRef('typeParameterDescriptors', 1, tmp, PluginGeneratedSerialDescriptor$_get_typeParameterDescriptors_$ref_jk3pka(), null);
-  return tmp0.s1();
+  return tmp0.y();
 };
 protoOf(PluginGeneratedSerialDescriptor).fm = function (index) {
   return getChecked(_get_childSerializers__7vnyfa(this), index).ml();
@@ -1949,7 +1949,7 @@ protoOf(PluginGeneratedSerialDescriptor).cm = function (index) {
   return getChecked(this.rr_1, index);
 };
 protoOf(PluginGeneratedSerialDescriptor).dm = function (name) {
-  var tmp0_elvis_lhs = this.vr_1.v1(name);
+  var tmp0_elvis_lhs = this.vr_1.w1(name);
   return tmp0_elvis_lhs == null ? -3 : tmp0_elvis_lhs;
 };
 protoOf(PluginGeneratedSerialDescriptor).equals = function (other) {
@@ -3146,7 +3146,7 @@ protoOf(PrimitiveSerialDescriptor_0).hashCode = function () {
 };
 function checkNameIsNotAPrimitive(serialName) {
   _init_properties_Primitives_kt__k0eto4();
-  var values = get_BUILTIN_SERIALIZERS().x1();
+  var values = get_BUILTIN_SERIALIZERS().y1();
   var _iterator__ex2g4s = values.i();
   while (_iterator__ex2g4s.j()) {
     var primitive = _iterator__ex2g4s.k();
@@ -3399,7 +3399,7 @@ protoOf(TaggedDecoder).kx = function (tag) {
 };
 protoOf(TaggedDecoder).lx = function (tag) {
   var tmp = this.cx(tag);
-  return tmp instanceof Char ? tmp.d1_1 : THROW_CCE();
+  return tmp instanceof Char ? tmp.g1_1 : THROW_CCE();
 };
 protoOf(TaggedDecoder).mx = function (tag) {
   var tmp = this.cx(tag);
@@ -3609,24 +3609,24 @@ function SerialModuleImpl(class2ContextualFactory, polyBase2Serializers, polyBas
   this.ey_1 = hasInterfaceContextualSerializers;
 }
 protoOf(SerialModuleImpl).mo = function (baseClass, serializedClassName) {
-  var tmp0_safe_receiver = this.cy_1.v1(baseClass);
+  var tmp0_safe_receiver = this.cy_1.w1(baseClass);
   var tmp;
   if (tmp0_safe_receiver == null) {
     tmp = null;
   } else {
     // Inline function 'kotlin.collections.get' call
-    tmp = (isInterface(tmp0_safe_receiver, KtMap) ? tmp0_safe_receiver : THROW_CCE()).v1(serializedClassName);
+    tmp = (isInterface(tmp0_safe_receiver, KtMap) ? tmp0_safe_receiver : THROW_CCE()).w1(serializedClassName);
   }
   var tmp_0 = tmp;
   var registered = (!(tmp_0 == null) ? isInterface(tmp_0, KSerializer) : false) ? tmp_0 : null;
   if (!(registered == null))
     return registered;
-  var tmp_1 = this.dy_1.v1(baseClass);
+  var tmp_1 = this.dy_1.w1(baseClass);
   var tmp1_safe_receiver = (!(tmp_1 == null) ? typeof tmp_1 === 'function' : false) ? tmp_1 : null;
   return tmp1_safe_receiver == null ? null : tmp1_safe_receiver(serializedClassName);
 };
 protoOf(SerialModuleImpl).yx = function (kClass, typeArgumentsSerializers) {
-  var tmp0_safe_receiver = this.zx_1.v1(kClass);
+  var tmp0_safe_receiver = this.zx_1.w1(kClass);
   var tmp = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.fy(typeArgumentsSerializers);
   return (tmp == null ? true : isInterface(tmp, KSerializer)) ? tmp : null;
 };

@@ -52,6 +52,15 @@ import {
   Comparator2b3maoeh98xtg as Comparator,
   hashCodeq5arwsb9dgti as hashCode,
   compareValues1n2ayl87ihzfk as compareValues,
+  getValue48kllevslyh6 as getValue,
+  mapOf1xd03cq9cnmy8 as mapOf,
+  first58ocm7j58k3q as first,
+  Collection1k04j3hzsbod0 as Collection,
+  toList2zksu85ukrmi as toList,
+  ensureNotNull1e947j3ixpazm as ensureNotNull,
+  drop3na99dw9feawf as drop,
+  checkIndexOverflow3frtmheghr0th as checkIndexOverflow,
+  roundToInt1ue8x8yshtznx as roundToInt,
   toString30pk9tzaqopn as toString,
   getStringHashCode26igk1bx568vk as getStringHashCode,
   getBooleanHashCode1bbj3u6b3v0a7 as getBooleanHashCode,
@@ -73,7 +82,6 @@ import {
   convertToIntofdoxh9bstof as convertToInt,
   Char__toInt_impl_vasixd28v1p2u6jau5g as Char__toInt_impl_vasixd,
   isHighSurrogate11jfjw70ar0zf as isHighSurrogate,
-  mapOf1xd03cq9cnmy8 as mapOf,
   setOf45ia9pnfhe90 as setOf_0,
 } from './kotlin-kotlin-stdlib.mjs';
 import { mutableStateOf2iogqreal45x5 as mutableStateOf } from './androidx-compose-runtime-runtime.mjs';
@@ -121,11 +129,28 @@ import {
   GreetingAlertx4nvmmbpanrd as GreetingAlert,
   RuleDataks91m83gnvsn as RuleData,
   contractForMonthx9e1qgwcxea4 as contractForMonth,
-  readSummaryLayout21rhpz3ggou72 as readSummaryLayout,
-  DayKind_LAVORO_getInstance2yd958ckc1aym as DayKind_LAVORO_getInstance,
-  endMinutes1fgqzekjqgf2h as endMinutes,
+  inMonth15i6uydpvxmqu as inMonth,
+  monthBalanceRows3v19xz9q4450j as monthBalanceRows,
+  bridgeGroups2dbljgac7lvdb as bridgeGroups,
+  BridgeLeftItem1xz2pjk34qwnh as BridgeLeftItem,
+  bridgeOptions22temv1wrx2c8 as bridgeOptions,
+  BalanceKey_FERIE_getInstance2l035tfui38bj as BalanceKey_FERIE_getInstance,
+  BalanceKey_PERMESSO_getInstanceilv9fz2k00n3 as BalanceKey_PERMESSO_getInstance,
+  BalanceKey_EX_FESTIVITA_getInstance4uzhg287jzum as BalanceKey_EX_FESTIVITA_getInstance,
+  BalanceKey_BANCA_ORE_getInstance10vj97upst9d0 as BalanceKey_BANCA_ORE_getInstance,
   netWorkedMinutes3co8ln5oq1x7v as netWorkedMinutes,
+  overtimeMinutesi0fpp1xy03kg as overtimeMinutes,
+  DayKind_LAVORO_getInstance2yd958ckc1aym as DayKind_LAVORO_getInstance,
+  DayKind_LIBERO_getInstanceyrz1koy7r736 as DayKind_LIBERO_getInstance,
+  endMinutes1fgqzekjqgf2h as endMinutes,
+  isHoliday1r9wobp8eqrth as isHoliday,
+  justifiedParts6og9holsvu9v as justifiedParts,
+  dayExtra3auylp3gqwefi as dayExtra,
   shiftBand1ovmjlyunk5gc as shiftBand,
+  ShiftBand_NOTTURNI_getInstance14fqx9nugaaol as ShiftBand_NOTTURNI_getInstance,
+  formatDuration2172xftk5yxw5 as formatDuration,
+  DayKind_FERIE_getInstance12ytpprhx9wiz as DayKind_FERIE_getInstance,
+  readSummaryLayout21rhpz3ggou72 as readSummaryLayout,
   Bands_getInstance3vppx6rg5c52m as Bands_getInstance,
   get_entries2othrtkk5fup9 as get_entries,
   ShiftDefaults_instance8w901p2rj0s0 as ShiftDefaults_instance,
@@ -137,13 +162,10 @@ import {
   ShiftBand_MATTINA_getInstance4j270misvmvj as ShiftBand_MATTINA_getInstance,
   ShiftBand_INTERMEDI_getInstance38olewgvfw60g as ShiftBand_INTERMEDI_getInstance,
   ShiftBand_SERALI_getInstance10r4w0sdwvrwi as ShiftBand_SERALI_getInstance,
-  ShiftBand_NOTTURNI_getInstance14fqx9nugaaol as ShiftBand_NOTTURNI_getInstance,
-  DayKind_LIBERO_getInstanceyrz1koy7r736 as DayKind_LIBERO_getInstance,
   DayKind_PERMESSO_getInstance1sq1e3kzcvs38 as DayKind_PERMESSO_getInstance,
   DayKind_NONRETRIBUITO_getInstance3uuonrcckdhy4 as DayKind_NONRETRIBUITO_getInstance,
   DayKind_BANCA_getInstance1qkf7ekmckma5 as DayKind_BANCA_getInstance,
   DayKind_EXFESTIVITA_getInstance1hz0qaku6dsay as DayKind_EXFESTIVITA_getInstance,
-  DayKind_FERIE_getInstance12ytpprhx9wiz as DayKind_FERIE_getInstance,
   DayKind_MALATTIA_getInstancer4km37kvto01 as DayKind_MALATTIA_getInstance,
   DayKind_INFORTUNIO_getInstance2tnz95feokh2p as DayKind_INFORTUNIO_getInstance,
   DayKind_GRAVIDANZA_getInstance3e7z4yallk10g as DayKind_GRAVIDANZA_getInstance,
@@ -177,6 +199,11 @@ initMetadataForClass(Sezione, 'Sezione', VOID, Enum);
 initMetadataForClass(Limiti, 'Limiti');
 initMetadataForClass(AgendaGiorno, 'AgendaGiorno');
 initMetadataForClass(sam$kotlin_Comparator$0, 'sam$kotlin_Comparator$0', VOID, VOID, [Comparator, FunctionAdapter]);
+initMetadataForClass(TettoStraordinari, 'TettoStraordinari');
+initMetadataForClass(RigaTetto, 'RigaTetto');
+initMetadataForClass(NumeriDellaSettimana, 'NumeriDellaSettimana');
+initMetadataForClass(DatiRiposo, 'DatiRiposo');
+initMetadataForClass(Turno, 'Turno');
 initMetadataForClass(ParteRiepilogo, 'ParteRiepilogo');
 initMetadataForClass(Riga, 'Riga');
 initMetadataForClass(Intera, 'Intera', VOID, Riga);
@@ -190,38 +217,38 @@ initMetadataForObject(MemoriaBrowser, 'MemoriaBrowser');
 //endregion
 var app_cartellino_ui_Isolamento$stable;
 function Isolamento$memoria$1($vera) {
-  this.v4k_1 = $vera;
+  this.o4l_1 = $vera;
 }
 protoOf(Isolamento$memoria$1).lc = function (key) {
-  if (Isolamento_getInstance().x4k_1.s1() && !Isolamento_getInstance().w4k_1.t(key)) {
-    var tmp0_safe_receiver = Isolamento_getInstance().y4k_1.v1(key);
+  if (Isolamento_getInstance().q4l_1.y() && !Isolamento_getInstance().p4l_1.t(key)) {
+    var tmp0_safe_receiver = Isolamento_getInstance().r4l_1.w1(key);
     if (tmp0_safe_receiver == null)
       null;
     else {
       // Inline function 'kotlin.let' call
       return tmp0_safe_receiver;
     }
-    if (Isolamento_getInstance().z4k_1.t(key))
+    if (Isolamento_getInstance().s4l_1.t(key))
       return null;
   }
-  return this.v4k_1.lc(key);
+  return this.o4l_1.lc(key);
 };
-protoOf(Isolamento$memoria$1).b4l = function (key, value) {
-  if (!Isolamento_getInstance().x4k_1.s1() || Isolamento_getInstance().w4k_1.t(key))
-    return this.v4k_1.b4l(key, value);
+protoOf(Isolamento$memoria$1).u4l = function (key, value) {
+  if (!Isolamento_getInstance().q4l_1.y() || Isolamento_getInstance().p4l_1.t(key))
+    return this.o4l_1.u4l(key, value);
   // Inline function 'kotlin.collections.set' call
-  Isolamento_getInstance().y4k_1.f2(key, value);
-  Isolamento_getInstance().z4k_1.z1(key);
+  Isolamento_getInstance().r4l_1.f2(key, value);
+  Isolamento_getInstance().s4l_1.z1(key);
 };
 function Isolamento() {
   Isolamento_instance = this;
-  this.w4k_1 = setOf('cartellino-tour');
-  this.x4k_1 = mutableStateOf(false);
-  this.y4k_1 = HashMap_init_$Create$();
-  this.z4k_1 = HashSet_init_$Create$();
-  this.a4l_1 = ArrayList_init_$Create$();
+  this.p4l_1 = setOf('cartellino-tour');
+  this.q4l_1 = mutableStateOf(false);
+  this.r4l_1 = HashMap_init_$Create$();
+  this.s4l_1 = HashSet_init_$Create$();
+  this.t4l_1 = ArrayList_init_$Create$();
 }
-protoOf(Isolamento).c4l = function (vera) {
+protoOf(Isolamento).v4l = function (vera) {
   return new Isolamento$memoria$1(vera);
 };
 var Isolamento_instance;
@@ -236,15 +263,15 @@ var inizioApp;
 var baseDiProva$delegate;
 var app_cartellino_ui_app_Archivio$stable;
 function Archivio(stato) {
-  this.d4l_1 = stato;
+  this.w4l_1 = stato;
   var tmp = this;
   var tmp_0 = Companion_instance_0;
-  var tmp_1 = this.d4l_1.lc('contract');
+  var tmp_1 = this.w4l_1.lc('contract');
   var tmp0_safe_receiver = tmp_1 instanceof JsonPrimitive ? tmp_1 : null;
-  var tmp1_elvis_lhs = tmp_0.n1z(tmp0_safe_receiver == null ? null : get_contentOrNull(tmp0_safe_receiver));
-  tmp.e4l_1 = tmp1_elvis_lhs == null ? Contract_PARTTIME_getInstance() : tmp1_elvis_lhs;
+  var tmp1_elvis_lhs = tmp_0.p1z(tmp0_safe_receiver == null ? null : get_contentOrNull(tmp0_safe_receiver));
+  tmp.x4l_1 = tmp1_elvis_lhs == null ? Contract_PARTTIME_getInstance() : tmp1_elvis_lhs;
   var tmp_2 = this;
-  var tmp_3 = this.d4l_1.lc('entries');
+  var tmp_3 = this.w4l_1.lc('entries');
   // Inline function 'kotlin.collections.orEmpty' call
   var tmp0_elvis_lhs = tmp_3 instanceof JsonObject ? tmp_3 : null;
   // Inline function 'kotlin.collections.mapNotNull' call
@@ -253,14 +280,14 @@ function Archivio(stato) {
   var destination = ArrayList_init_$Create$();
   // Inline function 'kotlin.collections.forEach' call
   // Inline function 'kotlin.collections.iterator' call
-  var _iterator__ex2g4s = tmp0.y1().i();
+  var _iterator__ex2g4s = tmp0.w().i();
   while (_iterator__ex2g4s.j()) {
     var element = _iterator__ex2g4s.k();
     // Inline function 'kotlin.collections.component1' call
-    var date = element.r1();
+    var date = element.x();
     // Inline function 'kotlin.collections.component2' call
-    var raw = element.s1();
-    var tmp0_safe_receiver_0 = sanitizeEntry(date, raw, contractRules(this.e4l_1).c1v_1);
+    var raw = element.y();
+    var tmp0_safe_receiver_0 = sanitizeEntry(date, raw, contractRules(this.x4l_1).c1v_1);
     var tmp_4;
     if (tmp0_safe_receiver_0 == null) {
       tmp_4 = null;
@@ -276,9 +303,9 @@ function Archivio(stato) {
       destination.h(tmp0_safe_receiver_1);
     }
   }
-  tmp_2.f4l_1 = toMap(destination);
+  tmp_2.y4l_1 = toMap(destination);
   var tmp_5 = this;
-  var tmp_6 = this.d4l_1.lc('dayNotes');
+  var tmp_6 = this.w4l_1.lc('dayNotes');
   // Inline function 'kotlin.collections.orEmpty' call
   var tmp0_elvis_lhs_0 = tmp_6 instanceof JsonObject ? tmp_6 : null;
   // Inline function 'kotlin.collections.mapValues' call
@@ -286,21 +313,21 @@ function Archivio(stato) {
   // Inline function 'kotlin.collections.mapValuesTo' call
   var destination_0 = LinkedHashMap_init_$Create$(mapCapacity(this_0.l()));
   // Inline function 'kotlin.collections.associateByTo' call
-  var _iterator__ex2g4s_0 = this_0.y1().i();
+  var _iterator__ex2g4s_0 = this_0.w().i();
   while (_iterator__ex2g4s_0.j()) {
     var element_0 = _iterator__ex2g4s_0.k();
-    var tmp_7 = element_0.r1();
+    var tmp_7 = element_0.x();
     // Inline function 'kotlin.collections.component2' call
-    var v = element_0.s1();
+    var v = element_0.y();
     var tmp0_safe_receiver_2 = v instanceof JsonPrimitive ? v : null;
     // Inline function 'kotlin.text.orEmpty' call
     var tmp0_elvis_lhs_1 = tmp0_safe_receiver_2 == null ? null : get_contentOrNull(tmp0_safe_receiver_2);
     var tmp$ret$18 = tmp0_elvis_lhs_1 == null ? '' : tmp0_elvis_lhs_1;
     destination_0.f2(tmp_7, tmp$ret$18);
   }
-  tmp_5.g4l_1 = destination_0;
+  tmp_5.z4l_1 = destination_0;
   var tmp_8 = this;
-  var tmp_9 = this.d4l_1.lc('monthContracts');
+  var tmp_9 = this.w4l_1.lc('monthContracts');
   // Inline function 'kotlin.collections.orEmpty' call
   var tmp0_elvis_lhs_2 = tmp_9 instanceof JsonObject ? tmp_9 : null;
   // Inline function 'kotlin.collections.mapNotNull' call
@@ -309,16 +336,16 @@ function Archivio(stato) {
   var destination_1 = ArrayList_init_$Create$();
   // Inline function 'kotlin.collections.forEach' call
   // Inline function 'kotlin.collections.iterator' call
-  var _iterator__ex2g4s_1 = tmp0_0.y1().i();
+  var _iterator__ex2g4s_1 = tmp0_0.w().i();
   while (_iterator__ex2g4s_1.j()) {
     var element_1 = _iterator__ex2g4s_1.k();
     // Inline function 'kotlin.collections.component1' call
-    var month = element_1.r1();
+    var month = element_1.x();
     // Inline function 'kotlin.collections.component2' call
-    var v_0 = element_1.s1();
+    var v_0 = element_1.y();
     var tmp_10 = Companion_instance_0;
     var tmp0_safe_receiver_3 = v_0 instanceof JsonPrimitive ? v_0 : null;
-    var tmp1_safe_receiver = tmp_10.n1z(tmp0_safe_receiver_3 == null ? null : get_contentOrNull(tmp0_safe_receiver_3));
+    var tmp1_safe_receiver = tmp_10.p1z(tmp0_safe_receiver_3 == null ? null : get_contentOrNull(tmp0_safe_receiver_3));
     var tmp_11;
     if (tmp1_safe_receiver == null) {
       tmp_11 = null;
@@ -334,9 +361,9 @@ function Archivio(stato) {
       destination_1.h(tmp0_safe_receiver_4);
     }
   }
-  tmp_8.h4l_1 = toMap(destination_1);
+  tmp_8.a4m_1 = toMap(destination_1);
   var tmp_12 = this;
-  var tmp_13 = this.d4l_1.lc('quotas');
+  var tmp_13 = this.w4l_1.lc('quotas');
   // Inline function 'kotlin.collections.orEmpty' call
   var tmp0_elvis_lhs_3 = tmp_13 instanceof JsonObject ? tmp_13 : null;
   // Inline function 'kotlin.collections.mapValues' call
@@ -344,18 +371,18 @@ function Archivio(stato) {
   // Inline function 'kotlin.collections.mapValuesTo' call
   var destination_2 = LinkedHashMap_init_$Create$(mapCapacity(this_1.l()));
   // Inline function 'kotlin.collections.associateByTo' call
-  var _iterator__ex2g4s_2 = this_1.y1().i();
+  var _iterator__ex2g4s_2 = this_1.w().i();
   while (_iterator__ex2g4s_2.j()) {
     var element_2 = _iterator__ex2g4s_2.k();
-    var tmp_14 = element_2.r1();
+    var tmp_14 = element_2.x();
     // Inline function 'kotlin.collections.component2' call
-    var v_1 = element_2.s1();
+    var v_1 = element_2.y();
     var tmp$ret$39 = sanitizeQuota(v_1);
     destination_2.f2(tmp_14, tmp$ret$39);
   }
-  tmp_12.i4l_1 = destination_2;
+  tmp_12.b4m_1 = destination_2;
   var tmp_15 = this;
-  var tmp_16 = this.d4l_1.lc('manualHolidays');
+  var tmp_16 = this.w4l_1.lc('manualHolidays');
   // Inline function 'kotlin.collections.orEmpty' call
   var tmp0_elvis_lhs_4 = tmp_16 instanceof JsonArray ? tmp_16 : null;
   // Inline function 'kotlin.collections.mapNotNull' call
@@ -375,7 +402,7 @@ function Archivio(stato) {
       destination_3.h(tmp0_safe_receiver_6);
     }
   }
-  tmp_15.j4l_1 = destination_3;
+  tmp_15.c4m_1 = destination_3;
 }
 function leggiArchivio(memoria) {
   _init_properties_Archivio_kt__vi8bg7();
@@ -421,7 +448,7 @@ function baseDiProva$delegate$lambda() {
     tmp = null;
   } else {
     // Inline function 'kotlin.let' call
-    tmp = OraLocale_getInstance().y23(toInt(substring(tmp0_safe_receiver, 0, 4)), toInt(substring(tmp0_safe_receiver, 5, 7)) - 1 | 0, toInt(substring(tmp0_safe_receiver, 8, 10)), 10, 0);
+    tmp = OraLocale_getInstance().r24(toInt(substring(tmp0_safe_receiver, 0, 4)), toInt(substring(tmp0_safe_receiver, 5, 7)) - 1 | 0, toInt(substring(tmp0_safe_receiver, 8, 10)), 10, 0);
   }
   return tmp;
 }
@@ -435,37 +462,37 @@ function _init_properties_Archivio_kt__vi8bg7() {
   }
 }
 function _set_tema__9udgky($this, _set____db54di) {
-  var tmp0 = $this.n4l_1;
+  var tmp0 = $this.g4m_1;
   var tmp = KMutableProperty1;
   var tmp_0 = Aspetto$_get_tema_$ref_3wlfu9();
   // Inline function 'androidx.compose.runtime.setValue' call
   getPropertyCallableRef('tema', 1, tmp, tmp_0, Aspetto$_set_tema_$ref_gphrb1());
-  tmp0.a2n(_set____db54di);
+  tmp0.t2n(_set____db54di);
   return Unit_instance;
 }
 function _set_modo__9qp3yi($this, _set____db54di) {
-  var tmp0 = $this.o4l_1;
+  var tmp0 = $this.h4m_1;
   var tmp = KMutableProperty1;
   var tmp_0 = Aspetto$_get_modo_$ref_kr47m1();
   // Inline function 'androidx.compose.runtime.setValue' call
   getPropertyCallableRef('modo', 1, tmp, tmp_0, Aspetto$_set_modo_$ref_xk0j2t());
-  tmp0.a2n(_set____db54di);
+  tmp0.t2n(_set____db54di);
   return Unit_instance;
 }
 function _set_personale__vby2io($this, _set____db54di) {
-  var tmp0 = $this.p4l_1;
+  var tmp0 = $this.i4m_1;
   var tmp = KMutableProperty1;
   var tmp_0 = Aspetto$_get_personale_$ref_spng9t();
   // Inline function 'androidx.compose.runtime.setValue' call
   getPropertyCallableRef('personale', 1, tmp, tmp_0, Aspetto$_set_personale_$ref_dhvxrh());
-  tmp0.a2n(_set____db54di);
+  tmp0.t2n(_set____db54di);
   return Unit_instance;
 }
 function leggiPersonale($this) {
   // Inline function 'kotlin.runCatching' call
   var tmp;
   try {
-    var tmp0_safe_receiver = $this.k4l_1.lc('cartellino-custom-theme');
+    var tmp0_safe_receiver = $this.d4m_1.lc('cartellino-custom-theme');
     var tmp_0;
     if (tmp0_safe_receiver == null) {
       tmp_0 = null;
@@ -493,17 +520,17 @@ function leggiPersonale($this) {
   return readCustomTheme(tmp$ret$6);
 }
 function _set_scelte__31bc0h($this, _set____db54di) {
-  var tmp0 = $this.s4l_1;
+  var tmp0 = $this.l4m_1;
   var tmp = KMutableProperty1;
   var tmp_0 = Aspetto$_get_scelte_$ref_h6nniq();
   // Inline function 'androidx.compose.runtime.setValue' call
   getPropertyCallableRef('scelte', 1, tmp, tmp_0, Aspetto$_set_scelte_$ref_24f2di());
-  tmp0.a2n(_set____db54di);
+  tmp0.t2n(_set____db54di);
   return Unit_instance;
 }
 function Aspetto$_get_tema_$ref_3wlfu9() {
   return constructCallableReference(function (p0) {
-    return p0.t4l();
+    return p0.m4m();
   }, 1, 0, 58);
 }
 function Aspetto$_set_tema_$ref_gphrb1() {
@@ -514,7 +541,7 @@ function Aspetto$_set_tema_$ref_gphrb1() {
 }
 function Aspetto$_get_modo_$ref_kr47m1() {
   return constructCallableReference(function (p0) {
-    return p0.u4l();
+    return p0.n4m();
   }, 1, 0, 60);
 }
 function Aspetto$_set_modo_$ref_xk0j2t() {
@@ -525,7 +552,7 @@ function Aspetto$_set_modo_$ref_xk0j2t() {
 }
 function Aspetto$_get_personale_$ref_spng9t() {
   return constructCallableReference(function (p0) {
-    return p0.v4l();
+    return p0.o4m();
   }, 1, 0, 62);
 }
 function Aspetto$_set_personale_$ref_dhvxrh() {
@@ -536,7 +563,7 @@ function Aspetto$_set_personale_$ref_dhvxrh() {
 }
 function Aspetto$_get_scelte_$ref_h6nniq() {
   return constructCallableReference(function (p0) {
-    return p0.w4l();
+    return p0.p4m();
   }, 1, 0, 64);
 }
 function Aspetto$_set_scelte_$ref_24f2di() {
@@ -546,54 +573,54 @@ function Aspetto$_set_scelte_$ref_24f2di() {
   }, 2, 0, 65);
 }
 function Aspetto(memoria, negozio) {
-  this.k4l_1 = memoria;
-  this.l4l_1 = negozio;
-  this.m4l_1 = storedAppearance(this.k4l_1.lc('cartellino-theme'), this.k4l_1.lc('cartellino-dark-mode'));
-  this.n4l_1 = mutableStateOf(this.m4l_1.ve_1);
-  this.o4l_1 = mutableStateOf(this.m4l_1.we_1);
-  this.p4l_1 = mutableStateOf(leggiPersonale(this));
-  this.q4l_1 = mutableStateOf(null);
-  this.r4l_1 = mutableStateOf(leggiAnimazioni(this.k4l_1));
-  this.k4l_1.b4l('cartellino-theme', this.t4l());
-  this.k4l_1.b4l('cartellino-dark-mode', this.u4l());
-  this.s4l_1 = mutableStateOf(0);
+  this.d4m_1 = memoria;
+  this.e4m_1 = negozio;
+  this.f4m_1 = storedAppearance(this.d4m_1.lc('cartellino-theme'), this.d4m_1.lc('cartellino-dark-mode'));
+  this.g4m_1 = mutableStateOf(this.f4m_1.ve_1);
+  this.h4m_1 = mutableStateOf(this.f4m_1.we_1);
+  this.i4m_1 = mutableStateOf(leggiPersonale(this));
+  this.j4m_1 = mutableStateOf(null);
+  this.k4m_1 = mutableStateOf(leggiAnimazioni(this.d4m_1));
+  this.d4m_1.u4l('cartellino-theme', this.m4m());
+  this.d4m_1.u4l('cartellino-dark-mode', this.n4m());
+  this.l4m_1 = mutableStateOf(0);
 }
-protoOf(Aspetto).t4l = function () {
-  var tmp0 = this.n4l_1;
+protoOf(Aspetto).m4m = function () {
+  var tmp0 = this.g4m_1;
   var tmp = KMutableProperty1;
   var tmp_0 = Aspetto$_get_tema_$ref_3wlfu9();
   // Inline function 'androidx.compose.runtime.getValue' call
   getPropertyCallableRef('tema', 1, tmp, tmp_0, Aspetto$_set_tema_$ref_gphrb1());
-  return tmp0.s1();
+  return tmp0.y();
 };
-protoOf(Aspetto).u4l = function () {
-  var tmp0 = this.o4l_1;
+protoOf(Aspetto).n4m = function () {
+  var tmp0 = this.h4m_1;
   var tmp = KMutableProperty1;
   var tmp_0 = Aspetto$_get_modo_$ref_kr47m1();
   // Inline function 'androidx.compose.runtime.getValue' call
   getPropertyCallableRef('modo', 1, tmp, tmp_0, Aspetto$_set_modo_$ref_xk0j2t());
-  return tmp0.s1();
+  return tmp0.y();
 };
-protoOf(Aspetto).v4l = function () {
-  var tmp0 = this.p4l_1;
+protoOf(Aspetto).o4m = function () {
+  var tmp0 = this.i4m_1;
   var tmp = KMutableProperty1;
   var tmp_0 = Aspetto$_get_personale_$ref_spng9t();
   // Inline function 'androidx.compose.runtime.getValue' call
   getPropertyCallableRef('personale', 1, tmp, tmp_0, Aspetto$_set_personale_$ref_dhvxrh());
-  return tmp0.s1();
+  return tmp0.y();
 };
-protoOf(Aspetto).w4l = function () {
-  var tmp0 = this.s4l_1;
+protoOf(Aspetto).p4m = function () {
+  var tmp0 = this.l4m_1;
   var tmp = KMutableProperty1;
   var tmp_0 = Aspetto$_get_scelte_$ref_h6nniq();
   // Inline function 'androidx.compose.runtime.getValue' call
   getPropertyCallableRef('scelte', 1, tmp, tmp_0, Aspetto$_set_scelte_$ref_24f2di());
-  return tmp0.s1();
+  return tmp0.y();
 };
-protoOf(Aspetto).x4l = function () {
+protoOf(Aspetto).q4m = function () {
   // Inline function 'kotlin.let' call
-  this.w4l();
-  var tmp0_safe_receiver = this.k4l_1.lc('cartellino-calendar-clock');
+  this.p4m();
+  var tmp0_safe_receiver = this.d4m_1.lc('cartellino-calendar-clock');
   var tmp;
   if (tmp0_safe_receiver == null) {
     tmp = null;
@@ -608,13 +635,13 @@ var app_cartellino_ui_app_Riavvio$stable;
 var app_cartellino_ui_app_Salvataggi$stable;
 var app_cartellino_ui_app_Animazioni$stable;
 function Animazioni(spente) {
-  this.y4l_1 = spente;
+  this.r4m_1 = spente;
 }
-protoOf(Animazioni).z4l = function (id) {
-  return !movimentoRidotto() && !this.y4l_1.t(id);
+protoOf(Animazioni).s4m = function (id) {
+  return !movimentoRidotto() && !this.r4m_1.t(id);
 };
-protoOf(Animazioni).a4m = function () {
-  return !this.y4l_1.t('haptics');
+protoOf(Animazioni).t4m = function () {
+  return !this.r4m_1.t('haptics');
 };
 function leggiAnimazioni(memoria) {
   var tmp;
@@ -636,18 +663,18 @@ function leggiAnimazioni(memoria) {
       // Inline function 'kotlin.collections.filterValues' call
       var result = LinkedHashMap_init_$Create$_0();
       // Inline function 'kotlin.collections.iterator' call
-      var _iterator__ex2g4s = tmp1_safe_receiver.y1().i();
+      var _iterator__ex2g4s = tmp1_safe_receiver.w().i();
       while (_iterator__ex2g4s.j()) {
         var entry = _iterator__ex2g4s.k();
-        var it = entry.s1();
+        var it = entry.y();
         if (equals(it, JsonPrimitive_1(false))) {
-          result.f2(entry.r1(), entry.s1());
+          result.f2(entry.x(), entry.y());
         }
       }
       tmp_2 = result;
     }
     var tmp2_safe_receiver = tmp_2;
-    var tmp3_elvis_lhs = tmp2_safe_receiver == null ? null : tmp2_safe_receiver.w1();
+    var tmp3_elvis_lhs = tmp2_safe_receiver == null ? null : tmp2_safe_receiver.x1();
     tmp = tmp3_elvis_lhs == null ? emptySet() : tmp3_elvis_lhs;
   } catch ($p) {
     var tmp_3;
@@ -679,7 +706,7 @@ var Sezione_STATISTICHE_instance;
 var Sezione_IMPOSTAZIONI_instance;
 function Sezione(name, ordinal, nome) {
   Enum.call(this, name, ordinal);
-  this.d4m_1 = nome;
+  this.w4m_1 = nome;
 }
 function Sezione_RIEPILOGO_getInstance() {
   static_init();
@@ -719,20 +746,20 @@ var MESI;
 function chiaveGiorno(ms) {
   _init_properties_Date_kt__3poiia();
   // Inline function 'kotlin.let' call
-  var it = OraLocale_getInstance().c22(ms);
-  return '' + it.d22_1 + '-' + two(it.e22_1 + 1 | 0) + '-' + two(it.f22_1);
+  var it = OraLocale_getInstance().o22(ms);
+  return '' + it.p22_1 + '-' + two(it.q22_1 + 1 | 0) + '-' + two(it.r22_1);
 }
 function two(n) {
   _init_properties_Date_kt__3poiia();
   return padStart(n.toString(), 2, _Char___init__impl__6a9atx(48));
 }
-function campiGiorno(key) {
-  _init_properties_Date_kt__3poiia();
-  return OraLocale_getInstance().c22(OraLocale_getInstance().x23(toInt(substring(key, 0, 4)), toInt(substring(key, 5, 7)) - 1 | 0, toInt(substring(key, 8, 10))));
-}
 function addDayKey(date, days) {
   _init_properties_Date_kt__3poiia();
-  return chiaveGiorno(OraLocale_getInstance().x23(toInt(substring(date, 0, 4)), toInt(substring(date, 5, 7)) - 1 | 0, toInt(substring(date, 8, 10)) + days | 0));
+  return chiaveGiorno(OraLocale_getInstance().q24(toInt(substring(date, 0, 4)), toInt(substring(date, 5, 7)) - 1 | 0, toInt(substring(date, 8, 10)) + days | 0));
+}
+function campiGiorno(key) {
+  _init_properties_Date_kt__3poiia();
+  return OraLocale_getInstance().o22(OraLocale_getInstance().q24(toInt(substring(key, 0, 4)), toInt(substring(key, 5, 7)) - 1 | 0, toInt(substring(key, 8, 10))));
 }
 function capitalize(s) {
   _init_properties_Date_kt__3poiia();
@@ -750,8 +777,8 @@ function capitalize(s) {
 function oraMinuti(ms) {
   _init_properties_Date_kt__3poiia();
   // Inline function 'kotlin.let' call
-  var it = OraLocale_getInstance().c22(ms);
-  return two(it.g22_1) + ':' + two(it.h22_1);
+  var it = OraLocale_getInstance().o22(ms);
+  return two(it.s22_1) + ':' + two(it.t22_1);
 }
 var properties_initialized_Date_kt_qv2nrk;
 function _init_properties_Date_kt__3poiia() {
@@ -767,25 +794,25 @@ var ultimoParental;
 var app_cartellino_ui_app_Limiti$stable;
 var app_cartellino_ui_app_AgendaGiorno$stable;
 function n($this, key) {
-  var tmp = $this.e4m_1.lc(key);
+  var tmp = $this.x4m_1.lc(key);
   var tmp0_safe_receiver = tmp instanceof JsonPrimitive ? tmp : null;
   var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : get_doubleOrNull(tmp0_safe_receiver);
   return tmp1_elvis_lhs == null ? 0.0 : tmp1_elvis_lhs;
 }
 function b($this, key) {
-  var tmp = $this.e4m_1.lc(key);
+  var tmp = $this.x4m_1.lc(key);
   var tmp0_safe_receiver = tmp instanceof JsonPrimitive ? tmp : null;
   var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : get_booleanOrNull(tmp0_safe_receiver);
   return tmp1_elvis_lhs == null ? false : tmp1_elvis_lhs;
 }
 function Limiti(json) {
-  this.e4m_1 = json;
-  this.f4m_1 = numberToInt(n(this, 'restMinutes'));
-  this.g4m_1 = b(this, 'bridgeOn');
-  this.h4m_1 = numberToInt(n(this, 'bridgeCover'));
-  this.i4m_1 = numberToInt(n(this, 'bridgeDays'));
+  this.x4m_1 = json;
+  this.y4m_1 = numberToInt(n(this, 'restMinutes'));
+  this.z4m_1 = b(this, 'bridgeOn');
+  this.a4n_1 = numberToInt(n(this, 'bridgeCover'));
+  this.b4n_1 = numberToInt(n(this, 'bridgeDays'));
   var tmp = this;
-  var tmp_0 = this.e4m_1.lc('bridgeDaysBy');
+  var tmp_0 = this.x4m_1.lc('bridgeDaysBy');
   var tmp0_safe_receiver = tmp_0 instanceof JsonArray ? tmp_0 : null;
   var tmp_1;
   if (tmp0_safe_receiver == null) {
@@ -804,29 +831,29 @@ function Limiti(json) {
     }
     tmp_1 = destination;
   }
-  tmp.j4m_1 = tmp_1;
-  this.k4m_1 = b(this, 'comportoOn');
-  this.l4m_1 = numberToInt(n(this, 'comportoRecent'));
-  this.m4m_1 = numberToInt(n(this, 'comportoBefore'));
-  this.n4m_1 = b(this, 'overtimeOn');
-  this.o4m_1 = numberToInt(n(this, 'overtimeWeek'));
-  this.p4m_1 = numberToInt(n(this, 'overtimeMonth'));
-  this.q4m_1 = numberToInt(n(this, 'overtimeRolling'));
-  this.r4m_1 = numberToInt(n(this, 'overtimeWarn'));
-  this.s4m_1 = b(this, 'averageOn');
-  this.t4m_1 = numberToInt(n(this, 'averageMax'));
-  this.u4m_1 = b(this, 'restOn');
-  this.v4m_1 = b(this, 'daysOn');
-  this.w4m_1 = numberToInt(n(this, 'maxDays'));
-  this.x4m_1 = b(this, 'savedOn');
-  this.y4m_1 = n(this, 'savedPhoneDays');
-  this.z4m_1 = n(this, 'savedDropboxDays');
-  this.a4n_1 = b(this, 'missingOn');
-  this.b4n_1 = b(this, 'unjustifiedOn');
-  this.c4n_1 = numberToInt(n(this, 'timerA'));
-  this.d4n_1 = numberToInt(n(this, 'timerB'));
-  this.e4n_1 = this.e4m_1.lc('parental');
-  this.f4n_1 = readParentalLeave(this.e4n_1);
+  tmp.c4n_1 = tmp_1;
+  this.d4n_1 = b(this, 'comportoOn');
+  this.e4n_1 = numberToInt(n(this, 'comportoRecent'));
+  this.f4n_1 = numberToInt(n(this, 'comportoBefore'));
+  this.g4n_1 = b(this, 'overtimeOn');
+  this.h4n_1 = numberToInt(n(this, 'overtimeWeek'));
+  this.i4n_1 = numberToInt(n(this, 'overtimeMonth'));
+  this.j4n_1 = numberToInt(n(this, 'overtimeRolling'));
+  this.k4n_1 = numberToInt(n(this, 'overtimeWarn'));
+  this.l4n_1 = b(this, 'averageOn');
+  this.m4n_1 = numberToInt(n(this, 'averageMax'));
+  this.n4n_1 = b(this, 'restOn');
+  this.o4n_1 = b(this, 'daysOn');
+  this.p4n_1 = numberToInt(n(this, 'maxDays'));
+  this.q4n_1 = b(this, 'savedOn');
+  this.r4n_1 = n(this, 'savedPhoneDays');
+  this.s4n_1 = n(this, 'savedDropboxDays');
+  this.t4n_1 = b(this, 'missingOn');
+  this.u4n_1 = b(this, 'unjustifiedOn');
+  this.v4n_1 = numberToInt(n(this, 'timerA'));
+  this.w4n_1 = numberToInt(n(this, 'timerB'));
+  this.x4n_1 = this.x4m_1.lc('parental');
+  this.y4n_1 = readParentalLeave(this.x4n_1);
 }
 function leggiLimiti(memoria) {
   return new Limiti(readRestLimits(leggi(memoria, 'cartellino-rest-limits')));
@@ -864,8 +891,8 @@ function leggi(memoria, key) {
 function salutoDiOggi(a, memoria, date, adesso) {
   var limiti = leggiLimiti(memoria);
   var oggi = chiaveGiorno(adesso);
-  var parental = limiti.f4n_1;
-  var leaves = parental.p1q_1 ? parentalLeave(parental, new LeaveData(a.f4l_1, a.e4l_1, a.h4l_1, oggi)) : emptyList();
+  var parental = limiti.y4n_1;
+  var leaves = parental.p1q_1 ? parentalLeave(parental, new LeaveData(a.y4l_1, a.x4l_1, a.a4m_1, oggi)) : emptyList();
   // Inline function 'kotlin.collections.map' call
   var this_0 = parental.t1q_1;
   // Inline function 'kotlin.collections.mapTo' call
@@ -873,7 +900,7 @@ function salutoDiOggi(a, memoria, date, adesso) {
   var _iterator__ex2g4s = this_0.i();
   while (_iterator__ex2g4s.j()) {
     var item = _iterator__ex2g4s.k();
-    var tmp$ret$2 = sickChildYear(parental.t1q_1, item, a.f4l_1, toInt(substring(oggi, 0, 4)), oggi);
+    var tmp$ret$2 = sickChildYear(parental.t1q_1, item, a.y4l_1, toInt(substring(oggi, 0, 4)), oggi);
     destination.h(tmp$ret$2);
   }
   var sick = destination;
@@ -881,7 +908,7 @@ function salutoDiOggi(a, memoria, date, adesso) {
   var year = toInt(substring(date, 0, 4));
   var monthIndex = toInt(substring(date, 5, 7)) - 1 | 0;
   // Inline function 'kotlin.collections.filter' call
-  var tmp0 = a.f4l_1.x1();
+  var tmp0 = a.y4l_1.y1();
   // Inline function 'kotlin.collections.filterTo' call
   var destination_0 = ArrayList_init_$Create$();
   var _iterator__ex2g4s_0 = tmp0.i();
@@ -902,10 +929,10 @@ function salutoDiOggi(a, memoria, date, adesso) {
       destination_1.h(element_0);
     }
   }
-  var used = summarize(destination_1, a.j4l_1, a.e4l_1, a.h4l_1);
-  var tmp = summarize(inYear, a.j4l_1, a.e4l_1, a.h4l_1);
-  var tmp0_elvis_lhs = a.i4l_1.v1(year.toString());
-  var balance = monthBalanceNumbers(year, monthIndex, used, tmp, a.e4l_1, tmp0_elvis_lhs == null ? get_EMPTY_QUOTA() : tmp0_elvis_lhs, a.h4l_1);
+  var used = summarize(destination_1, a.c4m_1, a.x4l_1, a.a4m_1);
+  var tmp = summarize(inYear, a.c4m_1, a.x4l_1, a.a4m_1);
+  var tmp0_elvis_lhs = a.b4m_1.w1(year.toString());
+  var balance = monthBalanceNumbers(year, monthIndex, used, tmp, a.x4l_1, tmp0_elvis_lhs == null ? get_EMPTY_QUOTA() : tmp0_elvis_lhs, a.a4m_1);
   // Inline function 'kotlin.collections.map' call
   // Inline function 'kotlin.collections.mapTo' call
   var destination_2 = ArrayList_init_$Create$_0(collectionSizeOrDefault(leaves, 10));
@@ -945,27 +972,27 @@ function salutoDiOggi(a, memoria, date, adesso) {
     destination_4.h(tmp$ret$17);
   }
   var tmp_3 = destination_4;
-  var tmp_4 = comportoCount(a.f4l_1.x1(), comportoReference(oggi, a.f4l_1.x1())).p1p_1;
+  var tmp_4 = comportoCount(a.y4l_1.y1(), comportoReference(oggi, a.y4l_1.y1())).p1p_1;
   // Inline function 'kotlin.collections.map' call
   // Inline function 'kotlin.collections.mapTo' call
   var destination_5 = ArrayList_init_$Create$_0(collectionSizeOrDefault(balance, 10));
   var _iterator__ex2g4s_5 = balance.i();
   while (_iterator__ex2g4s_5.j()) {
     var item_3 = _iterator__ex2g4s_5.k();
-    var tmp0_safe_receiver = item_3.k20_1;
-    var tmp$ret$20 = new BalanceCount(item_3.g20_1.p20_1, tmp0_safe_receiver == null ? null : tmp0_safe_receiver);
+    var tmp0_safe_receiver = item_3.p20_1;
+    var tmp$ret$20 = new BalanceCount(item_3.l20_1.w1z_1, tmp0_safe_receiver == null ? null : tmp0_safe_receiver);
     destination_5.h(tmp$ret$20);
   }
   var counts = countLines(new GreetingCounts(tmp_0, tmp_2, tmp_3, tmp_4, destination_5), date);
   var tmp_5;
-  if (!limiti.g4m_1) {
+  if (!limiti.z4m_1) {
     tmp_5 = null;
   } else {
-    tmp_5 = firstOrNull(findBridges(a.f4l_1, date, a.j4l_1, salutoDiOggi$lambda(a), 1, new BridgeChoice(limiti.h4m_1, limiti.i4m_1, limiti.j4m_1)));
+    tmp_5 = firstOrNull(findBridges(a.y4l_1, date, a.c4m_1, salutoDiOggi$lambda(a), 1, new BridgeChoice(limiti.a4n_1, limiti.b4n_1, limiti.c4n_1)));
   }
   var bridge = tmp_5;
   var agenda = agendaGiorno(a, memoria, limiti, date, oggi);
-  var tmp1_safe_receiver = a.g4l_1.v1(date);
+  var tmp1_safe_receiver = a.z4l_1.w1(date);
   var tmp_6;
   if (tmp1_safe_receiver == null) {
     tmp_6 = null;
@@ -983,7 +1010,7 @@ function salutoDiOggi(a, memoria, date, adesso) {
   var tmp2_elvis_lhs = tmp_6;
   var tmp_8;
   if (tmp2_elvis_lhs == null) {
-    var tmp3_safe_receiver = a.f4l_1.v1(date);
+    var tmp3_safe_receiver = a.y4l_1.w1(date);
     // Inline function 'kotlin.text.orEmpty' call
     var tmp0_elvis_lhs_0 = tmp3_safe_receiver == null ? null : tmp3_safe_receiver.l1q_1;
     tmp_8 = tmp0_elvis_lhs_0 == null ? '' : tmp0_elvis_lhs_0;
@@ -992,7 +1019,7 @@ function salutoDiOggi(a, memoria, date, adesso) {
   }
   var tmp_9 = splitNotes(tmp_8);
   // Inline function 'kotlin.collections.map' call
-  var this_2 = agenda.g4n_1;
+  var this_2 = agenda.z4n_1;
   // Inline function 'kotlin.collections.mapTo' call
   var destination_6 = ArrayList_init_$Create$_0(collectionSizeOrDefault(this_2, 10));
   var _iterator__ex2g4s_6 = this_2.i();
@@ -1003,7 +1030,7 @@ function salutoDiOggi(a, memoria, date, adesso) {
   }
   var tmp_10 = destination_6;
   // Inline function 'kotlin.collections.map' call
-  var this_3 = agenda.h4n_1;
+  var this_3 = agenda.a4o_1;
   // Inline function 'kotlin.collections.mapTo' call
   var destination_7 = ArrayList_init_$Create$_0(collectionSizeOrDefault(this_3, 10));
   var _iterator__ex2g4s_7 = this_3.i();
@@ -1018,9 +1045,12 @@ function salutoDiOggi(a, memoria, date, adesso) {
     tmp_12 = null;
   } else {
     // Inline function 'kotlin.let' call
-    tmp_12 = new GreetingBridge(bridge.u22_1, bridge.v22_1, bridge.w22_1, bridge.x22_1);
+    tmp_12 = new GreetingBridge(bridge.g23_1, bridge.h23_1, bridge.i23_1, bridge.j23_1);
   }
-  return greeting(new GreetingInput(a.f4l_1, adesso, a.e4l_1, a.h4l_1, a.j4l_1, tmp_9, tmp_10, tmp_11, limiti.f4m_1, tmp_12, counts));
+  return greeting(new GreetingInput(a.y4l_1, adesso, a.x4l_1, a.a4m_1, a.c4m_1, tmp_9, tmp_10, tmp_11, limiti.y4m_1, tmp_12, counts));
+}
+function app_cartellino_ui_app_Limiti$stableprop_getter() {
+  return app_cartellino_ui_app_Limiti$stable;
 }
 function childName(settings, id) {
   var tmp0 = settings.t1q_1;
@@ -1094,9 +1124,9 @@ function openRequests(results, today) {
 }
 function AgendaGiorno(reminders, alerts, alertIds) {
   alertIds = alertIds === VOID ? emptyList() : alertIds;
-  this.g4n_1 = reminders;
-  this.h4n_1 = alerts;
-  this.i4n_1 = alertIds;
+  this.z4n_1 = reminders;
+  this.a4o_1 = alerts;
+  this.b4o_1 = alertIds;
 }
 function agendaGiorno(a, memoria, limiti, date, oggi) {
   var notices = readCustomNotices(memoria.lc('cartellino-custom-notices'));
@@ -1113,7 +1143,7 @@ function agendaGiorno(a, memoria, limiti, date, oggi) {
     var _iterator__ex2g4s_0 = this_0.i();
     while (_iterator__ex2g4s_0.j()) {
       var item = _iterator__ex2g4s_0.k();
-      var tmp$ret$5 = new Triple(element.f23_1, item, element.r23_1);
+      var tmp$ret$5 = new Triple(element.y23_1, item, element.k24_1);
       destination_0.h(tmp$ret$5);
     }
     var list = destination_0;
@@ -1124,7 +1154,7 @@ function agendaGiorno(a, memoria, limiti, date, oggi) {
   var tmp = agendaGiorno$lambda;
   var tmp$ret$7 = new sam$kotlin_Comparator$0(tmp);
   var reminders = sortedWith(destination, tmp$ret$7);
-  var data = datiRegole(a, oggi, limiti.e4n_1);
+  var data = datiRegole(a, oggi, limiti.x4n_1);
   // Inline function 'kotlin.collections.filter' call
   var tmp0 = readRules(leggi(memoria, 'cartellino-rules'));
   // Inline function 'kotlin.collections.filterTo' call
@@ -1132,7 +1162,7 @@ function agendaGiorno(a, memoria, limiti, date, oggi) {
   var _iterator__ex2g4s_1 = tmp0.i();
   while (_iterator__ex2g4s_1.j()) {
     var element_0 = _iterator__ex2g4s_1.k();
-    if (element_0.z26_1) {
+    if (element_0.s27_1) {
       destination_1.h(element_0);
     }
   }
@@ -1145,16 +1175,16 @@ function agendaGiorno(a, memoria, limiti, date, oggi) {
     var tmp_0;
     var tmp_1;
     // Inline function 'kotlin.text.isEmpty' call
-    var this_1 = element_1.l27_1;
+    var this_1 = element_1.e28_1;
     if (charSequenceLength(this_1) === 0) {
       tmp_1 = true;
     } else {
-      tmp_1 = isNaN_0(jsDateParse(element_1.l27_1));
+      tmp_1 = isNaN_0(jsDateParse(element_1.e28_1));
     }
     if (tmp_1) {
       tmp_0 = true;
     } else {
-      tmp_0 = compareTo(chiaveGiorno(jsDateParse(element_1.l27_1)), date) <= 0;
+      tmp_0 = compareTo(chiaveGiorno(jsDateParse(element_1.e28_1)), date) <= 0;
     }
     if (tmp_0) {
       destination_2.h(element_1);
@@ -1201,7 +1231,7 @@ function agendaGiorno(a, memoria, limiti, date, oggi) {
     var _iterator__ex2g4s_4 = tmp0_1.i();
     while (_iterator__ex2g4s_4.j()) {
       var element_3 = _iterator__ex2g4s_4.k();
-      if (element_3.y24_1 === date) {
+      if (element_3.r25_1 === date) {
         destination_4.h(element_3);
       }
     }
@@ -1212,7 +1242,7 @@ function agendaGiorno(a, memoria, limiti, date, oggi) {
     while (_iterator__ex2g4s_5.j()) {
       var item_0 = _iterator__ex2g4s_5.k();
       // Inline function 'kotlin.text.ifEmpty' call
-      var this_2 = element_2.b27_1;
+      var this_2 = element_2.u27_1;
       var tmp_4;
       // Inline function 'kotlin.text.isEmpty' call
       if (charSequenceLength(this_2) === 0) {
@@ -1221,7 +1251,7 @@ function agendaGiorno(a, memoria, limiti, date, oggi) {
         tmp_4 = this_2;
       }
       var tmp$ret$29 = tmp_4;
-      var tmp$ret$28 = new Triple(item_0.z24_1, new GreetingAlert(tmp$ret$29, item_0.a25_1), element_2.y26_1);
+      var tmp$ret$28 = new Triple(item_0.s25_1, new GreetingAlert(tmp$ret$29, item_0.t25_1), element_2.r27_1);
       destination_5.h(tmp$ret$28);
     }
     var list_0 = destination_5;
@@ -1265,22 +1295,22 @@ function datiRegole(a, oggi, parental) {
     if (aa === a && o === oggi && equals(ultimoParental, parental))
       return d;
   }
-  var d_0 = new RuleData(a.f4l_1, a.g4l_1, a.j4l_1, a.e4l_1, a.h4l_1, a.i4l_1, oggi, VOID, parental);
+  var d_0 = new RuleData(a.y4l_1, a.z4l_1, a.c4m_1, a.x4l_1, a.a4m_1, a.b4m_1, oggi, VOID, parental);
   ultimiDatiRegole = new Triple(a, oggi, d_0);
   ultimoParental = parental;
   return d_0;
 }
 function sam$kotlin_Comparator$0(function_0) {
-  this.j4n_1 = function_0;
+  this.c4o_1 = function_0;
 }
 protoOf(sam$kotlin_Comparator$0).zc = function (a, b) {
-  return this.j4n_1(a, b);
+  return this.c4o_1(a, b);
 };
 protoOf(sam$kotlin_Comparator$0).compare = function (a, b) {
   return this.zc(a, b);
 };
 protoOf(sam$kotlin_Comparator$0).s2 = function () {
-  return this.j4n_1;
+  return this.c4o_1;
 };
 protoOf(sam$kotlin_Comparator$0).equals = function (other) {
   var tmp;
@@ -1305,7 +1335,7 @@ function salutoDiOggi$nameOf(many, parental, id) {
 }
 function salutoDiOggi$lambda($a) {
   return function (day) {
-    return contractRules(contractForMonth($a.e4l_1, substring(day, 0, 7), $a.h4l_1)).c1v_1;
+    return contractRules(contractForMonth($a.x4l_1, substring(day, 0, 7), $a.a4m_1)).c1v_1;
   };
 }
 function agendaGiorno$lambda(a, b) {
@@ -1319,6 +1349,599 @@ function agendaGiorno$lambda_0(a, b) {
   var tmp = a.lj_1;
   var tmp$ret$2 = b.lj_1;
   return compareValues(tmp, tmp$ret$2);
+}
+function get_NOMI_PONTI() {
+  _init_properties_DatiPonti_kt__9k5da8();
+  return NOMI_PONTI;
+}
+var NOMI_PONTI;
+function datiQuantoTiResta(a, year, monthIndex) {
+  _init_properties_DatiPonti_kt__9k5da8();
+  // Inline function 'kotlin.collections.filter' call
+  var tmp0 = a.y4l_1.y1();
+  // Inline function 'kotlin.collections.filterTo' call
+  var destination = ArrayList_init_$Create$();
+  var _iterator__ex2g4s = tmp0.i();
+  while (_iterator__ex2g4s.j()) {
+    var element = _iterator__ex2g4s.k();
+    if (startsWith(element.t1p_1, '' + year + '-')) {
+      destination.h(element);
+    }
+  }
+  var inYear = destination;
+  var yearLedger = summarize(inYear, a.c4m_1, a.x4l_1, a.a4m_1);
+  // Inline function 'kotlin.collections.filter' call
+  // Inline function 'kotlin.collections.filterTo' call
+  var destination_0 = ArrayList_init_$Create$();
+  var _iterator__ex2g4s_0 = inYear.i();
+  while (_iterator__ex2g4s_0.j()) {
+    var element_0 = _iterator__ex2g4s_0.k();
+    if ((toInt(substring(element_0.t1p_1, 5, 7)) - 1 | 0) <= monthIndex) {
+      destination_0.h(element_0);
+    }
+  }
+  var usedLedger = summarize(destination_0, a.c4m_1, a.x4l_1, a.a4m_1);
+  // Inline function 'kotlin.collections.filter' call
+  // Inline function 'kotlin.collections.filterTo' call
+  var destination_1 = ArrayList_init_$Create$();
+  var _iterator__ex2g4s_1 = inYear.i();
+  while (_iterator__ex2g4s_1.j()) {
+    var element_1 = _iterator__ex2g4s_1.k();
+    if (inMonth(element_1.t1p_1, year, monthIndex)) {
+      destination_1.h(element_1);
+    }
+  }
+  var meals = summarize(destination_1, a.c4m_1, a.x4l_1, a.a4m_1).s1y_1;
+  var tmp0_elvis_lhs = a.b4m_1.w1(year.toString());
+  return to(monthBalanceRows(year, monthIndex, usedLedger, yearLedger, a.x4l_1, tmp0_elvis_lhs == null ? get_EMPTY_QUOTA() : tmp0_elvis_lhs, a.a4m_1), meals);
+}
+function datiPonti(a, limiti, today, esempio) {
+  esempio = esempio === VOID ? false : esempio;
+  _init_properties_DatiPonti_kt__9k5da8();
+  if (!limiti.z4m_1 && !esempio)
+    return emptyList();
+  var bridges = findBridges(a.y4l_1, today, a.c4m_1, datiPonti$lambda(a), 2147483647, new BridgeChoice(limiti.a4n_1, limiti.b4n_1, limiti.c4n_1));
+  if (bridges.r())
+    return emptyList();
+  var years = HashMap_init_$Create$();
+  // Inline function 'kotlin.collections.map' call
+  var this_0 = bridgeGroups(bridges);
+  // Inline function 'kotlin.collections.mapTo' call
+  var destination = ArrayList_init_$Create$_0(collectionSizeOrDefault(this_0, 10));
+  var _iterator__ex2g4s = this_0.i();
+  while (_iterator__ex2g4s.j()) {
+    var item = _iterator__ex2g4s.k();
+    // Inline function 'kotlin.collections.map' call
+    // Inline function 'kotlin.collections.mapTo' call
+    var destination_0 = ArrayList_init_$Create$_0(collectionSizeOrDefault(item, 10));
+    var _iterator__ex2g4s_0 = item.i();
+    while (_iterator__ex2g4s_0.j()) {
+      var item_0 = _iterator__ex2g4s_0.k();
+      // Inline function 'kotlin.collections.filter' call
+      var tmp0 = datiPonti$leftIn(years, a, today, toInt(substring(item_0.j23_1.m(0), 0, 4)));
+      // Inline function 'kotlin.collections.filterTo' call
+      var destination_1 = ArrayList_init_$Create$();
+      var _iterator__ex2g4s_1 = tmp0.i();
+      while (_iterator__ex2g4s_1.j()) {
+        var element = _iterator__ex2g4s_1.k();
+        if (get_NOMI_PONTI().u1(element.l20_1)) {
+          destination_1.h(element);
+        }
+      }
+      // Inline function 'kotlin.collections.map' call
+      // Inline function 'kotlin.collections.mapTo' call
+      var destination_2 = ArrayList_init_$Create$_0(collectionSizeOrDefault(destination_1, 10));
+      var _iterator__ex2g4s_2 = destination_1.i();
+      while (_iterator__ex2g4s_2.j()) {
+        var item_1 = _iterator__ex2g4s_2.k();
+        var tmp$ret$11 = new BridgeLeftItem(getValue(get_NOMI_PONTI(), item_1.l20_1), item_1.m20_1, item_1.p20_1);
+        destination_2.h(tmp$ret$11);
+      }
+      var left = destination_2;
+      var tmp$ret$5 = to(item_0, bridgeOptions(item_0, left, 12));
+      destination_0.h(tmp$ret$5);
+    }
+    destination.h(destination_0);
+  }
+  return destination;
+}
+function datiPonti$lambda($a) {
+  return function (day) {
+    return contractRules(contractForMonth($a.x4l_1, substring(day, 0, 7), $a.a4m_1)).c1v_1;
+  };
+}
+function datiPonti$leftIn(years, $a, $today, year) {
+  // Inline function 'kotlin.collections.getOrPut' call
+  var value = years.w1(year);
+  var tmp;
+  if (value == null) {
+    // Inline function 'kotlin.collections.filter' call
+    var tmp0 = $a.y4l_1.y1();
+    // Inline function 'kotlin.collections.filterTo' call
+    var destination = ArrayList_init_$Create$();
+    var _iterator__ex2g4s = tmp0.i();
+    while (_iterator__ex2g4s.j()) {
+      var element = _iterator__ex2g4s.k();
+      if (startsWith(element.t1p_1, '' + year + '-')) {
+        destination.h(element);
+      }
+    }
+    var inYear = destination;
+    var monthIndex = year.toString() === substring($today, 0, 4) ? toInt(substring($today, 5, 7)) - 1 | 0 : 0;
+    // Inline function 'kotlin.collections.filter' call
+    // Inline function 'kotlin.collections.filterTo' call
+    var destination_0 = ArrayList_init_$Create$();
+    var _iterator__ex2g4s_0 = inYear.i();
+    while (_iterator__ex2g4s_0.j()) {
+      var element_0 = _iterator__ex2g4s_0.k();
+      if ((toInt(substring(element_0.t1p_1, 5, 7)) - 1 | 0) <= monthIndex) {
+        destination_0.h(element_0);
+      }
+    }
+    var used = summarize(destination_0, $a.c4m_1, $a.x4l_1, $a.a4m_1);
+    var tmp_0 = summarize(inYear, $a.c4m_1, $a.x4l_1, $a.a4m_1);
+    var tmp0_elvis_lhs = $a.b4m_1.w1(year.toString());
+    var answer = monthBalanceNumbers(year, monthIndex, used, tmp_0, $a.x4l_1, tmp0_elvis_lhs == null ? get_EMPTY_QUOTA() : tmp0_elvis_lhs, $a.a4m_1);
+    years.f2(year, answer);
+    tmp = answer;
+  } else {
+    tmp = value;
+  }
+  return tmp;
+}
+var properties_initialized_DatiPonti_kt_vd3hb6;
+function _init_properties_DatiPonti_kt__9k5da8() {
+  if (!properties_initialized_DatiPonti_kt_vd3hb6) {
+    properties_initialized_DatiPonti_kt_vd3hb6 = true;
+    NOMI_PONTI = mapOf([to(BalanceKey_FERIE_getInstance(), 'Ferie'), to(BalanceKey_PERMESSO_getInstance(), 'Permesso'), to(BalanceKey_EX_FESTIVITA_getInstance(), 'Ex festivit\xE0'), to(BalanceKey_BANCA_ORE_getInstance(), 'Banca ore')]);
+  }
+}
+var app_cartellino_ui_app_NumeriDellaSettimana$stable;
+var app_cartellino_ui_app_RigaTetto$stable;
+var app_cartellino_ui_app_TettoStraordinari$stable;
+var app_cartellino_ui_app_Turno$stable;
+var app_cartellino_ui_app_DatiRiposo$stable;
+function TettoStraordinari(rows, warn, on, from, until) {
+  this.d4o_1 = rows;
+  this.e4o_1 = warn;
+  this.f4o_1 = on;
+  this.g4o_1 = from;
+  this.h4o_1 = until;
+}
+function tettoStraordinari(a, limiti, now, end, monthIndex, day, esempio) {
+  esempio = esempio === VOID ? false : esempio;
+  var today = chiaveGiorno(now);
+  if (esempio)
+    return new TettoStraordinari(listOf([new RigaTetto('Settimana', 'della settimana', 240, 120, 480), new RigaTetto('Mese', 'del mese', 1560, 360, 2400), new RigaTetto('Anno', "dell'anno", 8880, 360, 15000)]), 80, true, substring(today, 0, 4) + '-01-01', substring(today, 0, 4) + '-12-31');
+  var all = a.y4l_1.y1();
+  // Inline function 'kotlin.collections.mutableListOf' call
+  var rows = ArrayList_init_$Create$();
+  var year = toInt(substring(end, 0, 4));
+  var periodFrom = !(monthIndex == null) ? '' + year + '-' + two_0(monthIndex + 1 | 0) + '-01' : '' + year + '-01-01';
+  var weekDay = day == null ? compareTo(periodFrom, today) <= 0 && compareTo(today, end) <= 0 ? today : null : day;
+  if (!(weekDay == null) && limiti.h4n_1 > 0) {
+    var monday = first(settimanaDi(weekDay));
+    var _destruct__k2r9zo = tettoStraordinari$sum(a, today, all, now, monday, addDayKey(monday, 6), false);
+    var d = _destruct__k2r9zo.pe();
+    var l = _destruct__k2r9zo.qe();
+    // Inline function 'kotlin.collections.plusAssign' call
+    var element = new RigaTetto('Settimana', 'della settimana', d, l, limiti.h4n_1);
+    rows.h(element);
+  }
+  if (!(monthIndex == null) && limiti.i4n_1 > 0) {
+    var first_0 = '' + year + '-' + two_0(monthIndex + 1 | 0) + '-01';
+    var last = addDayKey(monthIndex === 11 ? '' + (year + 1 | 0) + '-01-01' : '' + year + '-' + two_0(monthIndex + 2 | 0) + '-01', -1);
+    var _destruct__k2r9zo_0 = tettoStraordinari$sum(a, today, all, now, first_0, last, false);
+    var d_0 = _destruct__k2r9zo_0.pe();
+    var l_0 = _destruct__k2r9zo_0.qe();
+    // Inline function 'kotlin.collections.plusAssign' call
+    var element_0 = new RigaTetto('Mese', 'di ' + get_MESI().m(monthIndex), d_0, l_0, limiti.i4n_1);
+    rows.h(element_0);
+  }
+  var yearFrom = '' + year + '-01-01';
+  var yearTo = '' + year + '-12-31';
+  if (limiti.j4n_1 > 0) {
+    var _destruct__k2r9zo_1 = tettoStraordinari$sum(a, today, all, now, yearFrom, yearTo, false);
+    var d_1 = _destruct__k2r9zo_1.pe();
+    var l_1 = _destruct__k2r9zo_1.qe();
+    // Inline function 'kotlin.collections.plusAssign' call
+    var element_1 = new RigaTetto('Anno', 'del ' + year, d_1, l_1, limiti.j4n_1);
+    rows.h(element_1);
+  }
+  return new TettoStraordinari(rows, limiti.k4n_1, limiti.g4n_1, yearFrom, yearTo);
+}
+function RigaTetto(label, where, done, later, cap) {
+  this.i4o_1 = label;
+  this.j4o_1 = where;
+  this.k4o_1 = done;
+  this.l4o_1 = later;
+  this.m4o_1 = cap;
+}
+function app_cartellino_ui_app_TettoStraordinari$stableprop_getter() {
+  return app_cartellino_ui_app_TettoStraordinari$stable;
+}
+function settimanaDi(date) {
+  var lunedi = addDayKey(date, -(campiGiorno(date).u22_1 - 1 | 0) | 0);
+  // Inline function 'kotlin.collections.List' call
+  // Inline function 'kotlin.collections.MutableList' call
+  var list = ArrayList_init_$Create$_0(7);
+  // Inline function 'kotlin.repeat' call
+  var inductionVariable = 0;
+  if (inductionVariable < 7)
+    do {
+      var index = inductionVariable;
+      inductionVariable = inductionVariable + 1 | 0;
+      var tmp$ret$4 = addDayKey(lunedi, index);
+      list.h(tmp$ret$4);
+    }
+     while (inductionVariable < 7);
+  return list;
+}
+function NumeriDellaSettimana(days, done, later, target, justified, facts) {
+  this.n4o_1 = days;
+  this.o4o_1 = done;
+  this.p4o_1 = later;
+  this.q4o_1 = target;
+  this.r4o_1 = justified;
+  this.s4o_1 = facts;
+}
+function numeriDellaSettimana(a, monday, today, now) {
+  // Inline function 'kotlin.collections.List' call
+  // Inline function 'kotlin.collections.MutableList' call
+  var list = ArrayList_init_$Create$_0(7);
+  // Inline function 'kotlin.repeat' call
+  var inductionVariable = 0;
+  if (inductionVariable < 7)
+    do {
+      var index = inductionVariable;
+      inductionVariable = inductionVariable + 1 | 0;
+      var tmp$ret$4 = addDayKey(monday, index);
+      list.h(tmp$ret$4);
+    }
+     while (inductionVariable < 7);
+  var days = list;
+  var done = 0;
+  var later = 0;
+  var overtime = 0;
+  var supplementare = 0;
+  var nights = 0;
+  var free = 0;
+  var justified = LinkedHashMap_init_$Create$_0();
+  var target = imul(contractRules(numeriDellaSettimana$contractOf(a, monday)).c1v_1, 5);
+  // Inline function 'kotlin.collections.sumOf' call
+  var sum = 0;
+  var _iterator__ex2g4s = days.i();
+  while (_iterator__ex2g4s.j()) {
+    var element = _iterator__ex2g4s.k();
+    var tmp = sum;
+    var entry = a.y4l_1.w1(element);
+    var tmp_0;
+    if (!equals(entry == null ? null : entry.u1p_1, DayKind_LAVORO_getInstance())) {
+      tmp_0 = 0;
+    } else {
+      tmp_0 = netWorkedMinutes(entry, contractRules(numeriDellaSettimana$contractOf(a, element)).c1v_1) + overtimeMinutes(entry.i1q_1) | 0;
+    }
+    sum = tmp + tmp_0 | 0;
+  }
+  // Inline function 'kotlin.math.max' call
+  var b = target - sum | 0;
+  var room = Math.max(0, b);
+  var _iterator__ex2g4s_0 = days.i();
+  $l$loop: while (_iterator__ex2g4s_0.j()) {
+    var day = _iterator__ex2g4s_0.k();
+    var tmp0_elvis_lhs = a.y4l_1.w1(day);
+    var tmp_1;
+    if (tmp0_elvis_lhs == null) {
+      continue $l$loop;
+    } else {
+      tmp_1 = tmp0_elvis_lhs;
+    }
+    var entry_0 = tmp_1;
+    if (entry_0.u1p_1.equals(DayKind_LIBERO_getInstance()))
+      free = free + 1 | 0;
+    var paid = contractRules(numeriDellaSettimana$contractOf(a, day)).c1v_1;
+    var past = entry_0.u1p_1.equals(DayKind_LAVORO_getInstance()) ? momento(day, endMinutes(entry_0)) <= now : compareTo(day, today) < 0;
+    var hours = 0;
+    var _iterator__ex2g4s_1 = justifiedParts(entry_0, paid, isHoliday(day, a.c4m_1)).i();
+    $l$loop_0: while (_iterator__ex2g4s_1.j()) {
+      var part = _iterator__ex2g4s_1.k();
+      var tmp0 = room;
+      // Inline function 'kotlin.comparisons.minOf' call
+      var b_0 = part.p1x_1;
+      var minutes = Math.min(tmp0, b_0);
+      room = room - minutes | 0;
+      if (minutes <= 0)
+        continue $l$loop_0;
+      var tmp2 = part.o1x_1;
+      var tmp1_elvis_lhs = justified.w1(part.o1x_1);
+      // Inline function 'kotlin.collections.set' call
+      var value = (tmp1_elvis_lhs == null ? 0 : tmp1_elvis_lhs) + minutes | 0;
+      justified.f2(tmp2, value);
+      hours = hours + minutes | 0;
+    }
+    if (entry_0.u1p_1.equals(DayKind_LAVORO_getInstance())) {
+      var worked = netWorkedMinutes(entry_0, paid) + overtimeMinutes(entry_0.i1q_1) | 0;
+      var more = dayExtra(entry_0, a.x4l_1, a.a4m_1, a.y4l_1.y1());
+      overtime = overtime + more.z1w_1 | 0;
+      supplementare = supplementare + more.y1w_1 | 0;
+      if (worked > 0 && shiftBand(entry_0.v1p_1, numeriDellaSettimana$contractOf(a, day)).equals(ShiftBand_NOTTURNI_getInstance()))
+        nights = nights + 1 | 0;
+      hours = hours + worked | 0;
+    }
+    if (past)
+      done = done + hours | 0;
+    else
+      later = later + hours | 0;
+  }
+  var tmp$ret$10;
+  $l$block_0: {
+    // Inline function 'kotlin.collections.any' call
+    var tmp_2;
+    if (isInterface(days, Collection)) {
+      tmp_2 = days.r();
+    } else {
+      tmp_2 = false;
+    }
+    if (tmp_2) {
+      tmp$ret$10 = false;
+      break $l$block_0;
+    }
+    var _iterator__ex2g4s_2 = days.i();
+    while (_iterator__ex2g4s_2.j()) {
+      var element_0 = _iterator__ex2g4s_2.k();
+      if (numeriDellaSettimana$contractOf(a, element_0).equals(Contract_PARTTIME_getInstance())) {
+        tmp$ret$10 = true;
+        break $l$block_0;
+      }
+    }
+    tmp$ret$10 = false;
+  }
+  var partTime = tmp$ret$10;
+  // Inline function 'kotlin.collections.buildList' call
+  // Inline function 'kotlin.collections.buildListInternal' call
+  // Inline function 'kotlin.apply' call
+  var this_0 = ArrayList_init_$Create$();
+  if (partTime) {
+    this_0.h(to('Supplementare', formatDuration(supplementare) + ' di ' + formatDuration(600)));
+  }
+  this_0.h(to('Straordinario', !(overtime === 0) ? formatDuration(overtime) : 'nessuno'));
+  this_0.h(to('Turni di notte', nights.toString()));
+  this_0.h(to('Liberi', free.toString()));
+  var facts = this_0.t4();
+  return new NumeriDellaSettimana(days, done, later, target, toList(justified), facts);
+}
+function DatiRiposo(next, rest, short, streak) {
+  this.t4o_1 = next;
+  this.u4o_1 = rest;
+  this.v4o_1 = short;
+  this.w4o_1 = streak;
+}
+function datiRiposo(a, limiti, now) {
+  var today = chiaveGiorno(now);
+  // Inline function 'kotlin.collections.mutableListOf' call
+  var shifts = ArrayList_init_$Create$();
+  var from = -3;
+  var inductionVariable = -1;
+  if (-62 <= inductionVariable)
+    $l$loop: do {
+      var offset = inductionVariable;
+      inductionVariable = inductionVariable + -1 | 0;
+      if (datiRiposo$worked(a, addDayKey(today, offset))) {
+        // Inline function 'kotlin.comparisons.minOf' call
+        from = Math.min(offset, -3);
+        break $l$loop;
+      }
+    }
+     while (-62 <= inductionVariable);
+  var inductionVariable_0 = from;
+  if (inductionVariable_0 <= 62)
+    $l$loop_0: do {
+      var offset_0 = inductionVariable_0;
+      inductionVariable_0 = inductionVariable_0 + 1 | 0;
+      var tmp;
+      if (offset_0 > 15) {
+        var tmp$ret$2;
+        $l$block_0: {
+          // Inline function 'kotlin.collections.any' call
+          var tmp_0;
+          if (isInterface(shifts, Collection)) {
+            tmp_0 = shifts.r();
+          } else {
+            tmp_0 = false;
+          }
+          if (tmp_0) {
+            tmp$ret$2 = false;
+            break $l$block_0;
+          }
+          var _iterator__ex2g4s = shifts.i();
+          while (_iterator__ex2g4s.j()) {
+            var element = _iterator__ex2g4s.k();
+            if (element.y4o_1 > now) {
+              tmp$ret$2 = true;
+              break $l$block_0;
+            }
+          }
+          tmp$ret$2 = false;
+        }
+        tmp = tmp$ret$2;
+      } else {
+        tmp = false;
+      }
+      if (tmp)
+        break $l$loop_0;
+      var day = addDayKey(today, offset_0);
+      if (datiRiposo$worked(a, day)) {
+        var e = getValue(a.y4l_1, day);
+        // Inline function 'kotlin.collections.plusAssign' call
+        var element_0 = new Turno(day, momento(day, e.v1p_1), momento(day, endMinutes(e)));
+        shifts.h(element_0);
+      }
+    }
+     while (inductionVariable_0 <= 62);
+  var runStart = today;
+  while (datiRiposo$worked(a, today) && datiRiposo$worked(a, addDayKey(runStart, -1)))
+    runStart = addDayKey(runStart, -1);
+  var streak = null;
+  // Inline function 'kotlin.run' call
+  var day_0 = runStart;
+  var start = null;
+  var count = 0;
+  var last = addDayKey(today, 15);
+  $l$loop_1: while (compareTo(day_0, last) <= 0) {
+    if (datiRiposo$worked(a, day_0)) {
+      if (start == null)
+        start = day_0;
+      count = count + 1 | 0;
+      if (limiti.o4n_1 && count >= limiti.p4n_1 && (streak == null || ensureNotNull(streak).lj_1 === start))
+        streak = new Triple(ensureNotNull(start), day_0, count);
+    } else {
+      if (!(streak == null))
+        break $l$loop_1;
+      start = null;
+      count = 0;
+    }
+    day_0 = addDayKey(day_0, 1);
+  }
+  var tmp$ret$7;
+  $l$block_1: {
+    // Inline function 'kotlin.collections.indexOfFirst' call
+    var index = 0;
+    var _iterator__ex2g4s_0 = shifts.i();
+    while (_iterator__ex2g4s_0.j()) {
+      var item = _iterator__ex2g4s_0.k();
+      if (item.y4o_1 > now) {
+        tmp$ret$7 = index;
+        break $l$block_1;
+      }
+      index = index + 1 | 0;
+    }
+    tmp$ret$7 = -1;
+  }
+  var nextIndex = tmp$ret$7;
+  if (nextIndex <= 0 && streak == null)
+    return null;
+  var next = nextIndex > 0 ? shifts.m(nextIndex) : null;
+  var rest = !(next == null) ? (next.y4o_1 - shifts.m(nextIndex - 1 | 0).z4o_1) / 60000 : 0.0;
+  var tmp_1;
+  if (next == null) {
+    tmp_1 = emptyList();
+  } else {
+    // Inline function 'kotlin.collections.mapIndexedNotNull' call
+    var tmp0 = drop(shifts, nextIndex);
+    // Inline function 'kotlin.collections.mapIndexedNotNullTo' call
+    var destination = ArrayList_init_$Create$();
+    // Inline function 'kotlin.collections.forEachIndexed' call
+    var index_0 = 0;
+    var _iterator__ex2g4s_1 = tmp0.i();
+    while (_iterator__ex2g4s_1.j()) {
+      var item_0 = _iterator__ex2g4s_1.k();
+      var _unary__edvuaz = index_0;
+      index_0 = _unary__edvuaz + 1 | 0;
+      var index_1 = checkIndexOverflow(_unary__edvuaz);
+      var prior = shifts.m((nextIndex + index_1 | 0) - 1 | 0);
+      var gap = (item_0.y4o_1 - prior.z4o_1) / 60000;
+      var tmp0_safe_receiver = index_1 > 0 && limiti.n4n_1 && gap < limiti.y4m_1 ? new Triple(prior.x4o_1, item_0.x4o_1, gap) : null;
+      if (tmp0_safe_receiver == null)
+        null;
+      else {
+        // Inline function 'kotlin.let' call
+        destination.h(tmp0_safe_receiver);
+      }
+    }
+    tmp_1 = destination;
+  }
+  var short = tmp_1;
+  return new DatiRiposo(next, rest, short, streak);
+}
+function Turno(day, start, end) {
+  this.x4o_1 = day;
+  this.y4o_1 = start;
+  this.z4o_1 = end;
+}
+function restWords(minutes) {
+  if (minutes < 2880)
+    return to(spanWords(minutes), '');
+  // Inline function 'kotlin.math.floor' call
+  var x = roundToInt(minutes) / 60.0;
+  var tmp$ret$0 = Math.floor(x);
+  var hours = numberToInt(tmp$ret$0);
+  var rest = hours % 24 | 0;
+  return to('' + (hours / 24 | 0) + ' giorni', !(rest === 0) ? 'e ' + rest + ' h' : '');
+}
+function datiQuantoManca(a, today) {
+  var free = null;
+  var ferie = null;
+  var until = null;
+  var tmp1_safe_receiver = a.y4l_1.w1(today);
+  if (equals(tmp1_safe_receiver == null ? null : tmp1_safe_receiver.u1p_1, DayKind_FERIE_getInstance())) {
+    var last = today;
+    $l$loop: while (true) {
+      var tmp0_safe_receiver = a.y4l_1.w1(addDayKey(last, 1));
+      if (!equals(tmp0_safe_receiver == null ? null : tmp0_safe_receiver.u1p_1, DayKind_FERIE_getInstance())) {
+        break $l$loop;
+      }
+      last = addDayKey(last, 1);
+    }
+    until = last;
+  }
+  var offset = 1;
+  while (offset <= 366 && (free == null || ferie == null)) {
+    var day = addDayKey(today, offset);
+    var tmp2_safe_receiver = a.y4l_1.w1(day);
+    var kind = tmp2_safe_receiver == null ? null : tmp2_safe_receiver.u1p_1;
+    if (free == null && equals(kind, DayKind_LIBERO_getInstance()) && offset <= 62)
+      free = day;
+    if (ferie == null && until == null && equals(kind, DayKind_FERIE_getInstance()))
+      ferie = day;
+    offset = offset + 1 | 0;
+  }
+  return new Triple(free, ferie, until);
+}
+function dataLunga(key) {
+  // Inline function 'kotlin.let' call
+  var it = campiGiorno(key);
+  return '' + it.r22_1 + ' ' + get_MESI().m(it.q22_1) + ' ' + it.p22_1;
+}
+function two_0(n) {
+  return padStart(n.toString(), 2, _Char___init__impl__6a9atx(48));
+}
+function tettoStraordinari$sum($a, today, all, $now, from, to_0, ahead) {
+  var done = 0;
+  var later = 0;
+  // Inline function 'kotlin.collections.iterator' call
+  var _iterator__ex2g4s = $a.y4l_1.w().i();
+  $l$loop_0: while (_iterator__ex2g4s.j()) {
+    var _destruct__k2r9zo = _iterator__ex2g4s.k();
+    // Inline function 'kotlin.collections.component1' call
+    var d = _destruct__k2r9zo.x();
+    // Inline function 'kotlin.collections.component2' call
+    var entry = _destruct__k2r9zo.y();
+    if (compareTo(d, from) < 0 || (compareTo(d, to_0) > 0 && !(ahead && compareTo(d, today) > 0)))
+      continue $l$loop_0;
+    var minutes = dayExtra(entry, $a.x4l_1, $a.a4m_1, all).z1w_1;
+    if (minutes === 0)
+      continue $l$loop_0;
+    if (momento(d, endMinutes(entry)) <= $now) {
+      if (compareTo(d, to_0) <= 0)
+        done = done + minutes | 0;
+    } else if (ahead || compareTo(d, to_0) <= 0)
+      later = later + minutes | 0;
+  }
+  return to(done, later);
+}
+function numeriDellaSettimana$contractOf($a, day) {
+  return contractForMonth($a.x4l_1, substring(day, 0, 7), $a.a4m_1);
+}
+function datiRiposo$worked($a, day) {
+  var tmp0_elvis_lhs = $a.y4l_1.w1(day);
+  var tmp;
+  if (tmp0_elvis_lhs == null) {
+    return false;
+  } else {
+    tmp = tmp0_elvis_lhs;
+  }
+  var e = tmp;
+  return e.u1p_1.equals(DayKind_LAVORO_getInstance()) && netWorkedMinutes(e, contractRules(contractForMonth($a.x4l_1, substring(day, 0, 7), $a.a4m_1)).c1v_1) > 0;
 }
 var app_cartellino_ui_app_Dettatura$stable;
 function get_PARTI_RIQUADRI() {
@@ -1334,21 +1957,21 @@ function ParteRiepilogo(label, about, idle, half, group) {
   idle = idle === VOID ? null : idle;
   half = half === VOID ? false : half;
   group = group === VOID ? null : group;
-  this.k4n_1 = label;
-  this.l4n_1 = about;
-  this.m4n_1 = idle;
-  this.n4n_1 = half;
-  this.o4n_1 = group;
+  this.a4p_1 = label;
+  this.b4p_1 = about;
+  this.c4p_1 = idle;
+  this.d4p_1 = half;
+  this.e4p_1 = group;
 }
 protoOf(ParteRiepilogo).toString = function () {
-  return 'ParteRiepilogo(label=' + this.k4n_1 + ', about=' + this.l4n_1 + ', idle=' + this.m4n_1 + ', half=' + this.n4n_1 + ', group=' + toString(this.o4n_1) + ')';
+  return 'ParteRiepilogo(label=' + this.a4p_1 + ', about=' + this.b4p_1 + ', idle=' + this.c4p_1 + ', half=' + this.d4p_1 + ', group=' + toString(this.e4p_1) + ')';
 };
 protoOf(ParteRiepilogo).hashCode = function () {
-  var result = getStringHashCode(this.k4n_1);
-  result = imul(result, 31) + getStringHashCode(this.l4n_1) | 0;
-  result = imul(result, 31) + (this.m4n_1 == null ? 0 : getStringHashCode(this.m4n_1)) | 0;
-  result = imul(result, 31) + getBooleanHashCode(this.n4n_1) | 0;
-  result = imul(result, 31) + (this.o4n_1 == null ? 0 : hashCode(this.o4n_1)) | 0;
+  var result = getStringHashCode(this.a4p_1);
+  result = imul(result, 31) + getStringHashCode(this.b4p_1) | 0;
+  result = imul(result, 31) + (this.c4p_1 == null ? 0 : getStringHashCode(this.c4p_1)) | 0;
+  result = imul(result, 31) + getBooleanHashCode(this.d4p_1) | 0;
+  result = imul(result, 31) + (this.e4p_1 == null ? 0 : hashCode(this.e4p_1)) | 0;
   return result;
 };
 protoOf(ParteRiepilogo).equals = function (other) {
@@ -1356,15 +1979,15 @@ protoOf(ParteRiepilogo).equals = function (other) {
     return true;
   if (!(other instanceof ParteRiepilogo))
     return false;
-  if (!(this.k4n_1 === other.k4n_1))
+  if (!(this.a4p_1 === other.a4p_1))
     return false;
-  if (!(this.l4n_1 === other.l4n_1))
+  if (!(this.b4p_1 === other.b4p_1))
     return false;
-  if (!(this.m4n_1 == other.m4n_1))
+  if (!(this.c4p_1 == other.c4p_1))
     return false;
-  if (!(this.n4n_1 === other.n4n_1))
+  if (!(this.d4p_1 === other.d4p_1))
     return false;
-  if (!equals(this.o4n_1, other.o4n_1))
+  if (!equals(this.e4p_1, other.e4p_1))
     return false;
   return true;
 };
@@ -1401,34 +2024,34 @@ function leggiDisposizione(memoria) {
 }
 function Intera(id) {
   Riga.call(this);
-  this.p4n_1 = id;
+  this.f4p_1 = id;
 }
 protoOf(Intera).toString = function () {
-  return 'Intera(id=' + this.p4n_1 + ')';
+  return 'Intera(id=' + this.f4p_1 + ')';
 };
 protoOf(Intera).hashCode = function () {
-  return getStringHashCode(this.p4n_1);
+  return getStringHashCode(this.f4p_1);
 };
 protoOf(Intera).equals = function (other) {
   if (this === other)
     return true;
   if (!(other instanceof Intera))
     return false;
-  if (!(this.p4n_1 === other.p4n_1))
+  if (!(this.f4p_1 === other.f4p_1))
     return false;
   return true;
 };
 function Mezza(sinistra, destra) {
   Riga.call(this);
-  this.q4n_1 = sinistra;
-  this.r4n_1 = destra;
+  this.g4p_1 = sinistra;
+  this.h4p_1 = destra;
 }
 protoOf(Mezza).toString = function () {
-  return 'Mezza(sinistra=' + this.q4n_1 + ', destra=' + this.r4n_1 + ')';
+  return 'Mezza(sinistra=' + this.g4p_1 + ', destra=' + this.h4p_1 + ')';
 };
 protoOf(Mezza).hashCode = function () {
-  var result = this.q4n_1 == null ? 0 : getStringHashCode(this.q4n_1);
-  result = imul(result, 31) + (this.r4n_1 == null ? 0 : getStringHashCode(this.r4n_1)) | 0;
+  var result = this.g4p_1 == null ? 0 : getStringHashCode(this.g4p_1);
+  result = imul(result, 31) + (this.h4p_1 == null ? 0 : getStringHashCode(this.h4p_1)) | 0;
   return result;
 };
 protoOf(Mezza).equals = function (other) {
@@ -1436,9 +2059,9 @@ protoOf(Mezza).equals = function (other) {
     return true;
   if (!(other instanceof Mezza))
     return false;
-  if (!(this.q4n_1 == other.q4n_1))
+  if (!(this.g4p_1 == other.g4p_1))
     return false;
-  if (!(this.r4n_1 == other.r4n_1))
+  if (!(this.h4p_1 == other.h4p_1))
     return false;
   return true;
 };
@@ -1447,13 +2070,13 @@ function Riga() {
 function righeRiepilogo(layout, parti) {
   _init_properties_Disposizione_kt__jyf0vo();
   // Inline function 'kotlin.collections.filter' call
-  var tmp0 = layout.a28_1;
+  var tmp0 = layout.t28_1;
   // Inline function 'kotlin.collections.filterTo' call
   var destination = ArrayList_init_$Create$();
   var _iterator__ex2g4s = tmp0.i();
   while (_iterator__ex2g4s.j()) {
     var element = _iterator__ex2g4s.k();
-    if (parti.t(element.e28_1)) {
+    if (parti.t(element.x28_1)) {
       destination.h(element);
     }
   }
@@ -1464,24 +2087,24 @@ function righeRiepilogo(layout, parti) {
   var i = 0;
   $l$loop_0: while (i < shown.l()) {
     var item = shown.m(i);
-    var col = colonne.v1(item.e28_1);
+    var col = colonne.w1(item.x28_1);
     if (col == null) {
       // Inline function 'kotlin.collections.plusAssign' call
-      var element_0 = new Intera(item.e28_1);
+      var element_0 = new Intera(item.x28_1);
       righe.h(element_0);
       i = i + 1 | 0;
       continue $l$loop_0;
     }
     var dopo = getOrNull(shown, i + 1 | 0);
-    if (col === 'left' && !item.i28_1 && !(dopo == null) && colonne.v1(dopo.e28_1) === 'right' && !dopo.i28_1) {
+    if (col === 'left' && !item.b29_1 && !(dopo == null) && colonne.w1(dopo.x28_1) === 'right' && !dopo.b29_1) {
       // Inline function 'kotlin.collections.plusAssign' call
-      var element_1 = new Mezza(item.e28_1, dopo.e28_1);
+      var element_1 = new Mezza(item.x28_1, dopo.x28_1);
       righe.h(element_1);
       i = i + 2 | 0;
       continue $l$loop_0;
     }
     // Inline function 'kotlin.collections.plusAssign' call
-    var element_2 = col === 'left' ? new Mezza(item.e28_1, null) : new Mezza(null, item.e28_1);
+    var element_2 = col === 'left' ? new Mezza(item.x28_1, null) : new Mezza(null, item.x28_1);
     righe.h(element_2);
     i = i + 1 | 0;
   }
@@ -1498,21 +2121,21 @@ function colonneMezze(items) {
       destra = false;
       continue $l$loop;
     }
-    var tmp0_elvis_lhs = item.h28_1;
-    var side = tmp0_elvis_lhs == null ? destra && !item.i28_1 ? 'right' : 'left' : tmp0_elvis_lhs;
+    var tmp0_elvis_lhs = item.a29_1;
+    var side = tmp0_elvis_lhs == null ? destra && !item.b29_1 ? 'right' : 'left' : tmp0_elvis_lhs;
     // Inline function 'kotlin.collections.set' call
-    var key = item.e28_1;
+    var key = item.x28_1;
     colonne.f2(key, side);
-    destra = (side === 'left' && !item.i28_1);
+    destra = (side === 'left' && !item.b29_1);
   }
   return colonne;
 }
 function mezzoRiquadro(item) {
   _init_properties_Disposizione_kt__jyf0vo();
   var tmp;
-  if (!(item == null) && item.g28_1) {
-    var tmp0_safe_receiver = get_PARTI_RIQUADRI().v1(item.e28_1);
-    tmp = (tmp0_safe_receiver == null ? null : tmp0_safe_receiver.n4n_1) === true;
+  if (!(item == null) && item.z28_1) {
+    var tmp0_safe_receiver = get_PARTI_RIQUADRI().w1(item.x28_1);
+    tmp = (tmp0_safe_receiver == null ? null : tmp0_safe_receiver.d4p_1) === true;
   } else {
     tmp = false;
   }
@@ -1533,27 +2156,27 @@ var app_cartellino_ui_app_StatoDropbox$stable;
 var app_cartellino_ui_app_Dropbox$stable;
 var app_cartellino_ui_app_DatiGiornoInAlto$stable;
 function DatiGiornoInAlto(heroDate, entry, isToday, late, next, tomorrow, band, paid) {
-  this.s4n_1 = heroDate;
-  this.t4n_1 = entry;
-  this.u4n_1 = isToday;
-  this.v4n_1 = late;
-  this.w4n_1 = next;
-  this.x4n_1 = tomorrow;
-  this.y4n_1 = band;
-  this.z4n_1 = paid;
+  this.i4p_1 = heroDate;
+  this.j4p_1 = entry;
+  this.k4p_1 = isToday;
+  this.l4p_1 = late;
+  this.m4p_1 = next;
+  this.n4p_1 = tomorrow;
+  this.o4p_1 = band;
+  this.p4p_1 = paid;
 }
 protoOf(DatiGiornoInAlto).toString = function () {
-  return 'DatiGiornoInAlto(heroDate=' + this.s4n_1 + ', entry=' + toString(this.t4n_1) + ', isToday=' + this.u4n_1 + ', late=' + this.v4n_1 + ', next=' + toString(this.w4n_1) + ', tomorrow=' + toString(this.x4n_1) + ', band=' + toString(this.y4n_1) + ', paid=' + this.z4n_1 + ')';
+  return 'DatiGiornoInAlto(heroDate=' + this.i4p_1 + ', entry=' + toString(this.j4p_1) + ', isToday=' + this.k4p_1 + ', late=' + this.l4p_1 + ', next=' + toString(this.m4p_1) + ', tomorrow=' + toString(this.n4p_1) + ', band=' + toString(this.o4p_1) + ', paid=' + this.p4p_1 + ')';
 };
 protoOf(DatiGiornoInAlto).hashCode = function () {
-  var result = getStringHashCode(this.s4n_1);
-  result = imul(result, 31) + (this.t4n_1 == null ? 0 : this.t4n_1.hashCode()) | 0;
-  result = imul(result, 31) + getBooleanHashCode(this.u4n_1) | 0;
-  result = imul(result, 31) + getBooleanHashCode(this.v4n_1) | 0;
-  result = imul(result, 31) + (this.w4n_1 == null ? 0 : this.w4n_1.hashCode()) | 0;
-  result = imul(result, 31) + (this.x4n_1 == null ? 0 : this.x4n_1.hashCode()) | 0;
-  result = imul(result, 31) + (this.y4n_1 == null ? 0 : this.y4n_1.hashCode()) | 0;
-  result = imul(result, 31) + this.z4n_1 | 0;
+  var result = getStringHashCode(this.i4p_1);
+  result = imul(result, 31) + (this.j4p_1 == null ? 0 : this.j4p_1.hashCode()) | 0;
+  result = imul(result, 31) + getBooleanHashCode(this.k4p_1) | 0;
+  result = imul(result, 31) + getBooleanHashCode(this.l4p_1) | 0;
+  result = imul(result, 31) + (this.m4p_1 == null ? 0 : this.m4p_1.hashCode()) | 0;
+  result = imul(result, 31) + (this.n4p_1 == null ? 0 : this.n4p_1.hashCode()) | 0;
+  result = imul(result, 31) + (this.o4p_1 == null ? 0 : this.o4p_1.hashCode()) | 0;
+  result = imul(result, 31) + this.p4p_1 | 0;
   return result;
 };
 protoOf(DatiGiornoInAlto).equals = function (other) {
@@ -1561,28 +2184,28 @@ protoOf(DatiGiornoInAlto).equals = function (other) {
     return true;
   if (!(other instanceof DatiGiornoInAlto))
     return false;
-  if (!(this.s4n_1 === other.s4n_1))
+  if (!(this.i4p_1 === other.i4p_1))
     return false;
-  if (!equals(this.t4n_1, other.t4n_1))
+  if (!equals(this.j4p_1, other.j4p_1))
     return false;
-  if (!(this.u4n_1 === other.u4n_1))
+  if (!(this.k4p_1 === other.k4p_1))
     return false;
-  if (!(this.v4n_1 === other.v4n_1))
+  if (!(this.l4p_1 === other.l4p_1))
     return false;
-  if (!equals(this.w4n_1, other.w4n_1))
+  if (!equals(this.m4p_1, other.m4p_1))
     return false;
-  if (!equals(this.x4n_1, other.x4n_1))
+  if (!equals(this.n4p_1, other.n4p_1))
     return false;
-  if (!equals(this.y4n_1, other.y4n_1))
+  if (!equals(this.o4p_1, other.o4p_1))
     return false;
-  if (!(this.z4n_1 === other.z4n_1))
+  if (!(this.p4p_1 === other.p4p_1))
     return false;
   return true;
 };
 function datiGiornoInAlto(a, now, date, today) {
   var isToday = date === today;
   var yesterday = addDayKey(date, -1);
-  var ieri = a.f4l_1.v1(yesterday);
+  var ieri = a.y4l_1.w1(yesterday);
   var tmp;
   var tmp_0;
   var tmp_1;
@@ -1602,13 +2225,13 @@ function datiGiornoInAlto(a, now, date, today) {
     tmp = null;
   }
   var lateShift = tmp;
-  var todayShift = a.f4l_1.v1(date);
+  var todayShift = a.y4l_1.w1(date);
   var todayOver = lateShift == null && !(todayShift == null) && compareTo(date, today) >= 0;
   var nextShift = null;
   var offset = !(lateShift == null) ? 0 : 1;
   while ((todayOver || !(lateShift == null)) && offset <= 62 && nextShift == null) {
     var day = addDayKey(date, offset);
-    var item = a.f4l_1.v1(day);
+    var item = a.y4l_1.w1(day);
     var tmp_2;
     if (equals(item == null ? null : item.u1p_1, DayKind_LAVORO_getInstance())) {
       tmp_2 = netWorkedMinutes(item, datiGiornoInAlto$paidOn(a, day)) > 0;
@@ -1624,8 +2247,8 @@ function datiGiornoInAlto(a, now, date, today) {
   if (!(lateShift == null)) {
     var tmp_4;
     var tmp2_safe_receiver = nextShift;
-    if (!((tmp2_safe_receiver == null ? null : tmp2_safe_receiver.a4o_1) === date)) {
-      tmp_4 = new GiornoDopo(date, a.f4l_1.v1(date), true);
+    if (!((tmp2_safe_receiver == null ? null : tmp2_safe_receiver.q4p_1) === date)) {
+      tmp_4 = new GiornoDopo(date, a.y4l_1.w1(date), true);
     } else {
       tmp_4 = null;
     }
@@ -1634,19 +2257,19 @@ function datiGiornoInAlto(a, now, date, today) {
     var tmp_5;
     if (todayOver) {
       var tmp3_safe_receiver = nextShift;
-      tmp_5 = !((tmp3_safe_receiver == null ? null : tmp3_safe_receiver.a4o_1) === tomorrowDate);
+      tmp_5 = !((tmp3_safe_receiver == null ? null : tmp3_safe_receiver.q4p_1) === tomorrowDate);
     } else {
       tmp_5 = false;
     }
     if (tmp_5) {
-      tmp_3 = new GiornoDopo(tomorrowDate, a.f4l_1.v1(tomorrowDate));
+      tmp_3 = new GiornoDopo(tomorrowDate, a.y4l_1.w1(tomorrowDate));
     } else {
       tmp_3 = null;
     }
   }
   var tomorrow = tmp_3;
   var heroDate = lateShift == null ? date : lateShift;
-  var entry = a.f4l_1.v1(heroDate);
+  var entry = a.y4l_1.w1(heroDate);
   var tmp_6 = !(lateShift == null);
   var tmp_7 = nextShift;
   var tmp_8;
@@ -1666,7 +2289,7 @@ function prossimiGiorni(a, today) {
   var offset = 1;
   while (offset <= 62 && next.l() < 3) {
     var day = addDayKey(today, offset);
-    if (!(a.f4l_1.v1(day) == null)) {
+    if (!(a.y4l_1.w1(day) == null)) {
       // Inline function 'kotlin.collections.plusAssign' call
       next.h(day);
     }
@@ -1675,7 +2298,7 @@ function prossimiGiorni(a, today) {
   return next;
 }
 function datiGiornoInAlto$contractOf($a, day) {
-  return contractForMonth($a.e4l_1, substring(day, 0, 7), $a.h4l_1);
+  return contractForMonth($a.x4l_1, substring(day, 0, 7), $a.a4m_1);
 }
 function datiGiornoInAlto$paidOn($a, day) {
   return contractRules(datiGiornoInAlto$contractOf($a, day)).c1v_1;
@@ -1690,12 +2313,12 @@ var app_cartellino_ui_app_GoogleDrive$stable;
 var app_cartellino_ui_app_Negozio_Forma$stable;
 var app_cartellino_ui_app_Negozio$stable;
 function _set_limiti__vsd3cn($this, _set____db54di) {
-  var tmp0 = $this.g4o_1;
+  var tmp0 = $this.w4p_1;
   var tmp = KMutableProperty1;
   var tmp_0 = Negozio$_get_limiti_$ref_3m5ikx();
   // Inline function 'androidx.compose.runtime.setValue' call
   getPropertyCallableRef('limiti', 1, tmp, tmp_0, Negozio$_set_limiti_$ref_bg32kb());
-  tmp0.a2n(_set____db54di);
+  tmp0.t2n(_set____db54di);
   return Unit_instance;
 }
 function applicaDifetti($this, l) {
@@ -1750,18 +2373,18 @@ function applicaDifetti($this, l) {
 }
 function Negozio$_get_archivio_$ref_r9pln0() {
   return constructCallableReference(function (p0) {
-    return p0.k4o();
+    return p0.a4q();
   }, 1, 0, 66);
 }
 function Negozio$_set_archivio_$ref_s7nps0() {
   return constructCallableReference(function (p0, p1) {
-    p0.l4o(p1);
+    p0.b4q(p1);
     return Unit_instance;
   }, 2, 0, 67);
 }
 function Negozio$_get_limiti_$ref_3m5ikx() {
   return constructCallableReference(function (p0) {
-    return p0.m4o();
+    return p0.c4q();
   }, 1, 0, 68);
 }
 function Negozio$_set_limiti_$ref_bg32kb() {
@@ -1771,13 +2394,13 @@ function Negozio$_set_limiti_$ref_bg32kb() {
   }, 2, 0, 69);
 }
 function Negozio(memoria) {
-  this.d4o_1 = memoria;
-  this.e4o_1 = mutableStateOf(leggiArchivio(this.d4o_1));
-  this.f4o_1 = this.k4o();
-  this.g4o_1 = mutableStateOf(leggiLimiti(this.d4o_1));
-  applicaDifetti(this, this.m4o().e4m_1);
+  this.t4p_1 = memoria;
+  this.u4p_1 = mutableStateOf(leggiArchivio(this.t4p_1));
+  this.v4p_1 = this.a4q();
+  this.w4p_1 = mutableStateOf(leggiLimiti(this.t4p_1));
+  applicaDifetti(this, this.c4q().x4m_1);
   var tmp = this;
-  var tmp0_safe_receiver = this.d4o_1.lc('cartellino-comporto-tlc');
+  var tmp0_safe_receiver = this.t4p_1.lc('cartellino-comporto-tlc');
   var tmp_0;
   if (tmp0_safe_receiver == null) {
     tmp_0 = null;
@@ -1804,10 +2427,10 @@ function Negozio(memoria) {
     var this_0 = tmp_1;
     tmp_0 = _Result___get_isFailure__impl__jpiriv(this_0) ? null : _Result___get_value__impl__bjfvqg(this_0);
   }
-  tmp.h4o_1 = mutableStateOf(readTlcSettings(tmp_0));
+  tmp.x4p_1 = mutableStateOf(readTlcSettings(tmp_0));
   var tmp_3 = this;
   // Inline function 'kotlin.let' call
-  var it = this.d4o_1.lc('cartellino-comporto-acked-days');
+  var it = this.t4p_1.lc('cartellino-comporto-acked-days');
   var tmp_4;
   if (it == null || isBlank(it)) {
     tmp_4 = 0.0;
@@ -1818,36 +2441,36 @@ function Negozio(memoria) {
     tmp_4 = tmp0_elvis_lhs == null ? 0.0 : tmp0_elvis_lhs;
   }
   var tmp$ret$7 = tmp_4;
-  tmp_3.i4o_1 = mutableStateOf(tmp$ret$7);
+  tmp_3.y4p_1 = mutableStateOf(tmp$ret$7);
   var tmp_5 = this;
-  var tmp_6 = this.k4o().d4l_1.lc('updatedAt');
+  var tmp_6 = this.a4q().w4l_1.lc('updatedAt');
   var tmp0_safe_receiver_0 = tmp_6 instanceof JsonPrimitive ? tmp_6 : null;
-  tmp_5.j4o_1 = tmp0_safe_receiver_0 == null ? null : get_contentOrNull(tmp0_safe_receiver_0);
+  tmp_5.z4p_1 = tmp0_safe_receiver_0 == null ? null : get_contentOrNull(tmp0_safe_receiver_0);
 }
-protoOf(Negozio).l4o = function (_set____db54di) {
-  var tmp0 = this.e4o_1;
+protoOf(Negozio).b4q = function (_set____db54di) {
+  var tmp0 = this.u4p_1;
   var tmp = KMutableProperty1;
   var tmp_0 = Negozio$_get_archivio_$ref_r9pln0();
   // Inline function 'androidx.compose.runtime.setValue' call
   getPropertyCallableRef('archivio', 1, tmp, tmp_0, Negozio$_set_archivio_$ref_s7nps0());
-  tmp0.a2n(_set____db54di);
+  tmp0.t2n(_set____db54di);
   return Unit_instance;
 };
-protoOf(Negozio).k4o = function () {
-  var tmp0 = this.e4o_1;
+protoOf(Negozio).a4q = function () {
+  var tmp0 = this.u4p_1;
   var tmp = KMutableProperty1;
   var tmp_0 = Negozio$_get_archivio_$ref_r9pln0();
   // Inline function 'androidx.compose.runtime.getValue' call
   getPropertyCallableRef('archivio', 1, tmp, tmp_0, Negozio$_set_archivio_$ref_s7nps0());
-  return tmp0.s1();
+  return tmp0.y();
 };
-protoOf(Negozio).m4o = function () {
-  var tmp0 = this.g4o_1;
+protoOf(Negozio).c4q = function () {
+  var tmp0 = this.w4p_1;
   var tmp = KMutableProperty1;
   var tmp_0 = Negozio$_get_limiti_$ref_3m5ikx();
   // Inline function 'androidx.compose.runtime.getValue' call
   getPropertyCallableRef('limiti', 1, tmp, tmp_0, Negozio$_set_limiti_$ref_bg32kb());
-  return tmp0.s1();
+  return tmp0.y();
 };
 function app_cartellino_ui_app_Negozio$stableprop_getter() {
   return app_cartellino_ui_app_Negozio$stable;
@@ -1873,7 +2496,7 @@ var app_cartellino_ui_app_ProssimoTurno$stable;
 function rigaOrologio(adesso, modo) {
   _init_properties_TestiGiorno_kt__rhu06t();
   var n = campiGiorno(chiaveGiorno(adesso));
-  var parti = listOfNotNull([modo === 'both' || modo === 'day' ? capitalize(get_GIORNI().m(n.i22_1 - 1 | 0) + ' ' + n.f22_1 + ' ' + get_MESI().m(n.e22_1)) : null, modo === 'both' || modo === 'clock' ? oraMinuti(adesso) : null]);
+  var parti = listOfNotNull([modo === 'both' || modo === 'day' ? capitalize(get_GIORNI().m(n.u22_1 - 1 | 0) + ' ' + n.r22_1 + ' ' + get_MESI().m(n.q22_1)) : null, modo === 'both' || modo === 'clock' ? oraMinuti(adesso) : null]);
   // Inline function 'kotlin.text.ifEmpty' call
   var this_0 = joinToString(parti, ' \xB7 ');
   var tmp;
@@ -1919,17 +2542,17 @@ function nameMark(name) {
   return null;
 }
 function ProssimoTurno(date, entry, band) {
-  this.a4o_1 = date;
-  this.b4o_1 = entry;
-  this.c4o_1 = band;
+  this.q4p_1 = date;
+  this.r4p_1 = entry;
+  this.s4p_1 = band;
 }
 protoOf(ProssimoTurno).toString = function () {
-  return 'ProssimoTurno(date=' + this.a4o_1 + ', entry=' + this.b4o_1.toString() + ', band=' + this.c4o_1.toString() + ')';
+  return 'ProssimoTurno(date=' + this.q4p_1 + ', entry=' + this.r4p_1.toString() + ', band=' + this.s4p_1.toString() + ')';
 };
 protoOf(ProssimoTurno).hashCode = function () {
-  var result = getStringHashCode(this.a4o_1);
-  result = imul(result, 31) + this.b4o_1.hashCode() | 0;
-  result = imul(result, 31) + this.c4o_1.hashCode() | 0;
+  var result = getStringHashCode(this.q4p_1);
+  result = imul(result, 31) + this.r4p_1.hashCode() | 0;
+  result = imul(result, 31) + this.s4p_1.hashCode() | 0;
   return result;
 };
 protoOf(ProssimoTurno).equals = function (other) {
@@ -1937,27 +2560,27 @@ protoOf(ProssimoTurno).equals = function (other) {
     return true;
   if (!(other instanceof ProssimoTurno))
     return false;
-  if (!(this.a4o_1 === other.a4o_1))
+  if (!(this.q4p_1 === other.q4p_1))
     return false;
-  if (!this.b4o_1.equals(other.b4o_1))
+  if (!this.r4p_1.equals(other.r4p_1))
     return false;
-  if (!this.c4o_1.equals(other.c4o_1))
+  if (!this.s4p_1.equals(other.s4p_1))
     return false;
   return true;
 };
 function GiornoDopo(date, entry, today) {
   today = today === VOID ? false : today;
-  this.n4o_1 = date;
-  this.o4o_1 = entry;
-  this.p4o_1 = today;
+  this.d4q_1 = date;
+  this.e4q_1 = entry;
+  this.f4q_1 = today;
 }
 protoOf(GiornoDopo).toString = function () {
-  return 'GiornoDopo(date=' + this.n4o_1 + ', entry=' + toString(this.o4o_1) + ', today=' + this.p4o_1 + ')';
+  return 'GiornoDopo(date=' + this.d4q_1 + ', entry=' + toString(this.e4q_1) + ', today=' + this.f4q_1 + ')';
 };
 protoOf(GiornoDopo).hashCode = function () {
-  var result = getStringHashCode(this.n4o_1);
-  result = imul(result, 31) + (this.o4o_1 == null ? 0 : this.o4o_1.hashCode()) | 0;
-  result = imul(result, 31) + getBooleanHashCode(this.p4o_1) | 0;
+  var result = getStringHashCode(this.d4q_1);
+  result = imul(result, 31) + (this.e4q_1 == null ? 0 : this.e4q_1.hashCode()) | 0;
+  result = imul(result, 31) + getBooleanHashCode(this.f4q_1) | 0;
   return result;
 };
 protoOf(GiornoDopo).equals = function (other) {
@@ -1965,11 +2588,11 @@ protoOf(GiornoDopo).equals = function (other) {
     return true;
   if (!(other instanceof GiornoDopo))
     return false;
-  if (!(this.n4o_1 === other.n4o_1))
+  if (!(this.d4q_1 === other.d4q_1))
     return false;
-  if (!equals(this.o4o_1, other.o4o_1))
+  if (!equals(this.e4q_1, other.e4q_1))
     return false;
-  if (!(this.p4o_1 === other.p4o_1))
+  if (!(this.f4q_1 === other.f4q_1))
     return false;
   return true;
 };
@@ -1981,7 +2604,7 @@ function app_cartellino_ui_app_GiornoDopo$stableprop_getter() {
 }
 function momento(day, minutes) {
   _init_properties_TestiGiorno_kt__rhu06t();
-  return OraLocale_getInstance().y23(toInt(substring(day, 0, 4)), toInt(substring(day, 5, 7)) - 1 | 0, toInt(substring(day, 8, 10)), 0, minutes);
+  return OraLocale_getInstance().r24(toInt(substring(day, 0, 4)), toInt(substring(day, 5, 7)) - 1 | 0, toInt(substring(day, 8, 10)), 0, minutes);
 }
 function spanWords(minutes) {
   _init_properties_TestiGiorno_kt__rhu06t();
@@ -2002,8 +2625,8 @@ function atMinute(ms) {
 }
 function tomorrowWords(day, from) {
   _init_properties_TestiGiorno_kt__rhu06t();
-  var tmp = day.p4o_1 ? 'Oggi' : from ? 'Domani' : 'Il giorno dopo';
-  var tmp0_safe_receiver = day.o4o_1;
+  var tmp = day.f4q_1 ? 'Oggi' : from ? 'Domani' : 'Il giorno dopo';
+  var tmp0_safe_receiver = day.e4q_1;
   var tmp_0;
   if (tmp0_safe_receiver == null) {
     tmp_0 = null;
@@ -2066,9 +2689,9 @@ function _init_properties_TestiGiorno_kt__rhu06t() {
   if (!properties_initialized_TestiGiorno_kt_tqstzh) {
     properties_initialized_TestiGiorno_kt_tqstzh = true;
     UPCOMING_BAND_LABELS = mapOf([to(ShiftBand_MATTINA_getInstance(), 'Mattina'), to(ShiftBand_INTERMEDI_getInstance(), 'Intermedio'), to(ShiftBand_SERALI_getInstance(), 'Serale'), to(ShiftBand_NOTTURNI_getInstance(), 'Notturno')]);
-    BAND_ICONS = mapOf([to(ShiftBand_MATTINA_getInstance(), Icone_getInstance().o4q_1), to(ShiftBand_INTERMEDI_getInstance(), Icone_getInstance().m4q_1), to(ShiftBand_SERALI_getInstance(), Icone_getInstance().p4q_1), to(ShiftBand_NOTTURNI_getInstance(), Icone_getInstance().z4p_1)]);
+    BAND_ICONS = mapOf([to(ShiftBand_MATTINA_getInstance(), Icone_getInstance().e4s_1), to(ShiftBand_INTERMEDI_getInstance(), Icone_getInstance().c4s_1), to(ShiftBand_SERALI_getInstance(), Icone_getInstance().f4s_1), to(ShiftBand_NOTTURNI_getInstance(), Icone_getInstance().p4r_1)]);
     EMOJI_TESTO_SI = setOf_0([9748, 9749, 9800, 9801, 9802, 9803, 9804, 9805, 9806, 9807, 9808, 9809, 9810, 9811, 9855, 9875, 9889, 9898, 9899, 9917, 9918, 9924, 9925, 9934, 9940, 9962, 9970, 9971, 9973, 9978, 9981, 9989, 9994, 9995, 10024, 10060, 10062, 10067, 10068, 10069, 10071, 10133, 10134, 10135, 10160, 10175, 11035, 11036, 11088, 11093]);
-    KIND_ICONS = mapOf([to(DayKind_LAVORO_getInstance(), Icone_getInstance().h4p_1), to(DayKind_LIBERO_getInstance(), Icone_getInstance().j4p_1), to(DayKind_PERMESSO_getInstance(), Icone_getInstance().s4p_1), to(DayKind_NONRETRIBUITO_getInstance(), Icone_getInstance().u4o_1), to(DayKind_BANCA_getInstance(), Icone_getInstance().z4q_1), to(DayKind_EXFESTIVITA_getInstance(), Icone_getInstance().n4q_1), to(DayKind_FERIE_getInstance(), Icone_getInstance().u4q_1), to(DayKind_MALATTIA_getInstance(), Icone_getInstance().r4q_1), to(DayKind_INFORTUNIO_getInstance(), Icone_getInstance().r4p_1), to(DayKind_GRAVIDANZA_getInstance(), Icone_getInstance().t4o_1), to(DayKind_SCIOPERO_getInstance(), Icone_getInstance().v4p_1), to(DayKind_CONGEDO_getInstance(), Icone_getInstance().e4q_1), to(DayKind_LEGGE104_getInstance(), Icone_getInstance().q4o_1), to(DayKind_MATRIMONIALE_getInstance(), Icone_getInstance().p4p_1), to(DayKind_MALATTIAFIGLIO_getInstance(), Icone_getInstance().k4q_1), to(DayKind_NOME_getInstance(), Icone_getInstance().q4q_1)]);
+    KIND_ICONS = mapOf([to(DayKind_LAVORO_getInstance(), Icone_getInstance().x4q_1), to(DayKind_LIBERO_getInstance(), Icone_getInstance().z4q_1), to(DayKind_PERMESSO_getInstance(), Icone_getInstance().i4r_1), to(DayKind_NONRETRIBUITO_getInstance(), Icone_getInstance().k4q_1), to(DayKind_BANCA_getInstance(), Icone_getInstance().p4s_1), to(DayKind_EXFESTIVITA_getInstance(), Icone_getInstance().d4s_1), to(DayKind_FERIE_getInstance(), Icone_getInstance().k4s_1), to(DayKind_MALATTIA_getInstance(), Icone_getInstance().h4s_1), to(DayKind_INFORTUNIO_getInstance(), Icone_getInstance().h4r_1), to(DayKind_GRAVIDANZA_getInstance(), Icone_getInstance().j4q_1), to(DayKind_SCIOPERO_getInstance(), Icone_getInstance().l4r_1), to(DayKind_CONGEDO_getInstance(), Icone_getInstance().u4r_1), to(DayKind_LEGGE104_getInstance(), Icone_getInstance().g4q_1), to(DayKind_MATRIMONIALE_getInstance(), Icone_getInstance().f4r_1), to(DayKind_MALATTIAFIGLIO_getInstance(), Icone_getInstance().a4s_1), to(DayKind_NOME_getInstance(), Icone_getInstance().g4s_1)]);
     app_cartellino_ui_app_GiornoDopo$stable = 8;
     app_cartellino_ui_app_ProssimoTurno$stable = 8;
   }
@@ -2076,69 +2699,69 @@ function _init_properties_TestiGiorno_kt__rhu06t() {
 var app_cartellino_ui_icone_Icone$stable;
 function Icone() {
   Icone_instance = this;
-  this.q4o_1 = listOf(['M15 4a1 1 0 1 0 2 0a1 1 0 1 0 -2 0', 'm18 19 1-7-6 1', 'm5 8 3-3 5.5 3-2.36 3.5', 'M4.24 14.5a5 5 0 0 0 6.88 6', 'M13.76 17.5a5 5 0 0 0-6.88-6']);
-  this.r4o_1 = listOf(['M12 5v14', 'm19 12-7 7-7-7']);
-  this.s4o_1 = listOf(['m5 12 7-7 7 7', 'M12 19V5']);
-  this.t4o_1 = listOf(['M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5', 'M15 12h.01', 'M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1', 'M9 12h.01']);
-  this.u4o_1 = listOf(['M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0', 'm4.9 4.9 14.2 14.2']);
-  this.v4o_1 = listOf(['M10.268 21a2 2 0 0 0 3.464 0', 'M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326']);
-  this.w4o_1 = listOf(['M10.268 21a2 2 0 0 0 3.464 0', 'M17 17H4a1 1 0 0 1-.74-1.673C4.59 13.956 6 12.499 6 8a6 6 0 0 1 .258-1.742', 'm2 2 20 20', 'M8.668 3.01A6 6 0 0 1 18 8c0 2.687.77 4.653 1.707 6.05']);
-  this.x4o_1 = listOf(['M8 2v4', 'M16 2v4', 'M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2Z', 'M3 10h18', 'M8 14h.01', 'M12 14h.01', 'M16 14h.01', 'M8 18h.01', 'M12 18h.01', 'M16 18h.01']);
-  this.y4o_1 = listOf(['M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2Z', 'M16 2v4', 'M3 10h18', 'M8 2v4', 'M17 14h-6', 'M13 18H7', 'M7 14h.01', 'M17 18h.01']);
-  this.z4o_1 = listOf(['M8 2v4', 'M16 2v4', 'M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2Z', 'M3 10h18', 'm14 14-4 4', 'm10 14 4 4']);
-  this.a4p_1 = listOf(['M3 3v16a2 2 0 0 0 2 2h16', 'M18 17V9', 'M13 17V5', 'M8 17v-3']);
-  this.b4p_1 = listOf_0('M20 6 9 17l-5-5');
-  this.c4p_1 = listOf_0('m6 9 6 6 6-6');
-  this.d4p_1 = listOf_0('m15 18-6-6 6-6');
-  this.e4p_1 = listOf_0('m9 18 6-6-6-6');
-  this.f4p_1 = listOf(['M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0', 'M10 15L10 9', 'M14 15L14 9']);
-  this.g4p_1 = listOf(['M11 14h10', 'M16 4h2a2 2 0 0 1 2 2v1.344', 'm17 18 4-4-4-4', 'M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 1.793-1.113', 'M9 2h6a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-6a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1Z']);
-  this.h4p_1 = listOf(['M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0', 'M12 6L12 12L16 14']);
-  this.i4p_1 = listOf(['M12 6v6l3.644 1.822', 'M16 19h6', 'M19 16v6', 'M21.92 13.267a10 10 0 1 0-8.653 8.653']);
-  this.j4p_1 = listOf(['M10 2v2', 'M14 2v2', 'M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1', 'M6 2v2']);
-  this.k4p_1 = listOf(['m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z', 'M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0']);
-  this.l4p_1 = listOf(['M10 8h10a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2Z', 'M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2']);
-  this.m4p_1 = listOf(['M10 5a2 2 0 0 0-1.344.519l-6.328 5.74a1 1 0 0 0 0 1.481l6.328 5.741A2 2 0 0 0 10 19h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2z', 'm12 9 6 6', 'm18 9-6 6']);
-  this.n4p_1 = listOf(['M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4', 'M7 10L12 15L17 10', 'M12 15L12 3']);
-  this.o4p_1 = listOf(['M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49', 'M14.084 14.158a3 3 0 0 1-4.242-4.242', 'M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143', 'm2 2 20 20']);
-  this.p4p_1 = listOf(['M6 3h12l4 6-10 13L2 9Z', 'M11 3 8 9l4 13 4-13-3-6', 'M2 9h20']);
-  this.q4p_1 = listOf(['M8 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0', 'M8 5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0', 'M8 19a1 1 0 1 0 2 0a1 1 0 1 0 -2 0', 'M14 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0', 'M14 5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0', 'M14 19a1 1 0 1 0 2 0a1 1 0 1 0 -2 0']);
-  this.r4p_1 = listOf(['M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5', 'M14 6a6 6 0 0 1 6 6v3', 'M4 15v-3a6 6 0 0 1 6-6', 'M3 15h18a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-18a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1Z']);
-  this.s4p_1 = listOf(['M5 22h14', 'M5 2h14', 'M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22', 'M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2']);
-  this.t4p_1 = listOf(['M16 5h6', 'M19 2v6', 'M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5', 'm21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21', 'M7 9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0']);
-  this.u4p_1 = listOf(['M4 3h5a1 1 0 0 1 1 1v7a1 1 0 0 1 -1 1h-5a1 1 0 0 1 -1 -1v-7a1 1 0 0 1 1 -1Z', 'M15 3h5a1 1 0 0 1 1 1v3a1 1 0 0 1 -1 1h-5a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1Z', 'M15 12h5a1 1 0 0 1 1 1v7a1 1 0 0 1 -1 1h-5a1 1 0 0 1 -1 -1v-7a1 1 0 0 1 1 -1Z', 'M4 16h5a1 1 0 0 1 1 1v3a1 1 0 0 1 -1 1h-5a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1Z']);
-  this.v4p_1 = listOf(['m3 11 18-5v12L3 14v-3z', 'M11.6 16.8a3 3 0 1 1-5.8-1.6']);
-  this.w4p_1 = listOf(['M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z', 'M19 10v2a7 7 0 0 1-14 0v-2', 'M12 19L12 22']);
-  this.x4p_1 = listOf_0('M5 12h14');
-  this.y4p_1 = listOf_0('M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z');
-  this.z4p_1 = listOf(['M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9', 'M20 3v4', 'M22 5h-4']);
-  this.a4q_1 = listOf(['M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4', 'M2 6h4', 'M2 10h4', 'M2 14h4', 'M2 18h4', 'M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z']);
-  this.b4q_1 = listOf(['M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z', 'M13 6.5a0.5 0.5 0 1 0 1 0a0.5 0.5 0 1 0 -1 0', 'M17 10.5a0.5 0.5 0 1 0 1 0a0.5 0.5 0 1 0 -1 0', 'M6 12.5a0.5 0.5 0 1 0 1 0a0.5 0.5 0 1 0 -1 0', 'M8 7.5a0.5 0.5 0 1 0 1 0a0.5 0.5 0 1 0 -1 0']);
-  this.c4q_1 = listOf(['M15 4h2a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1v-14a1 1 0 0 1 1 -1Z', 'M7 4h2a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1v-14a1 1 0 0 1 1 -1Z']);
-  this.d4q_1 = listOf(['M5 12h14', 'M12 5v14']);
-  this.e4q_1 = listOf(['M15 12h-5', 'M15 8h-5', 'M19 17V5a2 2 0 0 0-2-2H4', 'M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3']);
-  this.f4q_1 = listOf(['m21 21-4.34-4.34', 'M3 11a8 8 0 1 0 16 0a8 8 0 1 0 -16 0']);
-  this.g4q_1 = listOf(['M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z', 'M9 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0']);
-  this.h4q_1 = listOf(['M15 5a3 3 0 1 0 6 0a3 3 0 1 0 -6 0', 'M3 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0', 'M15 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0', 'M8.59 13.51L15.42 17.49', 'M15.41 6.51L8.59 10.49']);
-  this.i4q_1 = listOf(['M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z', 'M20 3v4', 'M22 5h-4', 'M4 17v2', 'M5 18H3']);
-  this.j4q_1 = listOf(['M16 3h5v5', 'M8 3H3v5', 'M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3', 'm15 9 6-6']);
-  this.k4q_1 = listOf(['M11 2v2', 'M5 2v2', 'M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1', 'M8 15a6 6 0 0 0 12 0v-3', 'M18 10a2 2 0 1 0 4 0a2 2 0 1 0 -4 0']);
-  this.l4q_1 = listOf(['M16 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8Z', 'M15 3v4a2 2 0 0 0 2 2h4']);
-  this.m4q_1 = listOf(['M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0', 'M12 2v2', 'M12 20v2', 'm4.93 4.93 1.41 1.41', 'm17.66 17.66 1.41 1.41', 'M2 12h2', 'M20 12h2', 'm6.34 17.66-1.41 1.41', 'm19.07 4.93-1.41 1.41']);
-  this.n4q_1 = listOf(['M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0', 'M12 3v1', 'M12 20v1', 'M3 12h1', 'M20 12h1', 'm18.364 5.636-.707.707', 'm6.343 17.657-.707.707', 'm5.636 5.636.707.707', 'm17.657 17.657.707.707']);
-  this.o4q_1 = listOf(['M12 2v8', 'm4.93 10.93 1.41 1.41', 'M2 18h2', 'M20 18h2', 'm19.07 10.93-1.41 1.41', 'M22 22H2', 'm8 6 4-4 4 4', 'M16 18a4 4 0 0 0-8 0']);
-  this.p4q_1 = listOf(['M12 10V2', 'm4.93 10.93 1.41 1.41', 'M2 18h2', 'M20 18h2', 'm19.07 10.93-1.41 1.41', 'M22 22H2', 'm16 6-4 4-4-4', 'M16 18a4 4 0 0 0-8 0']);
-  this.q4q_1 = listOf(['M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z', 'M7 7.5a0.5 0.5 0 1 0 1 0a0.5 0.5 0 1 0 -1 0']);
-  this.r4q_1 = listOf_0('M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z');
-  this.s4q_1 = listOf(['M10 2L14 2', 'M12 14L15 11', 'M4 14a8 8 0 1 0 16 0a8 8 0 1 0 -16 0']);
-  this.t4q_1 = listOf(['M3 6h18', 'M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6', 'M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2', 'M10 11L10 17', 'M14 11L14 17']);
-  this.u4q_1 = listOf(['M13 8c0-2.76-2.46-5-5.5-5S2 5.24 2 8h2l1-1 1 1h4', 'M13 7.14A5.82 5.82 0 0 1 16.5 6c3.04 0 5.5 2.24 5.5 5h-3l-1-1-1 1h-3', 'M5.89 9.71c-2.15 2.15-2.3 5.47-.35 7.43l4.24-4.25.7-.7.71-.71 2.12-2.12c-1.95-1.96-5.27-1.8-7.42.35', 'M11 15.5c.5 2.5-.17 4.5-1 6.5h4c2-5.5-.5-12-1-14']);
-  this.v4q_1 = listOf(['m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3', 'M12 9v4', 'M12 17h.01']);
-  this.w4q_1 = listOf(['M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4', 'M17 8L12 3L7 8', 'M12 3L12 15']);
-  this.x4q_1 = listOf(['M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2', 'M16 3.128a4 4 0 0 1 0 7.744', 'M22 21v-2a4 4 0 0 0-3-3.87', 'M5 7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0']);
-  this.y4q_1 = listOf(['M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2', 'M7 2v20', 'M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7']);
-  this.z4q_1 = listOf(['M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1', 'M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4']);
-  this.a4r_1 = listOf(['M18 6 6 18', 'm6 6 12 12']);
+  this.g4q_1 = listOf(['M15 4a1 1 0 1 0 2 0a1 1 0 1 0 -2 0', 'm18 19 1-7-6 1', 'm5 8 3-3 5.5 3-2.36 3.5', 'M4.24 14.5a5 5 0 0 0 6.88 6', 'M13.76 17.5a5 5 0 0 0-6.88-6']);
+  this.h4q_1 = listOf(['M12 5v14', 'm19 12-7 7-7-7']);
+  this.i4q_1 = listOf(['m5 12 7-7 7 7', 'M12 19V5']);
+  this.j4q_1 = listOf(['M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5', 'M15 12h.01', 'M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1', 'M9 12h.01']);
+  this.k4q_1 = listOf(['M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0', 'm4.9 4.9 14.2 14.2']);
+  this.l4q_1 = listOf(['M10.268 21a2 2 0 0 0 3.464 0', 'M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326']);
+  this.m4q_1 = listOf(['M10.268 21a2 2 0 0 0 3.464 0', 'M17 17H4a1 1 0 0 1-.74-1.673C4.59 13.956 6 12.499 6 8a6 6 0 0 1 .258-1.742', 'm2 2 20 20', 'M8.668 3.01A6 6 0 0 1 18 8c0 2.687.77 4.653 1.707 6.05']);
+  this.n4q_1 = listOf(['M8 2v4', 'M16 2v4', 'M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2Z', 'M3 10h18', 'M8 14h.01', 'M12 14h.01', 'M16 14h.01', 'M8 18h.01', 'M12 18h.01', 'M16 18h.01']);
+  this.o4q_1 = listOf(['M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2Z', 'M16 2v4', 'M3 10h18', 'M8 2v4', 'M17 14h-6', 'M13 18H7', 'M7 14h.01', 'M17 18h.01']);
+  this.p4q_1 = listOf(['M8 2v4', 'M16 2v4', 'M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2Z', 'M3 10h18', 'm14 14-4 4', 'm10 14 4 4']);
+  this.q4q_1 = listOf(['M3 3v16a2 2 0 0 0 2 2h16', 'M18 17V9', 'M13 17V5', 'M8 17v-3']);
+  this.r4q_1 = listOf_0('M20 6 9 17l-5-5');
+  this.s4q_1 = listOf_0('m6 9 6 6 6-6');
+  this.t4q_1 = listOf_0('m15 18-6-6 6-6');
+  this.u4q_1 = listOf_0('m9 18 6-6-6-6');
+  this.v4q_1 = listOf(['M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0', 'M10 15L10 9', 'M14 15L14 9']);
+  this.w4q_1 = listOf(['M11 14h10', 'M16 4h2a2 2 0 0 1 2 2v1.344', 'm17 18 4-4-4-4', 'M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 1.793-1.113', 'M9 2h6a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-6a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1Z']);
+  this.x4q_1 = listOf(['M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0', 'M12 6L12 12L16 14']);
+  this.y4q_1 = listOf(['M12 6v6l3.644 1.822', 'M16 19h6', 'M19 16v6', 'M21.92 13.267a10 10 0 1 0-8.653 8.653']);
+  this.z4q_1 = listOf(['M10 2v2', 'M14 2v2', 'M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1', 'M6 2v2']);
+  this.a4r_1 = listOf(['m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z', 'M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0']);
+  this.b4r_1 = listOf(['M10 8h10a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2Z', 'M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2']);
+  this.c4r_1 = listOf(['M10 5a2 2 0 0 0-1.344.519l-6.328 5.74a1 1 0 0 0 0 1.481l6.328 5.741A2 2 0 0 0 10 19h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2z', 'm12 9 6 6', 'm18 9-6 6']);
+  this.d4r_1 = listOf(['M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4', 'M7 10L12 15L17 10', 'M12 15L12 3']);
+  this.e4r_1 = listOf(['M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49', 'M14.084 14.158a3 3 0 0 1-4.242-4.242', 'M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143', 'm2 2 20 20']);
+  this.f4r_1 = listOf(['M6 3h12l4 6-10 13L2 9Z', 'M11 3 8 9l4 13 4-13-3-6', 'M2 9h20']);
+  this.g4r_1 = listOf(['M8 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0', 'M8 5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0', 'M8 19a1 1 0 1 0 2 0a1 1 0 1 0 -2 0', 'M14 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0', 'M14 5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0', 'M14 19a1 1 0 1 0 2 0a1 1 0 1 0 -2 0']);
+  this.h4r_1 = listOf(['M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5', 'M14 6a6 6 0 0 1 6 6v3', 'M4 15v-3a6 6 0 0 1 6-6', 'M3 15h18a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-18a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1Z']);
+  this.i4r_1 = listOf(['M5 22h14', 'M5 2h14', 'M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22', 'M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2']);
+  this.j4r_1 = listOf(['M16 5h6', 'M19 2v6', 'M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5', 'm21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21', 'M7 9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0']);
+  this.k4r_1 = listOf(['M4 3h5a1 1 0 0 1 1 1v7a1 1 0 0 1 -1 1h-5a1 1 0 0 1 -1 -1v-7a1 1 0 0 1 1 -1Z', 'M15 3h5a1 1 0 0 1 1 1v3a1 1 0 0 1 -1 1h-5a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1Z', 'M15 12h5a1 1 0 0 1 1 1v7a1 1 0 0 1 -1 1h-5a1 1 0 0 1 -1 -1v-7a1 1 0 0 1 1 -1Z', 'M4 16h5a1 1 0 0 1 1 1v3a1 1 0 0 1 -1 1h-5a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1Z']);
+  this.l4r_1 = listOf(['m3 11 18-5v12L3 14v-3z', 'M11.6 16.8a3 3 0 1 1-5.8-1.6']);
+  this.m4r_1 = listOf(['M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z', 'M19 10v2a7 7 0 0 1-14 0v-2', 'M12 19L12 22']);
+  this.n4r_1 = listOf_0('M5 12h14');
+  this.o4r_1 = listOf_0('M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z');
+  this.p4r_1 = listOf(['M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9', 'M20 3v4', 'M22 5h-4']);
+  this.q4r_1 = listOf(['M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4', 'M2 6h4', 'M2 10h4', 'M2 14h4', 'M2 18h4', 'M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z']);
+  this.r4r_1 = listOf(['M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z', 'M13 6.5a0.5 0.5 0 1 0 1 0a0.5 0.5 0 1 0 -1 0', 'M17 10.5a0.5 0.5 0 1 0 1 0a0.5 0.5 0 1 0 -1 0', 'M6 12.5a0.5 0.5 0 1 0 1 0a0.5 0.5 0 1 0 -1 0', 'M8 7.5a0.5 0.5 0 1 0 1 0a0.5 0.5 0 1 0 -1 0']);
+  this.s4r_1 = listOf(['M15 4h2a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1v-14a1 1 0 0 1 1 -1Z', 'M7 4h2a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1v-14a1 1 0 0 1 1 -1Z']);
+  this.t4r_1 = listOf(['M5 12h14', 'M12 5v14']);
+  this.u4r_1 = listOf(['M15 12h-5', 'M15 8h-5', 'M19 17V5a2 2 0 0 0-2-2H4', 'M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3']);
+  this.v4r_1 = listOf(['m21 21-4.34-4.34', 'M3 11a8 8 0 1 0 16 0a8 8 0 1 0 -16 0']);
+  this.w4r_1 = listOf(['M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z', 'M9 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0']);
+  this.x4r_1 = listOf(['M15 5a3 3 0 1 0 6 0a3 3 0 1 0 -6 0', 'M3 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0', 'M15 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0', 'M8.59 13.51L15.42 17.49', 'M15.41 6.51L8.59 10.49']);
+  this.y4r_1 = listOf(['M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z', 'M20 3v4', 'M22 5h-4', 'M4 17v2', 'M5 18H3']);
+  this.z4r_1 = listOf(['M16 3h5v5', 'M8 3H3v5', 'M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3', 'm15 9 6-6']);
+  this.a4s_1 = listOf(['M11 2v2', 'M5 2v2', 'M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1', 'M8 15a6 6 0 0 0 12 0v-3', 'M18 10a2 2 0 1 0 4 0a2 2 0 1 0 -4 0']);
+  this.b4s_1 = listOf(['M16 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8Z', 'M15 3v4a2 2 0 0 0 2 2h4']);
+  this.c4s_1 = listOf(['M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0', 'M12 2v2', 'M12 20v2', 'm4.93 4.93 1.41 1.41', 'm17.66 17.66 1.41 1.41', 'M2 12h2', 'M20 12h2', 'm6.34 17.66-1.41 1.41', 'm19.07 4.93-1.41 1.41']);
+  this.d4s_1 = listOf(['M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0', 'M12 3v1', 'M12 20v1', 'M3 12h1', 'M20 12h1', 'm18.364 5.636-.707.707', 'm6.343 17.657-.707.707', 'm5.636 5.636.707.707', 'm17.657 17.657.707.707']);
+  this.e4s_1 = listOf(['M12 2v8', 'm4.93 10.93 1.41 1.41', 'M2 18h2', 'M20 18h2', 'm19.07 10.93-1.41 1.41', 'M22 22H2', 'm8 6 4-4 4 4', 'M16 18a4 4 0 0 0-8 0']);
+  this.f4s_1 = listOf(['M12 10V2', 'm4.93 10.93 1.41 1.41', 'M2 18h2', 'M20 18h2', 'm19.07 10.93-1.41 1.41', 'M22 22H2', 'm16 6-4 4-4-4', 'M16 18a4 4 0 0 0-8 0']);
+  this.g4s_1 = listOf(['M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z', 'M7 7.5a0.5 0.5 0 1 0 1 0a0.5 0.5 0 1 0 -1 0']);
+  this.h4s_1 = listOf_0('M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z');
+  this.i4s_1 = listOf(['M10 2L14 2', 'M12 14L15 11', 'M4 14a8 8 0 1 0 16 0a8 8 0 1 0 -16 0']);
+  this.j4s_1 = listOf(['M3 6h18', 'M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6', 'M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2', 'M10 11L10 17', 'M14 11L14 17']);
+  this.k4s_1 = listOf(['M13 8c0-2.76-2.46-5-5.5-5S2 5.24 2 8h2l1-1 1 1h4', 'M13 7.14A5.82 5.82 0 0 1 16.5 6c3.04 0 5.5 2.24 5.5 5h-3l-1-1-1 1h-3', 'M5.89 9.71c-2.15 2.15-2.3 5.47-.35 7.43l4.24-4.25.7-.7.71-.71 2.12-2.12c-1.95-1.96-5.27-1.8-7.42.35', 'M11 15.5c.5 2.5-.17 4.5-1 6.5h4c2-5.5-.5-12-1-14']);
+  this.l4s_1 = listOf(['m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3', 'M12 9v4', 'M12 17h.01']);
+  this.m4s_1 = listOf(['M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4', 'M17 8L12 3L7 8', 'M12 3L12 15']);
+  this.n4s_1 = listOf(['M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2', 'M16 3.128a4 4 0 0 1 0 7.744', 'M22 21v-2a4 4 0 0 0-3-3.87', 'M5 7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0']);
+  this.o4s_1 = listOf(['M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2', 'M7 2v20', 'M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7']);
+  this.p4s_1 = listOf(['M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1', 'M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4']);
+  this.q4s_1 = listOf(['M18 6 6 18', 'm6 6 12 12']);
 }
 var Icone_instance;
 function Icone_getInstance() {
@@ -2164,7 +2787,7 @@ function MemoriaBrowser() {
 protoOf(MemoriaBrowser).lc = function (key) {
   return leggi_0(key);
 };
-protoOf(MemoriaBrowser).b4l = function (key, value) {
+protoOf(MemoriaBrowser).u4l = function (key, value) {
   return scrivi(key, value);
 };
 var MemoriaBrowser_instance;
@@ -2208,7 +2831,7 @@ var properties_initialized_Memoria_js_kt_u3cy4p;
 function _init_properties_Memoria_js_kt__q8nbnr() {
   if (!properties_initialized_Memoria_js_kt_u3cy4p) {
     properties_initialized_Memoria_js_kt_u3cy4p = true;
-    unica = Isolamento_getInstance().c4l(MemoriaBrowser_instance);
+    unica = Isolamento_getInstance().v4l(MemoriaBrowser_instance);
   }
 }
 var nellApp;
@@ -2236,6 +2859,11 @@ ultimiDatiRegole = null;
 ultimoParental = null;
 app_cartellino_ui_app_Limiti$stable = 8;
 app_cartellino_ui_app_AgendaGiorno$stable = 0;
+app_cartellino_ui_app_NumeriDellaSettimana$stable = 0;
+app_cartellino_ui_app_RigaTetto$stable = 0;
+app_cartellino_ui_app_TettoStraordinari$stable = 8;
+app_cartellino_ui_app_Turno$stable = 0;
+app_cartellino_ui_app_DatiRiposo$stable = 0;
 app_cartellino_ui_app_Dettatura$stable = 0;
 app_cartellino_ui_app_StatoDropbox$stable = 0;
 app_cartellino_ui_app_Dropbox$stable = 0;
@@ -2268,24 +2896,36 @@ export {
   app_cartellino_ui_app_Archivio$stableprop_getter as app_cartellino_ui_app_Archivio$stableprop_getter1qc3b6xs7k81a,
   app_cartellino_ui_app_DatiGiornoInAlto$stableprop_getter as app_cartellino_ui_app_DatiGiornoInAlto$stableprop_getter11spbcu0d4lxp,
   app_cartellino_ui_app_GiornoDopo$stableprop_getter as app_cartellino_ui_app_GiornoDopo$stableprop_getter52r4dgl9gmv1,
+  app_cartellino_ui_app_Limiti$stableprop_getter as app_cartellino_ui_app_Limiti$stableprop_getter1uvbrerogzokr,
   app_cartellino_ui_app_Negozio$stableprop_getter as app_cartellino_ui_app_Negozio$stableprop_getter2tb5ib0rchs3v,
   app_cartellino_ui_app_ProssimoTurno$stableprop_getter as app_cartellino_ui_app_ProssimoTurno$stableprop_gettererrlzwaeltcw,
+  app_cartellino_ui_app_TettoStraordinari$stableprop_getter as app_cartellino_ui_app_TettoStraordinari$stableprop_getteru04hi0eeap8l,
   atMinute as atMinute1ab6833vffug4,
   campiGiorno as campiGiornoaryzmeljxeqs,
   capitalize as capitalize24pataa68535r,
   chiaveGiorno as chiaveGiorno1zdye2lm4pcpg,
+  dataLunga as dataLunga3o45q5k4r3h8q,
   datiGiornoInAlto as datiGiornoInAlto37rs3i7to8olf,
+  datiPonti as datiPonti2q2x7ftdlfs7c,
+  datiQuantoManca as datiQuantoManca1a9wt3yoahhm0,
+  datiQuantoTiResta as datiQuantoTiResta259njmfimay0c,
+  datiRiposo as datiRiposo2jcct88x34kox,
   giorniFra as giorniFra2asa0d1gfgovq,
   leggiAnimazioni as leggiAnimazioni1h53v9fj9ryaf,
   leggiDisposizione as leggiDisposizione3mp12qfkhuk0i,
+  leggiLimiti as leggiLimiti2laigrsvfczi6,
   momento as momento1heij79weruse,
   nameMark as nameMarkia426atfzpeu,
+  numeriDellaSettimana as numeriDellaSettimana3l0x5afx6wpko,
   prossimiGiorni as prossimiGiorni1gb51rrqxnked,
+  restWords as restWords1igh0whsr5cb5,
   rigaOrologio as rigaOrologio2jw7ta9v22nuo,
   righeRiepilogo as righeRiepilogo2q95rm9f0byg0,
   salutoDiOggi as salutoDiOggi24wpy78wwc7ae,
+  settimanaDi as settimanaDi20edqlae1k9y5,
   shiftRangeText as shiftRangeTextu1ij3fqz99lf,
   spanWords as spanWords2lg99abpzv37t,
+  tettoStraordinari as tettoStraordinari3lk9f26ujqjdm,
   tomorrowWords as tomorrowWords2q06orno185to,
   adessoVero as adessoVero50y8mn6pqr5c,
   memoriaDispositivo as memoriaDispositivo1ma4eoowe4utb,

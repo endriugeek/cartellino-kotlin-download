@@ -1349,7 +1349,7 @@ function get_ISO_DATE() {
   var tmp = KProperty0;
   // Inline function 'kotlin.getValue' call
   getPropertyCallableRef('ISO_DATE', 0, tmp, _get_ISO_DATE_$ref_powsum(), null);
-  return tmp0.s1();
+  return tmp0.y();
 }
 var ISO_DATE$delegate;
 function get_ISO_DATE_BASIC() {
@@ -1358,7 +1358,7 @@ function get_ISO_DATE_BASIC() {
   var tmp = KProperty0;
   // Inline function 'kotlin.getValue' call
   getPropertyCallableRef('ISO_DATE_BASIC', 0, tmp, _get_ISO_DATE_BASIC_$ref_3fs8eb(), null);
-  return tmp0.s1();
+  return tmp0.y();
 }
 var ISO_DATE_BASIC$delegate;
 function get_emptyIncompleteLocalDate() {
@@ -1866,7 +1866,7 @@ function get_ISO_TIME() {
   var tmp = KProperty0;
   // Inline function 'kotlin.getValue' call
   getPropertyCallableRef('ISO_TIME', 0, tmp, _get_ISO_TIME_$ref_kyx2od(), null);
-  return tmp0.s1();
+  return tmp0.y();
 }
 var ISO_TIME$delegate;
 function get_emptyIncompleteLocalTime() {
@@ -2399,7 +2399,7 @@ function get_ISO_OFFSET() {
   var tmp = KProperty0;
   // Inline function 'kotlin.getValue' call
   getPropertyCallableRef('ISO_OFFSET', 0, tmp, _get_ISO_OFFSET_$ref_70d0nn(), null);
-  return tmp0.s1();
+  return tmp0.y();
 }
 var ISO_OFFSET$delegate;
 var ISO_OFFSET_BASIC$delegate;
@@ -2979,7 +2979,7 @@ function get_ISO_YEAR_MONTH() {
   var tmp = KProperty0;
   // Inline function 'kotlin.getValue' call
   getPropertyCallableRef('ISO_YEAR_MONTH', 0, tmp, _get_ISO_YEAR_MONTH_$ref_y3tv9a(), null);
-  return tmp0.s1();
+  return tmp0.y();
 }
 var ISO_YEAR_MONTH$delegate;
 function IncompleteYearMonth(year, monthNumber) {
@@ -4065,7 +4065,7 @@ protoOf(SignedFormatter).w1j = function (obj, builder, minusNotRequired) {
   else {
     var tmp_1 = sign;
     // Inline function 'kotlin.let' call
-    var it = (tmp_1 == null ? null : new Char(tmp_1)).d1_1;
+    var it = (tmp_1 == null ? null : new Char(tmp_1)).g1_1;
     builder.q7(it);
   }
   var tmp_2;
@@ -5274,8 +5274,8 @@ function tzdb$base60MinutesInSeconds(string) {
   var this_0 = numberRangeToNumber(minuteNumberStart, get_lastIndex(whole));
   // Inline function 'kotlin.collections.mapTo' call
   var destination = ArrayList_init_$Create$(collectionSizeOrDefault(this_0, 10));
-  var inductionVariable = this_0.y_1;
-  var last = this_0.z_1;
+  var inductionVariable = this_0.b1_1;
+  var last = this_0.c1_1;
   if (inductionVariable <= last)
     do {
       var item = inductionVariable;
@@ -5333,7 +5333,7 @@ function tzdb$1($zones) {
   this.o1m_1 = $zones;
 }
 protoOf(tzdb$1).n1m = function (id) {
-  var tmp0_elvis_lhs = this.o1m_1.v1(id);
+  var tmp0_elvis_lhs = this.o1m_1.w1(id);
   var tmp;
   if (tmp0_elvis_lhs == null) {
     throw IllegalTimeZoneException_init_$Create$_0('Unknown time zone: ' + id);
@@ -5444,7 +5444,7 @@ function _init_properties_Platform_kt__37ezn1() {
         while (_iterator__ex2g4s_3.j()) {
           var link = _iterator__ex2g4s_3.k();
           var components_0 = split(link, charArrayOf([_Char___init__impl__6a9atx(124)]));
-          var tmp1_safe_receiver = zones.v1(components_0.m(0));
+          var tmp1_safe_receiver = zones.w1(components_0.m(0));
           if (tmp1_safe_receiver == null)
             null;
           else {
@@ -5837,7 +5837,7 @@ function get_ISO_DATETIME_OPTIONAL_SECONDS_TRAILING_ZEROS() {
   var tmp = KProperty0;
   // Inline function 'kotlin.getValue' call
   getPropertyCallableRef('ISO_DATETIME_OPTIONAL_SECONDS_TRAILING_ZEROS', 0, tmp, _get_ISO_DATETIME_OPTIONAL_SECONDS_TRAILING_ZEROS_$ref_4ujexv(), null);
-  return tmp0.s1();
+  return tmp0.y();
 }
 var ISO_DATETIME_OPTIONAL_SECONDS_TRAILING_ZEROS$delegate;
 function Companion_20() {
@@ -5986,7 +5986,7 @@ function get_ISO_TIME_OPTIONAL_SECONDS_TRAILING_ZEROS() {
   var tmp = KProperty0;
   // Inline function 'kotlin.getValue' call
   getPropertyCallableRef('ISO_TIME_OPTIONAL_SECONDS_TRAILING_ZEROS', 0, tmp, _get_ISO_TIME_OPTIONAL_SECONDS_TRAILING_ZEROS_$ref_fmwpvv(), null);
-  return tmp0.s1();
+  return tmp0.y();
 }
 var ISO_TIME_OPTIONAL_SECONDS_TRAILING_ZEROS$delegate;
 function LocalTime_init_$Init$(hour, minute, second, nanosecond, $this) {
@@ -6514,7 +6514,7 @@ function validate($this, hours, minutes, seconds) {
 function ofSecondsUnsafe($this, seconds) {
   var tmp;
   if ((seconds % 900 | 0) === 0) {
-    var tmp0_elvis_lhs = get_utcOffsetCache().v1(seconds);
+    var tmp0_elvis_lhs = get_utcOffsetCache().w1(seconds);
     var tmp_0;
     if (tmp0_elvis_lhs == null) {
       // Inline function 'kotlin.also' call
