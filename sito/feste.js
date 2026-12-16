@@ -904,7 +904,7 @@ raf(loop);`;
     let frame = 0;
     let pending = false;
     const step = (now) => {
-      frame = requestAnimationFrame(step);
+      frame = (self.__rafLibero || requestAnimationFrame)(step);
       if (touring && !always) return stop();
       const shown = document.visibilityState === "visible";
       if (shown !== visible) { visible = shown; send({ t: "visible", on: shown }); }
@@ -934,7 +934,7 @@ raf(loop);`;
     };
     applyCover();
     if (touring) send({ t: "tour", on: true });
-    frame = requestAnimationFrame(step);
+    frame = (self.__rafLibero || requestAnimationFrame)(step);
   }
   function stop() {
     if (!run) return;

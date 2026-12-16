@@ -1,7 +1,7 @@
 // Come `public/sw.js` di Cartellino: la pagina e i file del sito presi dalla rete quando c'è, dalla copia quando manca.
 // Indirizzi relativi al posto del service worker, così vale sia alla radice del sito sia in una cartella (prove su Pages).
-const CACHE = "cartellino-kotlin-shell-2";
-const SHELL = ["./", "index.html", "feste.js", "cartellino.mjs", "cartellino.wasm", "cartellino.import-object.mjs", "cartellino.js-builtins.mjs", "skiko.mjs", "skiko.wasm", "js-joda.esm.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable.png",
+const CACHE = "cartellino-kotlin-shell-3";
+const SHELL = ["./", "index.html", "feste.js", "misura.js", "cartellino.mjs", "cartellino.wasm", "cartellino.import-object.mjs", "cartellino.js-builtins.mjs", "skiko.mjs", "skiko.wasm", "js-joda.esm.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable.png",
   "composeResources/app.cartellino.ui.res/font/simboli.ttf", "composeResources/app.cartellino.ui.res/font/noto_emoji.ttf"];
 
 self.addEventListener("install", (event) => {
