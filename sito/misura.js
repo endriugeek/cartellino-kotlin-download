@@ -44,12 +44,13 @@
       stato.lavoroMedio = conLavoro ? lavoro / conLavoro : 0;
       stato.lavoroMassimo = massimo;
       stato.peggiore = peggiore;
-      if (!riquadro && document.body) {
+      if (!riquadro) {
         riquadro = document.createElement("div");
         riquadro.style.cssText = "position:fixed;left:6px;right:6px;top:calc(env(safe-area-inset-top,0px) + 6px);z-index:2147483647;" +
           "pointer-events:none;background:rgba(0,0,0,.72);color:#fff;font:11px/1.35 monospace;padding:5px 7px;border-radius:8px;white-space:pre-wrap";
-        document.body.appendChild(riquadro);
       }
+      // Fuori dal body e sempre per ultimo: l'app aggiunge la sua tela dopo, e sul telefono la copriva.
+      if (riquadro.parentNode !== document.documentElement || document.documentElement.lastElementChild !== riquadro) document.documentElement.appendChild(riquadro);
       if (riquadro) {
         var tela = document.querySelector("canvas");
         riquadro.textContent =
