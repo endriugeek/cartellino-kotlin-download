@@ -52,6 +52,7 @@ import {
   HashSet_init_$Create$2izef1i1668r1 as HashSet_init_$Create$,
   addAll1k27qatfgp3k5 as addAll,
   KtSetjrjc7fhfd6b9 as KtSet,
+  MutableIterablez3x4ksk1fmrm as MutableIterable,
   Collection1k04j3hzsbod0 as Collection,
 } from './kotlin-kotlin-stdlib.mjs';
 //region block: imports
@@ -81,31 +82,31 @@ initMetadataForClass(MutableScatterMap, 'MutableScatterMap', MutableScatterMap_i
 initMetadataForClass(MutableMapWrapper, 'MutableMapWrapper', VOID, VOID, [KtMutableMap]);
 initMetadataForClass(ScatterSet, 'ScatterSet');
 initMetadataForClass(MutableScatterSet, 'MutableScatterSet', MutableScatterSet_init_$Create$, ScatterSet);
-initMetadataForClass(MutableSetWrapper, 'MutableSetWrapper', VOID, VOID, [KtSet, Collection]);
+initMetadataForClass(MutableSetWrapper, 'MutableSetWrapper', VOID, VOID, [KtSet, MutableIterable, Collection]);
 //endregion
 function MutableDoubleList(initialCapacity) {
   initialCapacity = initialCapacity === VOID ? 16 : initialCapacity;
   DoubleList.call(this, initialCapacity);
 }
-protoOf(MutableDoubleList).x29 = function (element) {
-  this.u4(this.z29_1 + 1 | 0);
-  this.y29_1[this.z29_1] = element;
-  this.z29_1 = this.z29_1 + 1 | 0;
+protoOf(MutableDoubleList).q2e = function (element) {
+  this.z4(this.s2e_1 + 1 | 0);
+  this.r2e_1[this.s2e_1] = element;
+  this.s2e_1 = this.s2e_1 + 1 | 0;
   return true;
 };
-protoOf(MutableDoubleList).a2a = function (index, elements) {
-  if (!(0 <= index ? index <= this.z29_1 : false)) {
+protoOf(MutableDoubleList).t2e = function (index, elements) {
+  if (!(0 <= index ? index <= this.s2e_1 : false)) {
     throwIndexOutOfBoundsException('');
   }
   // Inline function 'kotlin.collections.isEmpty' call
   if (elements.length === 0)
     return false;
-  this.u4(this.z29_1 + elements.length | 0);
-  var content = this.y29_1;
-  if (!(index === this.z29_1)) {
+  this.z4(this.s2e_1 + elements.length | 0);
+  var content = this.r2e_1;
+  if (!(index === this.s2e_1)) {
     var tmp4 = index + elements.length | 0;
     // Inline function 'kotlin.collections.copyInto' call
-    var endIndex = this.z29_1;
+    var endIndex = this.s2e_1;
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
     var tmp = content;
@@ -121,16 +122,16 @@ protoOf(MutableDoubleList).a2a = function (index, elements) {
   // Inline function 'kotlin.js.unsafeCast' call
   // Inline function 'kotlin.js.asDynamic' call
   arrayCopy(tmp_0, content, index, 0, endIndex_0);
-  this.z29_1 = this.z29_1 + elements.length | 0;
+  this.s2e_1 = this.s2e_1 + elements.length | 0;
   return true;
 };
-protoOf(MutableDoubleList).u4 = function (capacity) {
-  var oldContent = this.y29_1;
+protoOf(MutableDoubleList).z4 = function (capacity) {
+  var oldContent = this.r2e_1;
   if (oldContent.length < capacity) {
     // Inline function 'kotlin.comparisons.maxOf' call
     var b = imul(oldContent.length, 3) / 2 | 0;
     var newSize = Math.max(capacity, b);
-    this.y29_1 = copyOf(oldContent, newSize);
+    this.r2e_1 = copyOf(oldContent, newSize);
   }
 };
 function DoubleList(initialCapacity) {
@@ -141,10 +142,10 @@ function DoubleList(initialCapacity) {
   } else {
     tmp_0 = new Float64Array(initialCapacity);
   }
-  tmp.y29_1 = tmp_0;
-  this.z29_1 = 0;
+  tmp.r2e_1 = tmp_0;
+  this.s2e_1 = 0;
 }
-protoOf(DoubleList).b2a = function (separator, prefix, postfix, limit, truncated) {
+protoOf(DoubleList).u2e = function (separator, prefix, postfix, limit, truncated) {
   // Inline function 'kotlin.text.buildString' call
   // Inline function 'kotlin.apply' call
   var this_0 = StringBuilder_init_$Create$();
@@ -152,9 +153,9 @@ protoOf(DoubleList).b2a = function (separator, prefix, postfix, limit, truncated
   // Inline function 'kotlin.run' call
   $l$block: {
     // Inline function 'androidx.collection.DoubleList.forEachIndexed' call
-    var content = this.y29_1;
+    var content = this.r2e_1;
     var inductionVariable = 0;
-    var last = this.z29_1;
+    var last = this.s2e_1;
     if (inductionVariable < last)
       do {
         var i = inductionVariable;
@@ -167,27 +168,27 @@ protoOf(DoubleList).b2a = function (separator, prefix, postfix, limit, truncated
           this_0.g(truncated);
           break $l$block;
         }
-        this_0.fb(element);
+        this_0.kb(element);
       }
        while (inductionVariable < last);
   }
   this_0.g(postfix);
   return this_0.toString();
 };
-protoOf(DoubleList).c2a = function (separator, prefix, postfix, limit, truncated, $super) {
+protoOf(DoubleList).v2e = function (separator, prefix, postfix, limit, truncated, $super) {
   separator = separator === VOID ? ', ' : separator;
   prefix = prefix === VOID ? '' : prefix;
   postfix = postfix === VOID ? '' : postfix;
   limit = limit === VOID ? -1 : limit;
   truncated = truncated === VOID ? '...' : truncated;
-  return $super === VOID ? this.b2a(separator, prefix, postfix, limit, truncated) : $super.b2a.call(this, separator, prefix, postfix, limit, truncated);
+  return $super === VOID ? this.u2e(separator, prefix, postfix, limit, truncated) : $super.u2e.call(this, separator, prefix, postfix, limit, truncated);
 };
 protoOf(DoubleList).hashCode = function () {
   var hashCode = 0;
   // Inline function 'androidx.collection.DoubleList.forEach' call
-  var content = this.y29_1;
+  var content = this.r2e_1;
   var inductionVariable = 0;
-  var last = this.z29_1;
+  var last = this.s2e_1;
   if (inductionVariable < last)
     do {
       var i = inductionVariable;
@@ -203,15 +204,15 @@ protoOf(DoubleList).equals = function (other) {
   if (!(other instanceof DoubleList)) {
     tmp = true;
   } else {
-    tmp = !(other.z29_1 === this.z29_1);
+    tmp = !(other.s2e_1 === this.s2e_1);
   }
   if (tmp) {
     return false;
   }
-  var content = this.y29_1;
-  var otherContent = other.y29_1;
+  var content = this.r2e_1;
+  var otherContent = other.r2e_1;
   // Inline function 'androidx.collection.DoubleList.indices' call
-  var progression = until(0, this.z29_1);
+  var progression = until(0, this.s2e_1);
   var inductionVariable = progression.b1_1;
   var last = progression.c1_1;
   if (inductionVariable <= last)
@@ -226,7 +227,7 @@ protoOf(DoubleList).equals = function (other) {
   return true;
 };
 protoOf(DoubleList).toString = function () {
-  return this.c2a(VOID, '[', ']');
+  return this.v2e(VOID, '[', ']');
 };
 function get_EmptyDoubleArray() {
   _init_properties_DoubleSet_kt__4b4k9t();
@@ -251,10 +252,10 @@ function initializeStorage($this, initialCapacity) {
     tmp = 0;
   }
   var newCapacity = tmp;
-  $this.g2a_1 = newCapacity;
+  $this.z2e_1 = newCapacity;
   initializeMetadata($this, newCapacity);
-  $this.e2a_1 = new Int32Array(newCapacity);
-  $this.f2a_1 = new Int32Array(newCapacity);
+  $this.x2e_1 = new Int32Array(newCapacity);
+  $this.y2e_1 = new Int32Array(newCapacity);
 }
 function initializeMetadata($this, capacity) {
   var tmp = $this;
@@ -268,8 +269,8 @@ function initializeMetadata($this, capacity) {
     fill(this_0, new Long(-2139062144, -2139062144));
     tmp_0 = this_0;
   }
-  tmp.d2a_1 = tmp_0;
-  var tmp0 = $this.d2a_1;
+  tmp.w2e_1 = tmp_0;
+  var tmp0 = $this.w2e_1;
   // Inline function 'androidx.collection.writeRawMetadata' call
   var value = new Long(255, 0);
   var i = capacity >> 3;
@@ -278,7 +279,7 @@ function initializeMetadata($this, capacity) {
   initializeGrowth($this);
 }
 function initializeGrowth($this) {
-  $this.n2a_1 = loadedCapacity($this.o2a()) - $this.h2a_1 | 0;
+  $this.g2f_1 = loadedCapacity($this.h2f()) - $this.a2f_1 | 0;
 }
 function findInsertIndex($this, key) {
   // Inline function 'androidx.collection.hash' call
@@ -288,11 +289,11 @@ function findInsertIndex($this, key) {
   var hash1 = hash_0 >>> 7 | 0;
   // Inline function 'androidx.collection.h2' call
   var hash2 = hash_0 & 127;
-  var probeMask = $this.g2a_1;
+  var probeMask = $this.z2e_1;
   var probeOffset = hash1 & probeMask;
   var probeIndex = 0;
   $l$loop_0: while (true) {
-    var tmp0 = $this.d2a_1;
+    var tmp0 = $this.w2e_1;
     // Inline function 'androidx.collection.group' call
     var offset = probeOffset;
     var i = offset >> 3;
@@ -315,7 +316,7 @@ function findInsertIndex($this, key) {
       // Inline function 'androidx.collection.lowestBitSet' call
       var this_2 = m;
       var index = (tmp + (countTrailingZeroBits(this_2) >> 3) | 0) & probeMask;
-      if ($this.e2a_1[index] === key) {
+      if ($this.x2e_1[index] === key) {
         return index;
       }
       // Inline function 'androidx.collection.next' call
@@ -332,8 +333,8 @@ function findInsertIndex($this, key) {
   }
   var index_0 = findFirstAvailableSlot($this, hash1);
   var tmp_0;
-  if ($this.n2a_1 === 0) {
-    var tmp0_0 = $this.d2a_1;
+  if ($this.g2f_1 === 0) {
+    var tmp0_0 = $this.w2e_1;
     // Inline function 'androidx.collection.isDeleted' call
     // Inline function 'androidx.collection.readRawMetadata' call
     var offset_0 = index_0;
@@ -343,14 +344,14 @@ function findInsertIndex($this, key) {
     tmp_0 = false;
   }
   if (tmp_0) {
-    $this.p2a();
+    $this.i2f();
     index_0 = findFirstAvailableSlot($this, hash1);
   }
-  $this.h2a_1 = $this.h2a_1 + 1 | 0;
+  $this.a2f_1 = $this.a2f_1 + 1 | 0;
   var tmp_1 = $this;
-  var tmp_2 = $this.n2a_1;
+  var tmp_2 = $this.g2f_1;
   var tmp_3;
-  var tmp0_1 = $this.d2a_1;
+  var tmp0_1 = $this.w2e_1;
   // Inline function 'androidx.collection.isEmpty' call
   // Inline function 'androidx.collection.readRawMetadata' call
   var offset_1 = index_0;
@@ -360,9 +361,9 @@ function findInsertIndex($this, key) {
   } else {
     tmp_3 = 0;
   }
-  tmp_1.n2a_1 = tmp_2 - tmp_3 | 0;
-  var tmp0_2 = $this.d2a_1;
-  var tmp2 = $this.g2a_1;
+  tmp_1.g2f_1 = tmp_2 - tmp_3 | 0;
+  var tmp0_2 = $this.w2e_1;
+  var tmp2 = $this.z2e_1;
   var tmp4 = index_0;
   // Inline function 'androidx.collection.writeMetadata' call
   // Inline function 'androidx.collection.writeRawMetadata' call
@@ -375,11 +376,11 @@ function findInsertIndex($this, key) {
   return ~index_0;
 }
 function findFirstAvailableSlot($this, hash1) {
-  var probeMask = $this.g2a_1;
+  var probeMask = $this.z2e_1;
   var probeOffset = hash1 & probeMask;
   var probeIndex = 0;
   while (true) {
-    var tmp0 = $this.d2a_1;
+    var tmp0 = $this.w2e_1;
     // Inline function 'androidx.collection.group' call
     var offset = probeOffset;
     var i = offset >> 3;
@@ -399,7 +400,7 @@ function findFirstAvailableSlot($this, hash1) {
 function MutableIntIntMap(initialCapacity) {
   initialCapacity = initialCapacity === VOID ? 6 : initialCapacity;
   IntIntMap.call(this);
-  this.n2a_1 = 0;
+  this.g2f_1 = 0;
   // Inline function 'androidx.collection.internal.requirePrecondition' call
   if (!(initialCapacity >= 0)) {
     var tmp$ret$1 = 'Capacity must be a positive value.';
@@ -407,23 +408,23 @@ function MutableIntIntMap(initialCapacity) {
   }
   initializeStorage(this, unloadedCapacity(initialCapacity));
 }
-protoOf(MutableIntIntMap).q2a = function (key, value) {
+protoOf(MutableIntIntMap).j2f = function (key, value) {
   var index = findInsertIndex(this, key);
   if (index < 0)
     index = ~index;
-  this.e2a_1[index] = key;
-  this.f2a_1[index] = value;
+  this.x2e_1[index] = key;
+  this.y2e_1[index] = value;
 };
-protoOf(MutableIntIntMap).r2a = function (key) {
-  var index = this.s2a(key);
+protoOf(MutableIntIntMap).k2f = function (key) {
+  var index = this.l2f(key);
   if (index >= 0) {
-    this.t2a(index);
+    this.m2f(index);
   }
 };
-protoOf(MutableIntIntMap).t2a = function (index) {
-  this.h2a_1 = this.h2a_1 - 1 | 0;
-  var tmp0 = this.d2a_1;
-  var tmp2 = this.g2a_1;
+protoOf(MutableIntIntMap).m2f = function (index) {
+  this.a2f_1 = this.a2f_1 - 1 | 0;
+  var tmp0 = this.w2e_1;
+  var tmp2 = this.z2e_1;
   // Inline function 'androidx.collection.writeMetadata' call
   // Inline function 'androidx.collection.writeRawMetadata' call
   var value = new Long(254, 0);
@@ -433,17 +434,17 @@ protoOf(MutableIntIntMap).t2a = function (index) {
   var cloneIndex = ((index - 7 | 0) & tmp2) + (7 & tmp2) | 0;
   tmp0[cloneIndex >> 3] = tmp0[index >> 3];
 };
-protoOf(MutableIntIntMap).p2a = function () {
+protoOf(MutableIntIntMap).i2f = function () {
   var tmp;
-  if (this.g2a_1 > 8) {
+  if (this.z2e_1 > 8) {
     // Inline function 'kotlin.toULong' call
-    var this_0 = this.h2a_1;
+    var this_0 = this.a2f_1;
     var tmp0 = _ULong___init__impl__c78o9k(fromInt(this_0));
     // Inline function 'kotlin.ULong.times' call
     var other = _ULong___init__impl__c78o9k(new Long(32, 0));
     var tmp0_0 = _ULong___init__impl__c78o9k(multiply(_ULong___get_data__impl__fggpzb(tmp0), _ULong___get_data__impl__fggpzb(other)));
     // Inline function 'kotlin.toULong' call
-    var this_1 = this.g2a_1;
+    var this_1 = this.z2e_1;
     var tmp0_1 = _ULong___init__impl__c78o9k(fromInt(this_1));
     // Inline function 'kotlin.ULong.times' call
     var other_0 = _ULong___init__impl__c78o9k(new Long(25, 0));
@@ -454,16 +455,16 @@ protoOf(MutableIntIntMap).p2a = function () {
     tmp = false;
   }
   if (tmp) {
-    this.v2a();
+    this.o2f();
   } else {
-    this.u2a(nextCapacity(this.g2a_1));
+    this.n2f(nextCapacity(this.z2e_1));
   }
 };
-protoOf(MutableIntIntMap).v2a = function () {
-  var metadata = this.d2a_1;
-  var capacity = this.g2a_1;
-  var keys = this.e2a_1;
-  var values = this.f2a_1;
+protoOf(MutableIntIntMap).o2f = function () {
+  var metadata = this.w2e_1;
+  var capacity = this.z2e_1;
+  var keys = this.x2e_1;
+  var values = this.y2e_1;
   // Inline function 'androidx.collection.convertMetadataForCleanup' call
   var end = (capacity + 7 | 0) >> 3;
   var inductionVariable = 0;
@@ -555,16 +556,16 @@ protoOf(MutableIntIntMap).v2a = function () {
   }
   initializeGrowth(this);
 };
-protoOf(MutableIntIntMap).u2a = function (newCapacity) {
-  var previousMetadata = this.d2a_1;
-  var previousKeys = this.e2a_1;
-  var previousValues = this.f2a_1;
-  var previousCapacity = this.g2a_1;
+protoOf(MutableIntIntMap).n2f = function (newCapacity) {
+  var previousMetadata = this.w2e_1;
+  var previousKeys = this.x2e_1;
+  var previousValues = this.y2e_1;
+  var previousCapacity = this.z2e_1;
   initializeStorage(this, newCapacity);
-  var newMetadata = this.d2a_1;
-  var newKeys = this.e2a_1;
-  var newValues = this.f2a_1;
-  var capacity = this.g2a_1;
+  var newMetadata = this.w2e_1;
+  var newKeys = this.x2e_1;
+  var newValues = this.y2e_1;
+  var capacity = this.z2e_1;
   var inductionVariable = 0;
   if (inductionVariable < previousCapacity)
     do {
@@ -602,49 +603,49 @@ function mutableIntIntMapOf() {
   return new MutableIntIntMap();
 }
 function IntIntMap() {
-  this.d2a_1 = get_EmptyGroup();
-  this.e2a_1 = get_EmptyIntArray();
-  this.f2a_1 = get_EmptyIntArray();
-  this.g2a_1 = 0;
-  this.h2a_1 = 0;
+  this.w2e_1 = get_EmptyGroup();
+  this.x2e_1 = get_EmptyIntArray();
+  this.y2e_1 = get_EmptyIntArray();
+  this.z2e_1 = 0;
+  this.a2f_1 = 0;
 }
-protoOf(IntIntMap).o2a = function () {
-  return this.g2a_1;
+protoOf(IntIntMap).h2f = function () {
+  return this.z2e_1;
 };
 protoOf(IntIntMap).l = function () {
-  return this.h2a_1;
+  return this.a2f_1;
 };
 protoOf(IntIntMap).r = function () {
-  return this.h2a_1 === 0;
+  return this.a2f_1 === 0;
 };
-protoOf(IntIntMap).w2a = function () {
-  return !(this.h2a_1 === 0);
+protoOf(IntIntMap).p2f = function () {
+  return !(this.a2f_1 === 0);
 };
 protoOf(IntIntMap).m = function (key) {
-  var index = this.s2a(key);
+  var index = this.l2f(key);
   if (index < 0) {
     throwNoSuchElementException('Cannot find value for key ' + key);
   }
-  return this.f2a_1[index];
+  return this.y2e_1[index];
 };
-protoOf(IntIntMap).x2a = function (key, defaultValue) {
-  var index = this.s2a(key);
+protoOf(IntIntMap).q2f = function (key, defaultValue) {
+  var index = this.l2f(key);
   if (index >= 0) {
-    return this.f2a_1[index];
+    return this.y2e_1[index];
   }
   return defaultValue;
 };
-protoOf(IntIntMap).y2a = function (key) {
-  return this.s2a(key) >= 0;
+protoOf(IntIntMap).r2f = function (key) {
+  return this.l2f(key) >= 0;
 };
 protoOf(IntIntMap).hashCode = function () {
   var hash = 0;
   // Inline function 'androidx.collection.IntIntMap.forEach' call
-  var k = this.e2a_1;
-  var v = this.f2a_1;
+  var k = this.x2e_1;
+  var v = this.y2e_1;
   $l$block: {
     // Inline function 'androidx.collection.IntIntMap.forEachIndexed' call
-    var m = this.d2a_1;
+    var m = this.w2e_1;
     var lastIndex = m.length - 2 | 0;
     var inductionVariable = 0;
     if (inductionVariable <= lastIndex)
@@ -691,11 +692,11 @@ protoOf(IntIntMap).equals = function (other) {
     return false;
   }
   // Inline function 'androidx.collection.IntIntMap.forEach' call
-  var k = this.e2a_1;
-  var v = this.f2a_1;
+  var k = this.x2e_1;
+  var v = this.y2e_1;
   $l$block: {
     // Inline function 'androidx.collection.IntIntMap.forEachIndexed' call
-    var m = this.d2a_1;
+    var m = this.w2e_1;
     var lastIndex = m.length - 2 | 0;
     var inductionVariable = 0;
     if (inductionVariable <= lastIndex)
@@ -719,8 +720,8 @@ protoOf(IntIntMap).equals = function (other) {
                 var index = (i << 3) + j | 0;
                 var tmp0 = k[index];
                 var value_0 = v[index];
-                var index_0 = other.s2a(tmp0);
-                if (index_0 < 0 || !(value_0 === other.f2a_1[index_0])) {
+                var index_0 = other.l2f(tmp0);
+                if (index_0 < 0 || !(value_0 === other.y2e_1[index_0])) {
                   return false;
                 }
               }
@@ -740,14 +741,14 @@ protoOf(IntIntMap).toString = function () {
   if (this.r()) {
     return '{}';
   }
-  var s = StringBuilder_init_$Create$().q7(_Char___init__impl__6a9atx(123));
+  var s = StringBuilder_init_$Create$().v7(_Char___init__impl__6a9atx(123));
   var i = 0;
   // Inline function 'androidx.collection.IntIntMap.forEach' call
-  var k = this.e2a_1;
-  var v = this.f2a_1;
+  var k = this.x2e_1;
+  var v = this.y2e_1;
   $l$block: {
     // Inline function 'androidx.collection.IntIntMap.forEachIndexed' call
-    var m = this.d2a_1;
+    var m = this.w2e_1;
     var lastIndex = m.length - 2 | 0;
     var inductionVariable = 0;
     if (inductionVariable <= lastIndex)
@@ -771,12 +772,12 @@ protoOf(IntIntMap).toString = function () {
                 var index = (i_0 << 3) + j | 0;
                 var tmp0 = k[index];
                 var value_0 = v[index];
-                s.db(tmp0);
-                s.p7('=');
-                s.db(value_0);
+                s.ib(tmp0);
+                s.u7('=');
+                s.ib(value_0);
                 i = i + 1 | 0;
-                if (i < this.h2a_1) {
-                  s.q7(_Char___init__impl__6a9atx(44)).q7(_Char___init__impl__6a9atx(32));
+                if (i < this.a2f_1) {
+                  s.v7(_Char___init__impl__6a9atx(44)).v7(_Char___init__impl__6a9atx(32));
                 }
               }
               slot = shiftRight(slot, 8);
@@ -789,20 +790,20 @@ protoOf(IntIntMap).toString = function () {
       }
        while (!(i_0 === lastIndex));
   }
-  return s.q7(_Char___init__impl__6a9atx(125)).toString();
+  return s.v7(_Char___init__impl__6a9atx(125)).toString();
 };
-protoOf(IntIntMap).s2a = function (key) {
+protoOf(IntIntMap).l2f = function (key) {
   // Inline function 'androidx.collection.hash' call
   var hash = imul(key, -862048943);
   var hash_0 = hash ^ hash << 16;
   // Inline function 'androidx.collection.h2' call
   var hash2 = hash_0 & 127;
-  var probeMask = this.g2a_1;
+  var probeMask = this.z2e_1;
   // Inline function 'androidx.collection.h1' call
   var probeOffset = (hash_0 >>> 7 | 0) & probeMask;
   var probeIndex = 0;
   $l$loop_0: while (true) {
-    var tmp0 = this.d2a_1;
+    var tmp0 = this.w2e_1;
     // Inline function 'androidx.collection.group' call
     var offset = probeOffset;
     var i = offset >> 3;
@@ -825,7 +826,7 @@ protoOf(IntIntMap).s2a = function (key) {
       // Inline function 'androidx.collection.lowestBitSet' call
       var this_2 = m;
       var index = (tmp + (countTrailingZeroBits(this_2) >> 3) | 0) & probeMask;
-      if (this.e2a_1[index] === key) {
+      if (this.x2e_1[index] === key) {
         return index;
       }
       // Inline function 'androidx.collection.next' call
@@ -853,32 +854,32 @@ function MutableIntList(initialCapacity) {
   initialCapacity = initialCapacity === VOID ? 16 : initialCapacity;
   IntList.call(this, initialCapacity);
 }
-protoOf(MutableIntList).b2b = function (element) {
-  this.u4(this.d2b_1 + 1 | 0);
-  this.c2b_1[this.d2b_1] = element;
-  this.d2b_1 = this.d2b_1 + 1 | 0;
+protoOf(MutableIntList).u2f = function (element) {
+  this.z4(this.w2f_1 + 1 | 0);
+  this.v2f_1[this.w2f_1] = element;
+  this.w2f_1 = this.w2f_1 + 1 | 0;
   return true;
 };
-protoOf(MutableIntList).u4 = function (capacity) {
-  var oldContent = this.c2b_1;
+protoOf(MutableIntList).z4 = function (capacity) {
+  var oldContent = this.v2f_1;
   if (oldContent.length < capacity) {
     // Inline function 'kotlin.comparisons.maxOf' call
     var b = imul(oldContent.length, 3) / 2 | 0;
     var newSize = Math.max(capacity, b);
-    this.c2b_1 = copyOf_0(oldContent, newSize);
+    this.v2f_1 = copyOf_0(oldContent, newSize);
   }
 };
-protoOf(MutableIntList).e2 = function (index) {
-  if (!(0 <= index ? index < this.d2b_1 : false)) {
+protoOf(MutableIntList).f2 = function (index) {
+  if (!(0 <= index ? index < this.w2f_1 : false)) {
     throwIndexOutOfBoundsException('Index must be between 0 and size');
   }
-  var content = this.c2b_1;
+  var content = this.v2f_1;
   var item = content[index];
   // Inline function 'androidx.collection.IntList.lastIndex' call
-  if (!(index === (this.d2b_1 - 1 | 0))) {
+  if (!(index === (this.w2f_1 - 1 | 0))) {
     var tmp6 = index + 1 | 0;
     // Inline function 'kotlin.collections.copyInto' call
-    var endIndex = this.d2b_1;
+    var endIndex = this.w2f_1;
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
     var tmp = content;
@@ -886,22 +887,22 @@ protoOf(MutableIntList).e2 = function (index) {
     // Inline function 'kotlin.js.asDynamic' call
     arrayCopy(tmp, content, index, tmp6, endIndex);
   }
-  this.d2b_1 = this.d2b_1 - 1 | 0;
+  this.w2f_1 = this.w2f_1 - 1 | 0;
   return item;
 };
-protoOf(MutableIntList).e4 = function (start, end) {
-  if (!(0 <= start ? start <= this.d2b_1 : false) || !(0 <= end ? end <= this.d2b_1 : false)) {
+protoOf(MutableIntList).j4 = function (start, end) {
+  if (!(0 <= start ? start <= this.w2f_1 : false) || !(0 <= end ? end <= this.w2f_1 : false)) {
     throwIndexOutOfBoundsException('Index must be between 0 and size');
   }
   if (end < start) {
     throwIllegalArgumentException('The end index must be < start index');
   }
   if (!(end === start)) {
-    if (end < this.d2b_1) {
-      var tmp0 = this.c2b_1;
-      var tmp2 = this.c2b_1;
+    if (end < this.w2f_1) {
+      var tmp0 = this.v2f_1;
+      var tmp2 = this.v2f_1;
       // Inline function 'kotlin.collections.copyInto' call
-      var endIndex = this.d2b_1;
+      var endIndex = this.w2f_1;
       // Inline function 'kotlin.js.unsafeCast' call
       // Inline function 'kotlin.js.asDynamic' call
       var tmp = tmp0;
@@ -909,14 +910,14 @@ protoOf(MutableIntList).e4 = function (start, end) {
       // Inline function 'kotlin.js.asDynamic' call
       arrayCopy(tmp, tmp2, start, end, endIndex);
     }
-    this.d2b_1 = this.d2b_1 - (end - start | 0) | 0;
+    this.w2f_1 = this.w2f_1 - (end - start | 0) | 0;
   }
 };
-protoOf(MutableIntList).e2b = function (index, element) {
-  if (!(0 <= index ? index < this.d2b_1 : false)) {
+protoOf(MutableIntList).x2f = function (index, element) {
+  if (!(0 <= index ? index < this.w2f_1 : false)) {
     throwIndexOutOfBoundsException('Index must be between 0 and size');
   }
-  var content = this.c2b_1;
+  var content = this.v2f_1;
   var old = content[index];
   content[index] = element;
   return old;
@@ -929,32 +930,32 @@ function IntList(initialCapacity) {
   } else {
     tmp_0 = new Int32Array(initialCapacity);
   }
-  tmp.c2b_1 = tmp_0;
-  this.d2b_1 = 0;
+  tmp.v2f_1 = tmp_0;
+  this.w2f_1 = 0;
 }
-protoOf(IntList).f2b = function () {
+protoOf(IntList).y2f = function () {
   // Inline function 'androidx.collection.IntList.isEmpty' call
-  if (this.d2b_1 === 0) {
+  if (this.w2f_1 === 0) {
     throwNoSuchElementException('IntList is empty.');
   }
-  return this.c2b_1[0];
+  return this.v2f_1[0];
 };
 protoOf(IntList).m = function (index) {
-  if (!(0 <= index ? index < this.d2b_1 : false)) {
+  if (!(0 <= index ? index < this.w2f_1 : false)) {
     throwIndexOutOfBoundsException('Index must be between 0 and size');
   }
-  return this.c2b_1[index];
+  return this.v2f_1[index];
 };
-protoOf(IntList).g2b = function () {
+protoOf(IntList).z2f = function () {
   // Inline function 'androidx.collection.IntList.isEmpty' call
-  if (this.d2b_1 === 0) {
+  if (this.w2f_1 === 0) {
     throwNoSuchElementException('IntList is empty.');
   }
-  var tmp = this.c2b_1;
+  var tmp = this.v2f_1;
   // Inline function 'androidx.collection.IntList.lastIndex' call
-  return tmp[this.d2b_1 - 1 | 0];
+  return tmp[this.w2f_1 - 1 | 0];
 };
-protoOf(IntList).b2a = function (separator, prefix, postfix, limit, truncated) {
+protoOf(IntList).u2e = function (separator, prefix, postfix, limit, truncated) {
   // Inline function 'kotlin.text.buildString' call
   // Inline function 'kotlin.apply' call
   var this_0 = StringBuilder_init_$Create$();
@@ -962,9 +963,9 @@ protoOf(IntList).b2a = function (separator, prefix, postfix, limit, truncated) {
   // Inline function 'kotlin.run' call
   $l$block: {
     // Inline function 'androidx.collection.IntList.forEachIndexed' call
-    var content = this.c2b_1;
+    var content = this.v2f_1;
     var inductionVariable = 0;
-    var last = this.d2b_1;
+    var last = this.w2f_1;
     if (inductionVariable < last)
       do {
         var i = inductionVariable;
@@ -977,27 +978,27 @@ protoOf(IntList).b2a = function (separator, prefix, postfix, limit, truncated) {
           this_0.g(truncated);
           break $l$block;
         }
-        this_0.db(element);
+        this_0.ib(element);
       }
        while (inductionVariable < last);
   }
   this_0.g(postfix);
   return this_0.toString();
 };
-protoOf(IntList).h2b = function (separator, prefix, postfix, limit, truncated, $super) {
+protoOf(IntList).a2g = function (separator, prefix, postfix, limit, truncated, $super) {
   separator = separator === VOID ? ', ' : separator;
   prefix = prefix === VOID ? '' : prefix;
   postfix = postfix === VOID ? '' : postfix;
   limit = limit === VOID ? -1 : limit;
   truncated = truncated === VOID ? '...' : truncated;
-  return $super === VOID ? this.b2a(separator, prefix, postfix, limit, truncated) : $super.b2a.call(this, separator, prefix, postfix, limit, truncated);
+  return $super === VOID ? this.u2e(separator, prefix, postfix, limit, truncated) : $super.u2e.call(this, separator, prefix, postfix, limit, truncated);
 };
 protoOf(IntList).hashCode = function () {
   var hashCode = 0;
   // Inline function 'androidx.collection.IntList.forEach' call
-  var content = this.c2b_1;
+  var content = this.v2f_1;
   var inductionVariable = 0;
-  var last = this.d2b_1;
+  var last = this.w2f_1;
   if (inductionVariable < last)
     do {
       var i = inductionVariable;
@@ -1013,15 +1014,15 @@ protoOf(IntList).equals = function (other) {
   if (!(other instanceof IntList)) {
     tmp = true;
   } else {
-    tmp = !(other.d2b_1 === this.d2b_1);
+    tmp = !(other.w2f_1 === this.w2f_1);
   }
   if (tmp) {
     return false;
   }
-  var content = this.c2b_1;
-  var otherContent = other.c2b_1;
+  var content = this.v2f_1;
+  var otherContent = other.v2f_1;
   // Inline function 'androidx.collection.IntList.indices' call
-  var progression = until(0, this.d2b_1);
+  var progression = until(0, this.w2f_1);
   var inductionVariable = progression.b1_1;
   var last = progression.c1_1;
   if (inductionVariable <= last)
@@ -1036,7 +1037,7 @@ protoOf(IntList).equals = function (other) {
   return true;
 };
 protoOf(IntList).toString = function () {
-  return this.h2b(VOID, '[', ']');
+  return this.a2g(VOID, '[', ']');
 };
 var EmptyIntObjectMap;
 function initializeStorage_0($this, initialCapacity) {
@@ -1049,12 +1050,12 @@ function initializeStorage_0($this, initialCapacity) {
     tmp = 0;
   }
   var newCapacity = tmp;
-  $this.l2b_1 = newCapacity;
+  $this.e2g_1 = newCapacity;
   initializeMetadata_0($this, newCapacity);
-  $this.j2b_1 = new Int32Array(newCapacity);
+  $this.c2g_1 = new Int32Array(newCapacity);
   var tmp_0 = $this;
   // Inline function 'kotlin.arrayOfNulls' call
-  tmp_0.k2b_1 = Array(newCapacity);
+  tmp_0.d2g_1 = Array(newCapacity);
 }
 function initializeMetadata_0($this, capacity) {
   var tmp = $this;
@@ -1068,8 +1069,8 @@ function initializeMetadata_0($this, capacity) {
     fill(this_0, new Long(-2139062144, -2139062144));
     tmp_0 = this_0;
   }
-  tmp.i2b_1 = tmp_0;
-  var tmp0 = $this.i2b_1;
+  tmp.b2g_1 = tmp_0;
+  var tmp0 = $this.b2g_1;
   // Inline function 'androidx.collection.writeRawMetadata' call
   var value = new Long(255, 0);
   var i = capacity >> 3;
@@ -1078,7 +1079,7 @@ function initializeMetadata_0($this, capacity) {
   initializeGrowth_0($this);
 }
 function initializeGrowth_0($this) {
-  $this.s2b_1 = loadedCapacity($this.o2a()) - $this.m2b_1 | 0;
+  $this.l2g_1 = loadedCapacity($this.h2f()) - $this.f2g_1 | 0;
 }
 function findAbsoluteInsertIndex($this, key) {
   // Inline function 'androidx.collection.hash' call
@@ -1088,11 +1089,11 @@ function findAbsoluteInsertIndex($this, key) {
   var hash1 = hash_0 >>> 7 | 0;
   // Inline function 'androidx.collection.h2' call
   var hash2 = hash_0 & 127;
-  var probeMask = $this.l2b_1;
+  var probeMask = $this.e2g_1;
   var probeOffset = hash1 & probeMask;
   var probeIndex = 0;
   $l$loop_0: while (true) {
-    var tmp0 = $this.i2b_1;
+    var tmp0 = $this.b2g_1;
     // Inline function 'androidx.collection.group' call
     var offset = probeOffset;
     var i = offset >> 3;
@@ -1115,7 +1116,7 @@ function findAbsoluteInsertIndex($this, key) {
       // Inline function 'androidx.collection.lowestBitSet' call
       var this_2 = m;
       var index = (tmp + (countTrailingZeroBits(this_2) >> 3) | 0) & probeMask;
-      if ($this.j2b_1[index] === key) {
+      if ($this.c2g_1[index] === key) {
         return index;
       }
       // Inline function 'androidx.collection.next' call
@@ -1132,8 +1133,8 @@ function findAbsoluteInsertIndex($this, key) {
   }
   var index_0 = findFirstAvailableSlot_0($this, hash1);
   var tmp_0;
-  if ($this.s2b_1 === 0) {
-    var tmp0_0 = $this.i2b_1;
+  if ($this.l2g_1 === 0) {
+    var tmp0_0 = $this.b2g_1;
     // Inline function 'androidx.collection.isDeleted' call
     // Inline function 'androidx.collection.readRawMetadata' call
     var offset_0 = index_0;
@@ -1143,14 +1144,14 @@ function findAbsoluteInsertIndex($this, key) {
     tmp_0 = false;
   }
   if (tmp_0) {
-    $this.p2a();
+    $this.i2f();
     index_0 = findFirstAvailableSlot_0($this, hash1);
   }
-  $this.m2b_1 = $this.m2b_1 + 1 | 0;
+  $this.f2g_1 = $this.f2g_1 + 1 | 0;
   var tmp_1 = $this;
-  var tmp_2 = $this.s2b_1;
+  var tmp_2 = $this.l2g_1;
   var tmp_3;
-  var tmp0_1 = $this.i2b_1;
+  var tmp0_1 = $this.b2g_1;
   // Inline function 'androidx.collection.isEmpty' call
   // Inline function 'androidx.collection.readRawMetadata' call
   var offset_1 = index_0;
@@ -1160,9 +1161,9 @@ function findAbsoluteInsertIndex($this, key) {
   } else {
     tmp_3 = 0;
   }
-  tmp_1.s2b_1 = tmp_2 - tmp_3 | 0;
-  var tmp0_2 = $this.i2b_1;
-  var tmp2 = $this.l2b_1;
+  tmp_1.l2g_1 = tmp_2 - tmp_3 | 0;
+  var tmp0_2 = $this.b2g_1;
+  var tmp2 = $this.e2g_1;
   var tmp4 = index_0;
   // Inline function 'androidx.collection.writeMetadata' call
   // Inline function 'androidx.collection.writeRawMetadata' call
@@ -1175,11 +1176,11 @@ function findAbsoluteInsertIndex($this, key) {
   return index_0;
 }
 function findFirstAvailableSlot_0($this, hash1) {
-  var probeMask = $this.l2b_1;
+  var probeMask = $this.e2g_1;
   var probeOffset = hash1 & probeMask;
   var probeIndex = 0;
   while (true) {
-    var tmp0 = $this.i2b_1;
+    var tmp0 = $this.b2g_1;
     // Inline function 'androidx.collection.group' call
     var offset = probeOffset;
     var i = offset >> 3;
@@ -1199,7 +1200,7 @@ function findFirstAvailableSlot_0($this, hash1) {
 function MutableIntObjectMap(initialCapacity) {
   initialCapacity = initialCapacity === VOID ? 6 : initialCapacity;
   IntObjectMap.call(this);
-  this.s2b_1 = 0;
+  this.l2g_1 = 0;
   // Inline function 'androidx.collection.internal.requirePrecondition' call
   if (!(initialCapacity >= 0)) {
     var tmp$ret$1 = 'Capacity must be a positive value.';
@@ -1207,12 +1208,12 @@ function MutableIntObjectMap(initialCapacity) {
   }
   initializeStorage_0(this, unloadedCapacity(initialCapacity));
 }
-protoOf(MutableIntObjectMap).t2b = function (key, value) {
+protoOf(MutableIntObjectMap).m2g = function (key, value) {
   var index = findAbsoluteInsertIndex(this, key);
-  this.j2b_1[index] = key;
-  this.k2b_1[index] = value;
+  this.c2g_1[index] = key;
+  this.d2g_1[index] = value;
 };
-protoOf(MutableIntObjectMap).u2b = function (key) {
+protoOf(MutableIntObjectMap).n2g = function (key) {
   var tmp$ret$0;
   $l$block: {
     // Inline function 'androidx.collection.IntObjectMap.findKeyIndex' call
@@ -1221,12 +1222,12 @@ protoOf(MutableIntObjectMap).u2b = function (key) {
     var hash_0 = hash ^ hash << 16;
     // Inline function 'androidx.collection.h2' call
     var hash2 = hash_0 & 127;
-    var probeMask = this.l2b_1;
+    var probeMask = this.e2g_1;
     // Inline function 'androidx.collection.h1' call
     var probeOffset = (hash_0 >>> 7 | 0) & probeMask;
     var probeIndex = 0;
     $l$loop_0: while (true) {
-      var tmp0 = this.i2b_1;
+      var tmp0 = this.b2g_1;
       // Inline function 'androidx.collection.group' call
       var offset = probeOffset;
       var i = offset >> 3;
@@ -1249,7 +1250,7 @@ protoOf(MutableIntObjectMap).u2b = function (key) {
         // Inline function 'androidx.collection.lowestBitSet' call
         var this_2 = m;
         var index = (tmp + (countTrailingZeroBits(this_2) >> 3) | 0) & probeMask;
-        if (this.j2b_1[index] === key) {
+        if (this.c2g_1[index] === key) {
           tmp$ret$0 = index;
           break $l$block;
         }
@@ -1269,14 +1270,14 @@ protoOf(MutableIntObjectMap).u2b = function (key) {
   }
   var index_0 = tmp$ret$0;
   if (index_0 >= 0) {
-    return this.v2b(index_0);
+    return this.o2g(index_0);
   }
   return null;
 };
-protoOf(MutableIntObjectMap).v2b = function (index) {
-  this.m2b_1 = this.m2b_1 - 1 | 0;
-  var tmp0 = this.i2b_1;
-  var tmp2 = this.l2b_1;
+protoOf(MutableIntObjectMap).o2g = function (index) {
+  this.f2g_1 = this.f2g_1 - 1 | 0;
+  var tmp0 = this.b2g_1;
+  var tmp2 = this.e2g_1;
   // Inline function 'androidx.collection.writeMetadata' call
   // Inline function 'androidx.collection.writeRawMetadata' call
   var value = new Long(254, 0);
@@ -1285,21 +1286,21 @@ protoOf(MutableIntObjectMap).v2b = function (index) {
   tmp0[i] = bitwiseOr(bitwiseAnd(tmp0[i], invert(shiftLeft(new Long(255, 0), b))), shiftLeft(value, b));
   var cloneIndex = ((index - 7 | 0) & tmp2) + (7 & tmp2) | 0;
   tmp0[cloneIndex >> 3] = tmp0[index >> 3];
-  var oldValue = this.k2b_1[index];
-  this.k2b_1[index] = null;
+  var oldValue = this.d2g_1[index];
+  this.d2g_1[index] = null;
   return oldValue;
 };
-protoOf(MutableIntObjectMap).p2a = function () {
+protoOf(MutableIntObjectMap).i2f = function () {
   var tmp;
-  if (this.l2b_1 > 8) {
+  if (this.e2g_1 > 8) {
     // Inline function 'kotlin.toULong' call
-    var this_0 = this.m2b_1;
+    var this_0 = this.f2g_1;
     var tmp0 = _ULong___init__impl__c78o9k(fromInt(this_0));
     // Inline function 'kotlin.ULong.times' call
     var other = _ULong___init__impl__c78o9k(new Long(32, 0));
     var tmp0_0 = _ULong___init__impl__c78o9k(multiply(_ULong___get_data__impl__fggpzb(tmp0), _ULong___get_data__impl__fggpzb(other)));
     // Inline function 'kotlin.toULong' call
-    var this_1 = this.l2b_1;
+    var this_1 = this.e2g_1;
     var tmp0_1 = _ULong___init__impl__c78o9k(fromInt(this_1));
     // Inline function 'kotlin.ULong.times' call
     var other_0 = _ULong___init__impl__c78o9k(new Long(25, 0));
@@ -1310,16 +1311,16 @@ protoOf(MutableIntObjectMap).p2a = function () {
     tmp = false;
   }
   if (tmp) {
-    this.v2a();
+    this.o2f();
   } else {
-    this.u2a(nextCapacity(this.l2b_1));
+    this.n2f(nextCapacity(this.e2g_1));
   }
 };
-protoOf(MutableIntObjectMap).v2a = function () {
-  var metadata = this.i2b_1;
-  var capacity = this.l2b_1;
-  var keys = this.j2b_1;
-  var values = this.k2b_1;
+protoOf(MutableIntObjectMap).o2f = function () {
+  var metadata = this.b2g_1;
+  var capacity = this.e2g_1;
+  var keys = this.c2g_1;
+  var values = this.d2g_1;
   // Inline function 'androidx.collection.convertMetadataForCleanup' call
   var end = (capacity + 7 | 0) >> 3;
   var inductionVariable = 0;
@@ -1411,16 +1412,16 @@ protoOf(MutableIntObjectMap).v2a = function () {
   }
   initializeGrowth_0(this);
 };
-protoOf(MutableIntObjectMap).u2a = function (newCapacity) {
-  var previousMetadata = this.i2b_1;
-  var previousKeys = this.j2b_1;
-  var previousValues = this.k2b_1;
-  var previousCapacity = this.l2b_1;
+protoOf(MutableIntObjectMap).n2f = function (newCapacity) {
+  var previousMetadata = this.b2g_1;
+  var previousKeys = this.c2g_1;
+  var previousValues = this.d2g_1;
+  var previousCapacity = this.e2g_1;
   initializeStorage_0(this, newCapacity);
-  var newMetadata = this.i2b_1;
-  var newKeys = this.j2b_1;
-  var newValues = this.k2b_1;
-  var capacity = this.l2b_1;
+  var newMetadata = this.b2g_1;
+  var newKeys = this.c2g_1;
+  var newValues = this.d2g_1;
+  var capacity = this.e2g_1;
   var inductionVariable = 0;
   if (inductionVariable < previousCapacity)
     do {
@@ -1458,20 +1459,20 @@ function mutableIntObjectMapOf() {
   return new MutableIntObjectMap();
 }
 function IntObjectMap() {
-  this.i2b_1 = get_EmptyGroup();
-  this.j2b_1 = get_EmptyIntArray();
-  this.k2b_1 = get_EMPTY_OBJECTS();
-  this.l2b_1 = 0;
-  this.m2b_1 = 0;
+  this.b2g_1 = get_EmptyGroup();
+  this.c2g_1 = get_EmptyIntArray();
+  this.d2g_1 = get_EMPTY_OBJECTS();
+  this.e2g_1 = 0;
+  this.f2g_1 = 0;
 }
-protoOf(IntObjectMap).o2a = function () {
-  return this.l2b_1;
+protoOf(IntObjectMap).h2f = function () {
+  return this.e2g_1;
 };
 protoOf(IntObjectMap).l = function () {
-  return this.m2b_1;
+  return this.f2g_1;
 };
 protoOf(IntObjectMap).r = function () {
-  return this.m2b_1 === 0;
+  return this.f2g_1 === 0;
 };
 protoOf(IntObjectMap).m = function (key) {
   var tmp$ret$0;
@@ -1482,12 +1483,12 @@ protoOf(IntObjectMap).m = function (key) {
     var hash_0 = hash ^ hash << 16;
     // Inline function 'androidx.collection.h2' call
     var hash2 = hash_0 & 127;
-    var probeMask = this.l2b_1;
+    var probeMask = this.e2g_1;
     // Inline function 'androidx.collection.h1' call
     var probeOffset = (hash_0 >>> 7 | 0) & probeMask;
     var probeIndex = 0;
     $l$loop_0: while (true) {
-      var tmp0 = this.i2b_1;
+      var tmp0 = this.b2g_1;
       // Inline function 'androidx.collection.group' call
       var offset = probeOffset;
       var i = offset >> 3;
@@ -1510,7 +1511,7 @@ protoOf(IntObjectMap).m = function (key) {
         // Inline function 'androidx.collection.lowestBitSet' call
         var this_2 = m;
         var index = (tmp + (countTrailingZeroBits(this_2) >> 3) | 0) & probeMask;
-        if (this.j2b_1[index] === key) {
+        if (this.c2g_1[index] === key) {
           tmp$ret$0 = index;
           break $l$block;
         }
@@ -1529,9 +1530,9 @@ protoOf(IntObjectMap).m = function (key) {
     tmp$ret$0 = -1;
   }
   var index_0 = tmp$ret$0;
-  return index_0 >= 0 ? this.k2b_1[index_0] : null;
+  return index_0 >= 0 ? this.d2g_1[index_0] : null;
 };
-protoOf(IntObjectMap).y2a = function (key) {
+protoOf(IntObjectMap).r2f = function (key) {
   var tmp$ret$0;
   $l$block: {
     // Inline function 'androidx.collection.IntObjectMap.findKeyIndex' call
@@ -1540,12 +1541,12 @@ protoOf(IntObjectMap).y2a = function (key) {
     var hash_0 = hash ^ hash << 16;
     // Inline function 'androidx.collection.h2' call
     var hash2 = hash_0 & 127;
-    var probeMask = this.l2b_1;
+    var probeMask = this.e2g_1;
     // Inline function 'androidx.collection.h1' call
     var probeOffset = (hash_0 >>> 7 | 0) & probeMask;
     var probeIndex = 0;
     $l$loop_0: while (true) {
-      var tmp0 = this.i2b_1;
+      var tmp0 = this.b2g_1;
       // Inline function 'androidx.collection.group' call
       var offset = probeOffset;
       var i = offset >> 3;
@@ -1568,7 +1569,7 @@ protoOf(IntObjectMap).y2a = function (key) {
         // Inline function 'androidx.collection.lowestBitSet' call
         var this_2 = m;
         var index = (tmp + (countTrailingZeroBits(this_2) >> 3) | 0) & probeMask;
-        if (this.j2b_1[index] === key) {
+        if (this.c2g_1[index] === key) {
           tmp$ret$0 = index;
           break $l$block;
         }
@@ -1591,11 +1592,11 @@ protoOf(IntObjectMap).y2a = function (key) {
 protoOf(IntObjectMap).hashCode = function () {
   var hash = 0;
   // Inline function 'androidx.collection.IntObjectMap.forEach' call
-  var k = this.j2b_1;
-  var v = this.k2b_1;
+  var k = this.c2g_1;
+  var v = this.d2g_1;
   $l$block: {
     // Inline function 'androidx.collection.IntObjectMap.forEachIndexed' call
-    var m = this.i2b_1;
+    var m = this.b2g_1;
     var lastIndex = m.length - 2 | 0;
     var inductionVariable = 0;
     if (inductionVariable <= lastIndex)
@@ -1647,11 +1648,11 @@ protoOf(IntObjectMap).equals = function (other) {
     return false;
   }
   // Inline function 'androidx.collection.IntObjectMap.forEach' call
-  var k = this.j2b_1;
-  var v = this.k2b_1;
+  var k = this.c2g_1;
+  var v = this.d2g_1;
   $l$block: {
     // Inline function 'androidx.collection.IntObjectMap.forEachIndexed' call
-    var m = this.i2b_1;
+    var m = this.b2g_1;
     var lastIndex = m.length - 2 | 0;
     var inductionVariable = 0;
     if (inductionVariable <= lastIndex)
@@ -1676,7 +1677,7 @@ protoOf(IntObjectMap).equals = function (other) {
                 var tmp0 = k[index];
                 var value_0 = v[index];
                 if (value_0 == null) {
-                  if (!(other.m(tmp0) == null) || !other.y2a(tmp0)) {
+                  if (!(other.m(tmp0) == null) || !other.r2f(tmp0)) {
                     return false;
                   }
                 } else if (!equals(value_0, other.m(tmp0))) {
@@ -1699,14 +1700,14 @@ protoOf(IntObjectMap).toString = function () {
   if (this.r()) {
     return '{}';
   }
-  var s = StringBuilder_init_$Create$().q7(_Char___init__impl__6a9atx(123));
+  var s = StringBuilder_init_$Create$().v7(_Char___init__impl__6a9atx(123));
   var i = 0;
   // Inline function 'androidx.collection.IntObjectMap.forEach' call
-  var k = this.j2b_1;
-  var v = this.k2b_1;
+  var k = this.c2g_1;
+  var v = this.d2g_1;
   $l$block: {
     // Inline function 'androidx.collection.IntObjectMap.forEachIndexed' call
-    var m = this.i2b_1;
+    var m = this.b2g_1;
     var lastIndex = m.length - 2 | 0;
     var inductionVariable = 0;
     if (inductionVariable <= lastIndex)
@@ -1730,12 +1731,12 @@ protoOf(IntObjectMap).toString = function () {
                 var index = (i_0 << 3) + j | 0;
                 var tmp0 = k[index];
                 var value_0 = v[index];
-                s.db(tmp0);
-                s.p7('=');
-                s.o7(value_0 === this ? '(this)' : value_0);
+                s.ib(tmp0);
+                s.u7('=');
+                s.t7(value_0 === this ? '(this)' : value_0);
                 i = i + 1 | 0;
-                if (i < this.m2b_1) {
-                  s.q7(_Char___init__impl__6a9atx(44)).q7(_Char___init__impl__6a9atx(32));
+                if (i < this.f2g_1) {
+                  s.v7(_Char___init__impl__6a9atx(44)).v7(_Char___init__impl__6a9atx(32));
                 }
               }
               slot = shiftRight(slot, 8);
@@ -1748,7 +1749,7 @@ protoOf(IntObjectMap).toString = function () {
       }
        while (!(i_0 === lastIndex));
   }
-  return s.q7(_Char___init__impl__6a9atx(125)).toString();
+  return s.v7(_Char___init__impl__6a9atx(125)).toString();
 };
 var properties_initialized_IntObjectMap_kt_hqy7tc;
 function _init_properties_IntObjectMap_kt__bzh4pa() {
@@ -1773,9 +1774,9 @@ function initializeStorage_1($this, initialCapacity) {
     tmp = 0;
   }
   var newCapacity = tmp;
-  $this.y2b_1 = newCapacity;
+  $this.r2g_1 = newCapacity;
   initializeMetadata_1($this, newCapacity);
-  $this.x2b_1 = new Int32Array(newCapacity);
+  $this.q2g_1 = new Int32Array(newCapacity);
 }
 function initializeMetadata_1($this, capacity) {
   var tmp = $this;
@@ -1789,8 +1790,8 @@ function initializeMetadata_1($this, capacity) {
     fill(this_0, new Long(-2139062144, -2139062144));
     tmp_0 = this_0;
   }
-  tmp.w2b_1 = tmp_0;
-  var tmp0 = $this.w2b_1;
+  tmp.p2g_1 = tmp_0;
+  var tmp0 = $this.p2g_1;
   // Inline function 'androidx.collection.writeRawMetadata' call
   var value = new Long(255, 0);
   var i = capacity >> 3;
@@ -1799,12 +1800,12 @@ function initializeMetadata_1($this, capacity) {
   initializeGrowth_1($this);
 }
 function initializeGrowth_1($this) {
-  $this.e2c_1 = loadedCapacity($this.o2a()) - $this.z2b_1 | 0;
+  $this.x2g_1 = loadedCapacity($this.h2f()) - $this.s2g_1 | 0;
 }
 function removeElementAt($this, index) {
-  $this.z2b_1 = $this.z2b_1 - 1 | 0;
-  var tmp0 = $this.w2b_1;
-  var tmp2 = $this.y2b_1;
+  $this.s2g_1 = $this.s2g_1 - 1 | 0;
+  var tmp0 = $this.p2g_1;
+  var tmp2 = $this.r2g_1;
   // Inline function 'androidx.collection.writeMetadata' call
   // Inline function 'androidx.collection.writeRawMetadata' call
   var value = new Long(254, 0);
@@ -1822,11 +1823,11 @@ function findAbsoluteInsertIndex_0($this, element) {
   var hash1 = hash_0 >>> 7 | 0;
   // Inline function 'androidx.collection.h2' call
   var hash2 = hash_0 & 127;
-  var probeMask = $this.y2b_1;
+  var probeMask = $this.r2g_1;
   var probeOffset = hash1 & probeMask;
   var probeIndex = 0;
   $l$loop_0: while (true) {
-    var tmp0 = $this.w2b_1;
+    var tmp0 = $this.p2g_1;
     // Inline function 'androidx.collection.group' call
     var offset = probeOffset;
     var i = offset >> 3;
@@ -1849,7 +1850,7 @@ function findAbsoluteInsertIndex_0($this, element) {
       // Inline function 'androidx.collection.lowestBitSet' call
       var this_2 = m;
       var index = (tmp + (countTrailingZeroBits(this_2) >> 3) | 0) & probeMask;
-      if ($this.x2b_1[index] === element) {
+      if ($this.q2g_1[index] === element) {
         return index;
       }
       // Inline function 'androidx.collection.next' call
@@ -1866,8 +1867,8 @@ function findAbsoluteInsertIndex_0($this, element) {
   }
   var index_0 = findFirstAvailableSlot_1($this, hash1);
   var tmp_0;
-  if ($this.e2c_1 === 0) {
-    var tmp0_0 = $this.w2b_1;
+  if ($this.x2g_1 === 0) {
+    var tmp0_0 = $this.p2g_1;
     // Inline function 'androidx.collection.isDeleted' call
     // Inline function 'androidx.collection.readRawMetadata' call
     var offset_0 = index_0;
@@ -1877,14 +1878,14 @@ function findAbsoluteInsertIndex_0($this, element) {
     tmp_0 = false;
   }
   if (tmp_0) {
-    $this.p2a();
+    $this.i2f();
     index_0 = findFirstAvailableSlot_1($this, hash1);
   }
-  $this.z2b_1 = $this.z2b_1 + 1 | 0;
+  $this.s2g_1 = $this.s2g_1 + 1 | 0;
   var tmp_1 = $this;
-  var tmp_2 = $this.e2c_1;
+  var tmp_2 = $this.x2g_1;
   var tmp_3;
-  var tmp0_1 = $this.w2b_1;
+  var tmp0_1 = $this.p2g_1;
   // Inline function 'androidx.collection.isEmpty' call
   // Inline function 'androidx.collection.readRawMetadata' call
   var offset_1 = index_0;
@@ -1894,9 +1895,9 @@ function findAbsoluteInsertIndex_0($this, element) {
   } else {
     tmp_3 = 0;
   }
-  tmp_1.e2c_1 = tmp_2 - tmp_3 | 0;
-  var tmp0_2 = $this.w2b_1;
-  var tmp2 = $this.y2b_1;
+  tmp_1.x2g_1 = tmp_2 - tmp_3 | 0;
+  var tmp0_2 = $this.p2g_1;
+  var tmp2 = $this.r2g_1;
   var tmp4 = index_0;
   // Inline function 'androidx.collection.writeMetadata' call
   // Inline function 'androidx.collection.writeRawMetadata' call
@@ -1909,11 +1910,11 @@ function findAbsoluteInsertIndex_0($this, element) {
   return index_0;
 }
 function findFirstAvailableSlot_1($this, hash1) {
-  var probeMask = $this.y2b_1;
+  var probeMask = $this.r2g_1;
   var probeOffset = hash1 & probeMask;
   var probeIndex = 0;
   while (true) {
-    var tmp0 = $this.w2b_1;
+    var tmp0 = $this.p2g_1;
     // Inline function 'androidx.collection.group' call
     var offset = probeOffset;
     var i = offset >> 3;
@@ -1933,7 +1934,7 @@ function findFirstAvailableSlot_1($this, hash1) {
 function MutableIntSet(initialCapacity) {
   initialCapacity = initialCapacity === VOID ? 6 : initialCapacity;
   IntSet.call(this);
-  this.e2c_1 = 0;
+  this.x2g_1 = 0;
   // Inline function 'androidx.collection.internal.requirePrecondition' call
   if (!(initialCapacity >= 0)) {
     var tmp$ret$1 = 'Capacity must be a positive value.';
@@ -1941,13 +1942,13 @@ function MutableIntSet(initialCapacity) {
   }
   initializeStorage_1(this, unloadedCapacity(initialCapacity));
 }
-protoOf(MutableIntSet).b2b = function (element) {
-  var oldSize = this.z2b_1;
+protoOf(MutableIntSet).u2f = function (element) {
+  var oldSize = this.s2g_1;
   var index = findAbsoluteInsertIndex_0(this, element);
-  this.x2b_1[index] = element;
-  return !(this.z2b_1 === oldSize);
+  this.q2g_1[index] = element;
+  return !(this.s2g_1 === oldSize);
 };
-protoOf(MutableIntSet).u2b = function (element) {
+protoOf(MutableIntSet).n2g = function (element) {
   var tmp$ret$0;
   $l$block: {
     // Inline function 'androidx.collection.IntSet.findElementIndex' call
@@ -1956,12 +1957,12 @@ protoOf(MutableIntSet).u2b = function (element) {
     var hash_0 = hash ^ hash << 16;
     // Inline function 'androidx.collection.h2' call
     var hash2 = hash_0 & 127;
-    var probeMask = this.y2b_1;
+    var probeMask = this.r2g_1;
     // Inline function 'androidx.collection.h1' call
     var probeOffset = (hash_0 >>> 7 | 0) & probeMask;
     var probeIndex = 0;
     $l$loop_0: while (true) {
-      var tmp0 = this.w2b_1;
+      var tmp0 = this.p2g_1;
       // Inline function 'androidx.collection.group' call
       var offset = probeOffset;
       var i = offset >> 3;
@@ -1984,7 +1985,7 @@ protoOf(MutableIntSet).u2b = function (element) {
         // Inline function 'androidx.collection.lowestBitSet' call
         var this_2 = m;
         var index = (tmp + (countTrailingZeroBits(this_2) >> 3) | 0) & probeMask;
-        if (this.x2b_1[index] === element) {
+        if (this.q2g_1[index] === element) {
           tmp$ret$0 = index;
           break $l$block;
         }
@@ -2009,17 +2010,17 @@ protoOf(MutableIntSet).u2b = function (element) {
   }
   return exists;
 };
-protoOf(MutableIntSet).p2a = function () {
+protoOf(MutableIntSet).i2f = function () {
   var tmp;
-  if (this.y2b_1 > 8) {
+  if (this.r2g_1 > 8) {
     // Inline function 'kotlin.toULong' call
-    var this_0 = this.z2b_1;
+    var this_0 = this.s2g_1;
     var tmp0 = _ULong___init__impl__c78o9k(fromInt(this_0));
     // Inline function 'kotlin.ULong.times' call
     var other = _ULong___init__impl__c78o9k(new Long(32, 0));
     var tmp0_0 = _ULong___init__impl__c78o9k(multiply(_ULong___get_data__impl__fggpzb(tmp0), _ULong___get_data__impl__fggpzb(other)));
     // Inline function 'kotlin.toULong' call
-    var this_1 = this.y2b_1;
+    var this_1 = this.r2g_1;
     var tmp0_1 = _ULong___init__impl__c78o9k(fromInt(this_1));
     // Inline function 'kotlin.ULong.times' call
     var other_0 = _ULong___init__impl__c78o9k(new Long(25, 0));
@@ -2030,15 +2031,15 @@ protoOf(MutableIntSet).p2a = function () {
     tmp = false;
   }
   if (tmp) {
-    this.v2a();
+    this.o2f();
   } else {
-    this.u2a(nextCapacity(this.y2b_1));
+    this.n2f(nextCapacity(this.r2g_1));
   }
 };
-protoOf(MutableIntSet).v2a = function () {
-  var metadata = this.w2b_1;
-  var capacity = this.y2b_1;
-  var elements = this.x2b_1;
+protoOf(MutableIntSet).o2f = function () {
+  var metadata = this.p2g_1;
+  var capacity = this.r2g_1;
+  var elements = this.q2g_1;
   // Inline function 'androidx.collection.convertMetadataForCleanup' call
   var end = (capacity + 7 | 0) >> 3;
   var inductionVariable = 0;
@@ -2125,14 +2126,14 @@ protoOf(MutableIntSet).v2a = function () {
   }
   initializeGrowth_1(this);
 };
-protoOf(MutableIntSet).u2a = function (newCapacity) {
-  var previousMetadata = this.w2b_1;
-  var previousElements = this.x2b_1;
-  var previousCapacity = this.y2b_1;
+protoOf(MutableIntSet).n2f = function (newCapacity) {
+  var previousMetadata = this.p2g_1;
+  var previousElements = this.q2g_1;
+  var previousCapacity = this.r2g_1;
   initializeStorage_1(this, newCapacity);
-  var newMetadata = this.w2b_1;
-  var newElements = this.x2b_1;
-  var capacity = this.y2b_1;
+  var newMetadata = this.p2g_1;
+  var newElements = this.q2g_1;
+  var capacity = this.r2g_1;
   var inductionVariable = 0;
   if (inductionVariable < previousCapacity)
     do {
@@ -2169,15 +2170,15 @@ function mutableIntSetOf() {
   return new MutableIntSet();
 }
 function IntSet() {
-  this.w2b_1 = get_EmptyGroup();
-  this.x2b_1 = get_EmptyIntArray();
-  this.y2b_1 = 0;
-  this.z2b_1 = 0;
+  this.p2g_1 = get_EmptyGroup();
+  this.q2g_1 = get_EmptyIntArray();
+  this.r2g_1 = 0;
+  this.s2g_1 = 0;
 }
-protoOf(IntSet).o2a = function () {
-  return this.y2b_1;
+protoOf(IntSet).h2f = function () {
+  return this.r2g_1;
 };
-protoOf(IntSet).mg = function (element) {
+protoOf(IntSet).eh = function (element) {
   var tmp$ret$0;
   $l$block: {
     // Inline function 'androidx.collection.IntSet.findElementIndex' call
@@ -2186,12 +2187,12 @@ protoOf(IntSet).mg = function (element) {
     var hash_0 = hash ^ hash << 16;
     // Inline function 'androidx.collection.h2' call
     var hash2 = hash_0 & 127;
-    var probeMask = this.y2b_1;
+    var probeMask = this.r2g_1;
     // Inline function 'androidx.collection.h1' call
     var probeOffset = (hash_0 >>> 7 | 0) & probeMask;
     var probeIndex = 0;
     $l$loop_0: while (true) {
-      var tmp0 = this.w2b_1;
+      var tmp0 = this.p2g_1;
       // Inline function 'androidx.collection.group' call
       var offset = probeOffset;
       var i = offset >> 3;
@@ -2214,7 +2215,7 @@ protoOf(IntSet).mg = function (element) {
         // Inline function 'androidx.collection.lowestBitSet' call
         var this_2 = m;
         var index = (tmp + (countTrailingZeroBits(this_2) >> 3) | 0) & probeMask;
-        if (this.x2b_1[index] === element) {
+        if (this.q2g_1[index] === element) {
           tmp$ret$0 = index;
           break $l$block;
         }
@@ -2234,7 +2235,7 @@ protoOf(IntSet).mg = function (element) {
   }
   return tmp$ret$0 >= 0;
 };
-protoOf(IntSet).b2a = function (separator, prefix, postfix, limit, truncated) {
+protoOf(IntSet).u2e = function (separator, prefix, postfix, limit, truncated) {
   // Inline function 'kotlin.text.buildString' call
   // Inline function 'kotlin.apply' call
   var this_0 = StringBuilder_init_$Create$();
@@ -2243,10 +2244,10 @@ protoOf(IntSet).b2a = function (separator, prefix, postfix, limit, truncated) {
   $l$block: {
     var index = 0;
     // Inline function 'androidx.collection.IntSet.forEach' call
-    var k = this.x2b_1;
+    var k = this.q2g_1;
     $l$block_0: {
       // Inline function 'androidx.collection.IntSet.forEachIndex' call
-      var m = this.w2b_1;
+      var m = this.p2g_1;
       var lastIndex = m.length - 2 | 0;
       var inductionVariable = 0;
       if (inductionVariable <= lastIndex)
@@ -2276,7 +2277,7 @@ protoOf(IntSet).b2a = function (separator, prefix, postfix, limit, truncated) {
                     this_0.g(truncated);
                     break $l$block;
                   }
-                  this_0.db(element);
+                  this_0.ib(element);
                   index = index + 1 | 0;
                 }
                 slot = shiftRight(slot, 8);
@@ -2293,21 +2294,21 @@ protoOf(IntSet).b2a = function (separator, prefix, postfix, limit, truncated) {
   this_0.g(postfix);
   return this_0.toString();
 };
-protoOf(IntSet).f2c = function (separator, prefix, postfix, limit, truncated, $super) {
+protoOf(IntSet).y2g = function (separator, prefix, postfix, limit, truncated, $super) {
   separator = separator === VOID ? ', ' : separator;
   prefix = prefix === VOID ? '' : prefix;
   postfix = postfix === VOID ? '' : postfix;
   limit = limit === VOID ? -1 : limit;
   truncated = truncated === VOID ? '...' : truncated;
-  return $super === VOID ? this.b2a(separator, prefix, postfix, limit, truncated) : $super.b2a.call(this, separator, prefix, postfix, limit, truncated);
+  return $super === VOID ? this.u2e(separator, prefix, postfix, limit, truncated) : $super.u2e.call(this, separator, prefix, postfix, limit, truncated);
 };
 protoOf(IntSet).hashCode = function () {
   var hash = 0;
   // Inline function 'androidx.collection.IntSet.forEach' call
-  var k = this.x2b_1;
+  var k = this.q2g_1;
   $l$block: {
     // Inline function 'androidx.collection.IntSet.forEachIndex' call
-    var m = this.w2b_1;
+    var m = this.p2g_1;
     var lastIndex = m.length - 2 | 0;
     var inductionVariable = 0;
     if (inductionVariable <= lastIndex)
@@ -2350,14 +2351,14 @@ protoOf(IntSet).equals = function (other) {
   if (!(other instanceof IntSet)) {
     return false;
   }
-  if (!(other.z2b_1 === this.z2b_1)) {
+  if (!(other.s2g_1 === this.s2g_1)) {
     return false;
   }
   // Inline function 'androidx.collection.IntSet.forEach' call
-  var k = this.x2b_1;
+  var k = this.q2g_1;
   $l$block: {
     // Inline function 'androidx.collection.IntSet.forEachIndex' call
-    var m = this.w2b_1;
+    var m = this.p2g_1;
     var lastIndex = m.length - 2 | 0;
     var inductionVariable = 0;
     if (inductionVariable <= lastIndex)
@@ -2380,7 +2381,7 @@ protoOf(IntSet).equals = function (other) {
               if (compare(value, new Long(128, 0)) < 0) {
                 var index = (i << 3) + j | 0;
                 var element = k[index];
-                if (!other.mg(element)) {
+                if (!other.eh(element)) {
                   return false;
                 }
               }
@@ -2397,7 +2398,7 @@ protoOf(IntSet).equals = function (other) {
   return true;
 };
 protoOf(IntSet).toString = function () {
-  return this.f2c(VOID, '[', ']');
+  return this.y2g(VOID, '[', ']');
 };
 var properties_initialized_IntSet_kt_za7tcl;
 function _init_properties_IntSet_kt__km4dgt() {
@@ -2417,12 +2418,12 @@ function initializeStorage_2($this, initialCapacity) {
     tmp = 0;
   }
   var newCapacity = tmp;
-  $this.j2c_1 = newCapacity;
+  $this.c2h_1 = newCapacity;
   initializeMetadata_2($this, newCapacity);
   var tmp_0 = $this;
   // Inline function 'kotlin.arrayOfNulls' call
-  tmp_0.h2c_1 = Array(newCapacity);
-  $this.i2c_1 = new Int32Array(newCapacity);
+  tmp_0.a2h_1 = Array(newCapacity);
+  $this.b2h_1 = new Int32Array(newCapacity);
 }
 function initializeMetadata_2($this, capacity) {
   var tmp = $this;
@@ -2436,8 +2437,8 @@ function initializeMetadata_2($this, capacity) {
     fill(this_0, new Long(-2139062144, -2139062144));
     tmp_0 = this_0;
   }
-  tmp.g2c_1 = tmp_0;
-  var tmp0 = $this.g2c_1;
+  tmp.z2g_1 = tmp_0;
+  var tmp0 = $this.z2g_1;
   // Inline function 'androidx.collection.writeRawMetadata' call
   var value = new Long(255, 0);
   var i = capacity >> 3;
@@ -2446,7 +2447,7 @@ function initializeMetadata_2($this, capacity) {
   initializeGrowth_2($this);
 }
 function initializeGrowth_2($this) {
-  $this.q2c_1 = loadedCapacity($this.o2a()) - $this.k2c_1 | 0;
+  $this.j2h_1 = loadedCapacity($this.h2f()) - $this.d2h_1 | 0;
 }
 function findIndex($this, key) {
   // Inline function 'androidx.collection.hash' call
@@ -2459,11 +2460,11 @@ function findIndex($this, key) {
   var hash1 = hash_0 >>> 7 | 0;
   // Inline function 'androidx.collection.h2' call
   var hash2 = hash_0 & 127;
-  var probeMask = $this.j2c_1;
+  var probeMask = $this.c2h_1;
   var probeOffset = hash1 & probeMask;
   var probeIndex = 0;
   $l$loop_0: while (true) {
-    var tmp0 = $this.g2c_1;
+    var tmp0 = $this.z2g_1;
     // Inline function 'androidx.collection.group' call
     var offset = probeOffset;
     var i = offset >> 3;
@@ -2486,7 +2487,7 @@ function findIndex($this, key) {
       // Inline function 'androidx.collection.lowestBitSet' call
       var this_2 = m;
       var index = (tmp + (countTrailingZeroBits(this_2) >> 3) | 0) & probeMask;
-      if (equals($this.h2c_1[index], key)) {
+      if (equals($this.a2h_1[index], key)) {
         return index;
       }
       // Inline function 'androidx.collection.next' call
@@ -2503,8 +2504,8 @@ function findIndex($this, key) {
   }
   var index_0 = findFirstAvailableSlot_2($this, hash1);
   var tmp_0;
-  if ($this.q2c_1 === 0) {
-    var tmp0_0 = $this.g2c_1;
+  if ($this.j2h_1 === 0) {
+    var tmp0_0 = $this.z2g_1;
     // Inline function 'androidx.collection.isDeleted' call
     // Inline function 'androidx.collection.readRawMetadata' call
     var offset_0 = index_0;
@@ -2514,14 +2515,14 @@ function findIndex($this, key) {
     tmp_0 = false;
   }
   if (tmp_0) {
-    $this.p2a();
+    $this.i2f();
     index_0 = findFirstAvailableSlot_2($this, hash1);
   }
-  $this.k2c_1 = $this.k2c_1 + 1 | 0;
+  $this.d2h_1 = $this.d2h_1 + 1 | 0;
   var tmp_1 = $this;
-  var tmp_2 = $this.q2c_1;
+  var tmp_2 = $this.j2h_1;
   var tmp_3;
-  var tmp0_1 = $this.g2c_1;
+  var tmp0_1 = $this.z2g_1;
   // Inline function 'androidx.collection.isEmpty' call
   // Inline function 'androidx.collection.readRawMetadata' call
   var offset_1 = index_0;
@@ -2531,9 +2532,9 @@ function findIndex($this, key) {
   } else {
     tmp_3 = 0;
   }
-  tmp_1.q2c_1 = tmp_2 - tmp_3 | 0;
-  var tmp0_2 = $this.g2c_1;
-  var tmp2 = $this.j2c_1;
+  tmp_1.j2h_1 = tmp_2 - tmp_3 | 0;
+  var tmp0_2 = $this.z2g_1;
+  var tmp2 = $this.c2h_1;
   var tmp4 = index_0;
   // Inline function 'androidx.collection.writeMetadata' call
   // Inline function 'androidx.collection.writeRawMetadata' call
@@ -2546,11 +2547,11 @@ function findIndex($this, key) {
   return ~index_0;
 }
 function findFirstAvailableSlot_2($this, hash1) {
-  var probeMask = $this.j2c_1;
+  var probeMask = $this.c2h_1;
   var probeOffset = hash1 & probeMask;
   var probeIndex = 0;
   while (true) {
-    var tmp0 = $this.g2c_1;
+    var tmp0 = $this.z2g_1;
     // Inline function 'androidx.collection.group' call
     var offset = probeOffset;
     var i = offset >> 3;
@@ -2570,7 +2571,7 @@ function findFirstAvailableSlot_2($this, hash1) {
 function MutableObjectIntMap(initialCapacity) {
   initialCapacity = initialCapacity === VOID ? 6 : initialCapacity;
   ObjectIntMap.call(this);
-  this.q2c_1 = 0;
+  this.j2h_1 = 0;
   // Inline function 'androidx.collection.internal.requirePrecondition' call
   if (!(initialCapacity >= 0)) {
     var tmp$ret$1 = 'Capacity must be a positive value.';
@@ -2578,22 +2579,22 @@ function MutableObjectIntMap(initialCapacity) {
   }
   initializeStorage_2(this, unloadedCapacity(initialCapacity));
 }
-protoOf(MutableObjectIntMap).r2c = function (key, value, default_0) {
+protoOf(MutableObjectIntMap).k2h = function (key, value, default_0) {
   var index = findIndex(this, key);
   var previous = default_0;
   if (index < 0) {
     index = ~index;
   } else {
-    previous = this.i2c_1[index];
+    previous = this.b2h_1[index];
   }
-  this.h2c_1[index] = key;
-  this.i2c_1[index] = value;
+  this.a2h_1[index] = key;
+  this.b2h_1[index] = value;
   return previous;
 };
-protoOf(MutableObjectIntMap).t2a = function (index) {
-  this.k2c_1 = this.k2c_1 - 1 | 0;
-  var tmp0 = this.g2c_1;
-  var tmp2 = this.j2c_1;
+protoOf(MutableObjectIntMap).m2f = function (index) {
+  this.d2h_1 = this.d2h_1 - 1 | 0;
+  var tmp0 = this.z2g_1;
+  var tmp2 = this.c2h_1;
   // Inline function 'androidx.collection.writeMetadata' call
   // Inline function 'androidx.collection.writeRawMetadata' call
   var value = new Long(254, 0);
@@ -2602,19 +2603,19 @@ protoOf(MutableObjectIntMap).t2a = function (index) {
   tmp0[i] = bitwiseOr(bitwiseAnd(tmp0[i], invert(shiftLeft(new Long(255, 0), b))), shiftLeft(value, b));
   var cloneIndex = ((index - 7 | 0) & tmp2) + (7 & tmp2) | 0;
   tmp0[cloneIndex >> 3] = tmp0[index >> 3];
-  this.h2c_1[index] = null;
+  this.a2h_1[index] = null;
 };
-protoOf(MutableObjectIntMap).p2a = function () {
+protoOf(MutableObjectIntMap).i2f = function () {
   var tmp;
-  if (this.j2c_1 > 8) {
+  if (this.c2h_1 > 8) {
     // Inline function 'kotlin.toULong' call
-    var this_0 = this.k2c_1;
+    var this_0 = this.d2h_1;
     var tmp0 = _ULong___init__impl__c78o9k(fromInt(this_0));
     // Inline function 'kotlin.ULong.times' call
     var other = _ULong___init__impl__c78o9k(new Long(32, 0));
     var tmp0_0 = _ULong___init__impl__c78o9k(multiply(_ULong___get_data__impl__fggpzb(tmp0), _ULong___get_data__impl__fggpzb(other)));
     // Inline function 'kotlin.toULong' call
-    var this_1 = this.j2c_1;
+    var this_1 = this.c2h_1;
     var tmp0_1 = _ULong___init__impl__c78o9k(fromInt(this_1));
     // Inline function 'kotlin.ULong.times' call
     var other_0 = _ULong___init__impl__c78o9k(new Long(25, 0));
@@ -2625,16 +2626,16 @@ protoOf(MutableObjectIntMap).p2a = function () {
     tmp = false;
   }
   if (tmp) {
-    this.v2a();
+    this.o2f();
   } else {
-    this.u2a(nextCapacity(this.j2c_1));
+    this.n2f(nextCapacity(this.c2h_1));
   }
 };
-protoOf(MutableObjectIntMap).v2a = function () {
-  var metadata = this.g2c_1;
-  var capacity = this.j2c_1;
-  var keys = this.h2c_1;
-  var values = this.i2c_1;
+protoOf(MutableObjectIntMap).o2f = function () {
+  var metadata = this.z2g_1;
+  var capacity = this.c2h_1;
+  var keys = this.a2h_1;
+  var values = this.b2h_1;
   // Inline function 'androidx.collection.convertMetadataForCleanup' call
   var end = (capacity + 7 | 0) >> 3;
   var inductionVariable = 0;
@@ -2729,16 +2730,16 @@ protoOf(MutableObjectIntMap).v2a = function () {
   }
   initializeGrowth_2(this);
 };
-protoOf(MutableObjectIntMap).u2a = function (newCapacity) {
-  var previousMetadata = this.g2c_1;
-  var previousKeys = this.h2c_1;
-  var previousValues = this.i2c_1;
-  var previousCapacity = this.j2c_1;
+protoOf(MutableObjectIntMap).n2f = function (newCapacity) {
+  var previousMetadata = this.z2g_1;
+  var previousKeys = this.a2h_1;
+  var previousValues = this.b2h_1;
+  var previousCapacity = this.c2h_1;
   initializeStorage_2(this, newCapacity);
-  var newMetadata = this.g2c_1;
-  var newKeys = this.h2c_1;
-  var newValues = this.i2c_1;
-  var capacity = this.j2c_1;
+  var newMetadata = this.z2g_1;
+  var newKeys = this.a2h_1;
+  var newValues = this.b2h_1;
+  var capacity = this.c2h_1;
   var inductionVariable = 0;
   if (inductionVariable < previousCapacity)
     do {
@@ -2775,29 +2776,29 @@ protoOf(MutableObjectIntMap).u2a = function (newCapacity) {
      while (inductionVariable < previousCapacity);
 };
 function ObjectIntMap() {
-  this.g2c_1 = get_EmptyGroup();
-  this.h2c_1 = get_EMPTY_OBJECTS();
-  this.i2c_1 = get_EmptyIntArray();
-  this.j2c_1 = 0;
-  this.k2c_1 = 0;
+  this.z2g_1 = get_EmptyGroup();
+  this.a2h_1 = get_EMPTY_OBJECTS();
+  this.b2h_1 = get_EmptyIntArray();
+  this.c2h_1 = 0;
+  this.d2h_1 = 0;
 }
-protoOf(ObjectIntMap).o2a = function () {
-  return this.j2c_1;
+protoOf(ObjectIntMap).h2f = function () {
+  return this.c2h_1;
 };
 protoOf(ObjectIntMap).l = function () {
-  return this.k2c_1;
+  return this.d2h_1;
 };
 protoOf(ObjectIntMap).r = function () {
-  return this.k2c_1 === 0;
+  return this.d2h_1 === 0;
 };
 protoOf(ObjectIntMap).hashCode = function () {
   var hash = 0;
   // Inline function 'androidx.collection.ObjectIntMap.forEach' call
-  var k = this.h2c_1;
-  var v = this.i2c_1;
+  var k = this.a2h_1;
+  var v = this.b2h_1;
   $l$block: {
     // Inline function 'androidx.collection.ObjectIntMap.forEachIndexed' call
-    var m = this.g2c_1;
+    var m = this.z2g_1;
     var lastIndex = m.length - 2 | 0;
     var inductionVariable = 0;
     if (inductionVariable <= lastIndex)
@@ -2849,11 +2850,11 @@ protoOf(ObjectIntMap).equals = function (other) {
   }
   var o = other instanceof ObjectIntMap ? other : THROW_CCE();
   // Inline function 'androidx.collection.ObjectIntMap.forEach' call
-  var k = this.h2c_1;
-  var v = this.i2c_1;
+  var k = this.a2h_1;
+  var v = this.b2h_1;
   $l$block: {
     // Inline function 'androidx.collection.ObjectIntMap.forEachIndexed' call
-    var m = this.g2c_1;
+    var m = this.z2g_1;
     var lastIndex = m.length - 2 | 0;
     var inductionVariable = 0;
     if (inductionVariable <= lastIndex)
@@ -2877,8 +2878,8 @@ protoOf(ObjectIntMap).equals = function (other) {
                 var index = (i << 3) + j | 0;
                 var tmp0 = k[index];
                 var value_0 = v[index];
-                var index_0 = o.s2c(tmp0);
-                if (index_0 < 0 || !(value_0 === o.i2c_1[index_0])) {
+                var index_0 = o.l2h(tmp0);
+                if (index_0 < 0 || !(value_0 === o.b2h_1[index_0])) {
                   return false;
                 }
               }
@@ -2898,14 +2899,14 @@ protoOf(ObjectIntMap).toString = function () {
   if (this.r()) {
     return '{}';
   }
-  var s = StringBuilder_init_$Create$().q7(_Char___init__impl__6a9atx(123));
+  var s = StringBuilder_init_$Create$().v7(_Char___init__impl__6a9atx(123));
   var i = 0;
   // Inline function 'androidx.collection.ObjectIntMap.forEach' call
-  var k = this.h2c_1;
-  var v = this.i2c_1;
+  var k = this.a2h_1;
+  var v = this.b2h_1;
   $l$block: {
     // Inline function 'androidx.collection.ObjectIntMap.forEachIndexed' call
-    var m = this.g2c_1;
+    var m = this.z2g_1;
     var lastIndex = m.length - 2 | 0;
     var inductionVariable = 0;
     if (inductionVariable <= lastIndex)
@@ -2929,12 +2930,12 @@ protoOf(ObjectIntMap).toString = function () {
                 var index = (i_0 << 3) + j | 0;
                 var tmp0 = k[index];
                 var value_0 = v[index];
-                s.o7(tmp0 === this ? '(this)' : tmp0);
-                s.p7('=');
-                s.db(value_0);
+                s.t7(tmp0 === this ? '(this)' : tmp0);
+                s.u7('=');
+                s.ib(value_0);
                 i = i + 1 | 0;
-                if (i < this.k2c_1) {
-                  s.q7(_Char___init__impl__6a9atx(44)).q7(_Char___init__impl__6a9atx(32));
+                if (i < this.d2h_1) {
+                  s.v7(_Char___init__impl__6a9atx(44)).v7(_Char___init__impl__6a9atx(32));
                 }
               }
               slot = shiftRight(slot, 8);
@@ -2947,9 +2948,9 @@ protoOf(ObjectIntMap).toString = function () {
       }
        while (!(i_0 === lastIndex));
   }
-  return s.q7(_Char___init__impl__6a9atx(125)).toString();
+  return s.v7(_Char___init__impl__6a9atx(125)).toString();
 };
-protoOf(ObjectIntMap).s2c = function (key) {
+protoOf(ObjectIntMap).l2h = function (key) {
   // Inline function 'androidx.collection.hash' call
   // Inline function 'kotlin.hashCode' call
   var tmp1_elvis_lhs = key == null ? null : hashCode(key);
@@ -2958,12 +2959,12 @@ protoOf(ObjectIntMap).s2c = function (key) {
   var hash_0 = hash ^ hash << 16;
   // Inline function 'androidx.collection.h2' call
   var hash2 = hash_0 & 127;
-  var probeMask = this.j2c_1;
+  var probeMask = this.c2h_1;
   // Inline function 'androidx.collection.h1' call
   var probeOffset = (hash_0 >>> 7 | 0) & probeMask;
   var probeIndex = 0;
   $l$loop_0: while (true) {
-    var tmp0 = this.g2c_1;
+    var tmp0 = this.z2g_1;
     // Inline function 'androidx.collection.group' call
     var offset = probeOffset;
     var i = offset >> 3;
@@ -2986,7 +2987,7 @@ protoOf(ObjectIntMap).s2c = function (key) {
       // Inline function 'androidx.collection.lowestBitSet' call
       var this_2 = m;
       var index = (tmp + (countTrailingZeroBits(this_2) >> 3) | 0) & probeMask;
-      if (equals(this.h2c_1[index], key)) {
+      if (equals(this.a2h_1[index], key)) {
         return index;
       }
       // Inline function 'androidx.collection.next' call
@@ -3014,132 +3015,138 @@ function get_EmptyObjectList() {
 }
 var EmptyObjectList;
 function throwIndexOutOfBoundsInclusiveException($this, index) {
-  throwIndexOutOfBoundsException('Index ' + index + ' must be in 0..' + $this.u2c_1);
+  throwIndexOutOfBoundsException('Index ' + index + ' must be in 0..' + $this.n2h_1);
 }
 function MutableObjectListIterator(list, index) {
-  this.v2c_1 = list;
-  this.w2c_1 = index - 1 | 0;
+  this.o2h_1 = list;
+  this.p2h_1 = index - 1 | 0;
 }
 protoOf(MutableObjectListIterator).j = function () {
-  return this.w2c_1 < (this.v2c_1.l() - 1 | 0);
+  return this.p2h_1 < (this.o2h_1.l() - 1 | 0);
 };
 protoOf(MutableObjectListIterator).k = function () {
-  this.w2c_1 = this.w2c_1 + 1 | 0;
-  return this.v2c_1.m(this.w2c_1);
+  this.p2h_1 = this.p2h_1 + 1 | 0;
+  return this.o2h_1.m(this.p2h_1);
 };
-protoOf(MutableObjectListIterator).n3 = function () {
-  this.v2c_1.e2(this.w2c_1);
-  this.w2c_1 = this.w2c_1 - 1 | 0;
+protoOf(MutableObjectListIterator).q3 = function () {
+  this.o2h_1.f2(this.p2h_1);
+  this.p2h_1 = this.p2h_1 - 1 | 0;
 };
-protoOf(MutableObjectListIterator).x3 = function () {
-  return this.w2c_1 >= 0;
+protoOf(MutableObjectListIterator).a4 = function () {
+  return this.p2h_1 >= 0;
 };
-protoOf(MutableObjectListIterator).y3 = function () {
-  var _unary__edvuaz = this.w2c_1;
-  this.w2c_1 = _unary__edvuaz - 1 | 0;
-  return this.v2c_1.m(_unary__edvuaz);
+protoOf(MutableObjectListIterator).b4 = function () {
+  return this.p2h_1 + 1 | 0;
+};
+protoOf(MutableObjectListIterator).c4 = function () {
+  var _unary__edvuaz = this.p2h_1;
+  this.p2h_1 = _unary__edvuaz - 1 | 0;
+  return this.o2h_1.m(_unary__edvuaz);
+};
+protoOf(MutableObjectListIterator).d4 = function () {
+  return this.p2h_1;
 };
 function ObjectListMutableList(objectList) {
-  this.x2c_1 = objectList;
+  this.q2h_1 = objectList;
 }
 protoOf(ObjectListMutableList).l = function () {
-  return this.x2c_1.l();
+  return this.q2h_1.l();
 };
-protoOf(ObjectListMutableList).y2c = function (element) {
-  return this.x2c_1.t(element);
+protoOf(ObjectListMutableList).r2h = function (element) {
+  return this.q2h_1.t(element);
 };
 protoOf(ObjectListMutableList).t = function (element) {
   if (!true)
     return false;
-  return this.y2c(element);
+  return this.r2h(element);
 };
 protoOf(ObjectListMutableList).m = function (index) {
   checkIndex(this, index);
-  return this.x2c_1.m(index);
+  return this.q2h_1.m(index);
 };
-protoOf(ObjectListMutableList).z2c = function (element) {
-  return this.x2c_1.u(element);
+protoOf(ObjectListMutableList).s2h = function (element) {
+  return this.q2h_1.u(element);
 };
 protoOf(ObjectListMutableList).u = function (element) {
   if (!true)
     return -1;
-  return this.z2c(element);
+  return this.s2h(element);
 };
 protoOf(ObjectListMutableList).r = function () {
-  return this.x2c_1.r();
+  return this.q2h_1.r();
 };
 protoOf(ObjectListMutableList).i = function () {
   return new MutableObjectListIterator(this, 0);
 };
-protoOf(ObjectListMutableList).a2d = function (element) {
-  return this.x2c_1.h(element);
+protoOf(ObjectListMutableList).t2h = function (element) {
+  return this.q2h_1.h(element);
 };
 protoOf(ObjectListMutableList).h = function (element) {
-  return this.a2d(element);
+  return this.t2h(element);
 };
-protoOf(ObjectListMutableList).gf = function (index, element) {
-  return this.x2c_1.d2(index, element);
+protoOf(ObjectListMutableList).lf = function (index, element) {
+  return this.q2h_1.e2(index, element);
 };
-protoOf(ObjectListMutableList).d2 = function (index, element) {
-  return this.gf(index, element);
+protoOf(ObjectListMutableList).e2 = function (index, element) {
+  return this.lf(index, element);
 };
-protoOf(ObjectListMutableList).e2d = function (index, elements) {
-  return this.x2c_1.a2(index, elements);
+protoOf(ObjectListMutableList).x2h = function (index, elements) {
+  return this.q2h_1.b2(index, elements);
 };
-protoOf(ObjectListMutableList).a2 = function (index, elements) {
-  return this.e2d(index, elements);
+protoOf(ObjectListMutableList).b2 = function (index, elements) {
+  return this.x2h(index, elements);
 };
-protoOf(ObjectListMutableList).f2d = function (elements) {
-  return this.x2c_1.g2d(elements);
+protoOf(ObjectListMutableList).y2h = function (elements) {
+  return this.q2h_1.z2h(elements);
 };
 protoOf(ObjectListMutableList).q = function (elements) {
-  return this.f2d(elements);
+  return this.y2h(elements);
 };
-protoOf(ObjectListMutableList).b2 = function () {
-  return this.x2c_1.b2();
+protoOf(ObjectListMutableList).c2 = function () {
+  return this.q2h_1.c2();
 };
 protoOf(ObjectListMutableList).s = function (index) {
   return new MutableObjectListIterator(this, index);
 };
-protoOf(ObjectListMutableList).h2d = function (element) {
-  return this.x2c_1.z1(element);
+protoOf(ObjectListMutableList).a2i = function (element) {
+  return this.q2h_1.a2(element);
 };
-protoOf(ObjectListMutableList).z1 = function (element) {
+protoOf(ObjectListMutableList).a2 = function (element) {
   if (!true)
     return false;
-  return this.h2d(element);
+  return this.a2i(element);
 };
-protoOf(ObjectListMutableList).e2 = function (index) {
+protoOf(ObjectListMutableList).f2 = function (index) {
   checkIndex(this, index);
-  return this.x2c_1.e2(index);
+  return this.q2h_1.f2(index);
 };
-protoOf(ObjectListMutableList).ff = function (index, element) {
+protoOf(ObjectListMutableList).kf = function (index, element) {
   checkIndex(this, index);
-  return this.x2c_1.c2(index, element);
+  return this.q2h_1.d2(index, element);
 };
-protoOf(ObjectListMutableList).c2 = function (index, element) {
-  return this.ff(index, element);
+protoOf(ObjectListMutableList).d2 = function (index, element) {
+  return this.kf(index, element);
 };
-protoOf(ObjectListMutableList).t1 = function (fromIndex, toIndex) {
+protoOf(ObjectListMutableList).u1 = function (fromIndex, toIndex) {
   checkSubIndex(this, fromIndex, toIndex);
   return new SubList(this, fromIndex, toIndex);
 };
 function SubList(list, start, end) {
-  this.i2d_1 = list;
-  this.j2d_1 = start;
-  this.k2d_1 = end;
+  this.b2i_1 = list;
+  this.c2i_1 = start;
+  this.d2i_1 = end;
 }
 protoOf(SubList).l = function () {
-  return this.k2d_1 - this.j2d_1 | 0;
+  return this.d2i_1 - this.c2i_1 | 0;
 };
-protoOf(SubList).y2c = function (element) {
-  var inductionVariable = this.j2d_1;
-  var last = this.k2d_1;
+protoOf(SubList).r2h = function (element) {
+  var inductionVariable = this.c2i_1;
+  var last = this.d2i_1;
   if (inductionVariable < last)
     do {
       var i = inductionVariable;
       inductionVariable = inductionVariable + 1 | 0;
-      if (equals(this.i2d_1.m(i), element)) {
+      if (equals(this.b2i_1.m(i), element)) {
         return true;
       }
     }
@@ -3149,21 +3156,21 @@ protoOf(SubList).y2c = function (element) {
 protoOf(SubList).t = function (element) {
   if (!true)
     return false;
-  return this.y2c(element);
+  return this.r2h(element);
 };
 protoOf(SubList).m = function (index) {
   checkIndex(this, index);
-  return this.i2d_1.m(index + this.j2d_1 | 0);
+  return this.b2i_1.m(index + this.c2i_1 | 0);
 };
-protoOf(SubList).z2c = function (element) {
-  var inductionVariable = this.j2d_1;
-  var last = this.k2d_1;
+protoOf(SubList).s2h = function (element) {
+  var inductionVariable = this.c2i_1;
+  var last = this.d2i_1;
   if (inductionVariable < last)
     do {
       var i = inductionVariable;
       inductionVariable = inductionVariable + 1 | 0;
-      if (equals(this.i2d_1.m(i), element)) {
-        return i - this.j2d_1 | 0;
+      if (equals(this.b2i_1.m(i), element)) {
+        return i - this.c2i_1 | 0;
       }
     }
      while (inductionVariable < last);
@@ -3172,152 +3179,152 @@ protoOf(SubList).z2c = function (element) {
 protoOf(SubList).u = function (element) {
   if (!true)
     return -1;
-  return this.z2c(element);
+  return this.s2h(element);
 };
 protoOf(SubList).r = function () {
-  return this.k2d_1 === this.j2d_1;
+  return this.d2i_1 === this.c2i_1;
 };
 protoOf(SubList).i = function () {
   return new MutableObjectListIterator(this, 0);
 };
-protoOf(SubList).a2d = function (element) {
-  var _unary__edvuaz = this.k2d_1;
-  this.k2d_1 = _unary__edvuaz + 1 | 0;
-  this.i2d_1.d2(_unary__edvuaz, element);
+protoOf(SubList).t2h = function (element) {
+  var _unary__edvuaz = this.d2i_1;
+  this.d2i_1 = _unary__edvuaz + 1 | 0;
+  this.b2i_1.e2(_unary__edvuaz, element);
   return true;
 };
 protoOf(SubList).h = function (element) {
-  return this.a2d(element);
+  return this.t2h(element);
 };
-protoOf(SubList).gf = function (index, element) {
-  this.i2d_1.d2(index + this.j2d_1 | 0, element);
-  this.k2d_1 = this.k2d_1 + 1 | 0;
+protoOf(SubList).lf = function (index, element) {
+  this.b2i_1.e2(index + this.c2i_1 | 0, element);
+  this.d2i_1 = this.d2i_1 + 1 | 0;
 };
-protoOf(SubList).d2 = function (index, element) {
-  return this.gf(index, element);
+protoOf(SubList).e2 = function (index, element) {
+  return this.lf(index, element);
 };
-protoOf(SubList).e2d = function (index, elements) {
-  this.i2d_1.a2(index + this.j2d_1 | 0, elements);
-  this.k2d_1 = this.k2d_1 + elements.l() | 0;
+protoOf(SubList).x2h = function (index, elements) {
+  this.b2i_1.b2(index + this.c2i_1 | 0, elements);
+  this.d2i_1 = this.d2i_1 + elements.l() | 0;
   return elements.l() > 0;
 };
-protoOf(SubList).a2 = function (index, elements) {
-  return this.e2d(index, elements);
+protoOf(SubList).b2 = function (index, elements) {
+  return this.x2h(index, elements);
 };
-protoOf(SubList).f2d = function (elements) {
-  this.i2d_1.a2(this.k2d_1, elements);
-  this.k2d_1 = this.k2d_1 + elements.l() | 0;
+protoOf(SubList).y2h = function (elements) {
+  this.b2i_1.b2(this.d2i_1, elements);
+  this.d2i_1 = this.d2i_1 + elements.l() | 0;
   return elements.l() > 0;
 };
 protoOf(SubList).q = function (elements) {
-  return this.f2d(elements);
+  return this.y2h(elements);
 };
-protoOf(SubList).b2 = function () {
-  var inductionVariable = this.k2d_1 - 1 | 0;
-  var last = this.j2d_1;
+protoOf(SubList).c2 = function () {
+  var inductionVariable = this.d2i_1 - 1 | 0;
+  var last = this.c2i_1;
   if (last <= inductionVariable)
     do {
       var i = inductionVariable;
       inductionVariable = inductionVariable + -1 | 0;
-      this.i2d_1.e2(i);
+      this.b2i_1.f2(i);
     }
      while (!(i === last));
-  this.k2d_1 = this.j2d_1;
+  this.d2i_1 = this.c2i_1;
 };
 protoOf(SubList).s = function (index) {
   return new MutableObjectListIterator(this, index);
 };
-protoOf(SubList).h2d = function (element) {
-  var inductionVariable = this.j2d_1;
-  var last = this.k2d_1;
+protoOf(SubList).a2i = function (element) {
+  var inductionVariable = this.c2i_1;
+  var last = this.d2i_1;
   if (inductionVariable < last)
     do {
       var i = inductionVariable;
       inductionVariable = inductionVariable + 1 | 0;
-      if (equals(this.i2d_1.m(i), element)) {
-        this.i2d_1.e2(i);
-        this.k2d_1 = this.k2d_1 - 1 | 0;
+      if (equals(this.b2i_1.m(i), element)) {
+        this.b2i_1.f2(i);
+        this.d2i_1 = this.d2i_1 - 1 | 0;
         return true;
       }
     }
      while (inductionVariable < last);
   return false;
 };
-protoOf(SubList).z1 = function (element) {
+protoOf(SubList).a2 = function (element) {
   if (!true)
     return false;
-  return this.h2d(element);
+  return this.a2i(element);
 };
-protoOf(SubList).e2 = function (index) {
+protoOf(SubList).f2 = function (index) {
   checkIndex(this, index);
-  var element = this.i2d_1.e2(index + this.j2d_1 | 0);
-  this.k2d_1 = this.k2d_1 - 1 | 0;
+  var element = this.b2i_1.f2(index + this.c2i_1 | 0);
+  this.d2i_1 = this.d2i_1 - 1 | 0;
   return element;
 };
-protoOf(SubList).ff = function (index, element) {
+protoOf(SubList).kf = function (index, element) {
   checkIndex(this, index);
-  return this.i2d_1.c2(index + this.j2d_1 | 0, element);
+  return this.b2i_1.d2(index + this.c2i_1 | 0, element);
 };
-protoOf(SubList).c2 = function (index, element) {
-  return this.ff(index, element);
+protoOf(SubList).d2 = function (index, element) {
+  return this.kf(index, element);
 };
-protoOf(SubList).t1 = function (fromIndex, toIndex) {
+protoOf(SubList).u1 = function (fromIndex, toIndex) {
   checkSubIndex(this, fromIndex, toIndex);
   return new SubList(this, fromIndex, toIndex);
 };
 function MutableObjectList(initialCapacity) {
   initialCapacity = initialCapacity === VOID ? 16 : initialCapacity;
   ObjectList.call(this, initialCapacity);
-  this.d2d_1 = null;
+  this.w2h_1 = null;
 }
 protoOf(MutableObjectList).h = function (element) {
   // Inline function 'androidx.collection.MutableObjectList.ensureCapacity' call
-  var capacity = this.u2c_1 + 1 | 0;
-  var oldContent = this.t2c_1;
+  var capacity = this.n2h_1 + 1 | 0;
+  var oldContent = this.m2h_1;
   if (oldContent.length < capacity) {
-    this.l2d(capacity, oldContent);
+    this.e2i(capacity, oldContent);
   }
-  this.t2c_1[this.u2c_1] = element;
-  this.u2c_1 = this.u2c_1 + 1 | 0;
+  this.m2h_1[this.n2h_1] = element;
+  this.n2h_1 = this.n2h_1 + 1 | 0;
   return true;
 };
-protoOf(MutableObjectList).d2 = function (index, element) {
-  if (!(0 <= index ? index <= this.u2c_1 : false)) {
+protoOf(MutableObjectList).e2 = function (index, element) {
+  if (!(0 <= index ? index <= this.n2h_1 : false)) {
     throwIndexOutOfBoundsInclusiveException(this, index);
   }
   // Inline function 'androidx.collection.MutableObjectList.ensureCapacity' call
-  var capacity = this.u2c_1 + 1 | 0;
-  var oldContent = this.t2c_1;
+  var capacity = this.n2h_1 + 1 | 0;
+  var oldContent = this.m2h_1;
   if (oldContent.length < capacity) {
-    this.l2d(capacity, oldContent);
+    this.e2i(capacity, oldContent);
   }
-  var content = this.t2c_1;
-  if (!(index === this.u2c_1)) {
+  var content = this.m2h_1;
+  if (!(index === this.n2h_1)) {
     var tmp4 = index + 1 | 0;
     // Inline function 'kotlin.collections.copyInto' call
-    var endIndex = this.u2c_1;
+    var endIndex = this.n2h_1;
     arrayCopy(content, content, tmp4, index, endIndex);
   }
   content[index] = element;
-  this.u2c_1 = this.u2c_1 + 1 | 0;
+  this.n2h_1 = this.n2h_1 + 1 | 0;
 };
-protoOf(MutableObjectList).a2 = function (index, elements) {
-  if (!(0 <= index ? index <= this.u2c_1 : false)) {
+protoOf(MutableObjectList).b2 = function (index, elements) {
+  if (!(0 <= index ? index <= this.n2h_1 : false)) {
     throwIndexOutOfBoundsInclusiveException(this, index);
   }
   if (elements.r())
     return false;
   // Inline function 'androidx.collection.MutableObjectList.ensureCapacity' call
-  var capacity = this.u2c_1 + elements.l() | 0;
-  var oldContent = this.t2c_1;
+  var capacity = this.n2h_1 + elements.l() | 0;
+  var oldContent = this.m2h_1;
   if (oldContent.length < capacity) {
-    this.l2d(capacity, oldContent);
+    this.e2i(capacity, oldContent);
   }
-  var content = this.t2c_1;
-  if (!(index === this.u2c_1)) {
+  var content = this.m2h_1;
+  if (!(index === this.n2h_1)) {
     var tmp4 = index + elements.l() | 0;
     // Inline function 'kotlin.collections.copyInto' call
-    var endIndex = this.u2c_1;
+    var endIndex = this.n2h_1;
     arrayCopy(content, content, tmp4, index, endIndex);
   }
   // Inline function 'kotlin.collections.forEachIndexed' call
@@ -3329,37 +3336,37 @@ protoOf(MutableObjectList).a2 = function (index, elements) {
     index_0 = _unary__edvuaz + 1 | 0;
     content[index + checkIndexOverflow(_unary__edvuaz) | 0] = item;
   }
-  this.u2c_1 = this.u2c_1 + elements.l() | 0;
+  this.n2h_1 = this.n2h_1 + elements.l() | 0;
   return true;
 };
-protoOf(MutableObjectList).m2d = function (elements) {
-  var oldSize = this.u2c_1;
-  this.n2d(elements);
-  return !(oldSize === this.u2c_1);
+protoOf(MutableObjectList).f2i = function (elements) {
+  var oldSize = this.n2h_1;
+  this.g2i(elements);
+  return !(oldSize === this.n2h_1);
 };
-protoOf(MutableObjectList).g2d = function (elements) {
-  var oldSize = this.u2c_1;
-  this.o2d(elements);
-  return !(oldSize === this.u2c_1);
+protoOf(MutableObjectList).z2h = function (elements) {
+  var oldSize = this.n2h_1;
+  this.h2i(elements);
+  return !(oldSize === this.n2h_1);
 };
-protoOf(MutableObjectList).n2d = function (elements) {
+protoOf(MutableObjectList).g2i = function (elements) {
   if (elements.r())
     return Unit_instance;
   // Inline function 'androidx.collection.MutableObjectList.ensureCapacity' call
-  var capacity = this.u2c_1 + elements.u2c_1 | 0;
-  var oldContent = this.t2c_1;
+  var capacity = this.n2h_1 + elements.n2h_1 | 0;
+  var oldContent = this.m2h_1;
   if (oldContent.length < capacity) {
-    this.l2d(capacity, oldContent);
+    this.e2i(capacity, oldContent);
   }
-  var content = this.t2c_1;
-  var tmp0 = elements.t2c_1;
-  var tmp4 = this.u2c_1;
+  var content = this.m2h_1;
+  var tmp0 = elements.m2h_1;
+  var tmp4 = this.n2h_1;
   // Inline function 'kotlin.collections.copyInto' call
-  var endIndex = elements.u2c_1;
+  var endIndex = elements.n2h_1;
   arrayCopy(tmp0, content, tmp4, 0, endIndex);
-  this.u2c_1 = this.u2c_1 + elements.u2c_1 | 0;
+  this.n2h_1 = this.n2h_1 + elements.n2h_1 | 0;
 };
-protoOf(MutableObjectList).o2d = function (elements) {
+protoOf(MutableObjectList).h2i = function (elements) {
   // Inline function 'kotlin.collections.forEach' call
   var _iterator__ex2g4s = elements.i();
   while (_iterator__ex2g4s.j()) {
@@ -3368,11 +3375,11 @@ protoOf(MutableObjectList).o2d = function (elements) {
     this.h(element);
   }
 };
-protoOf(MutableObjectList).b2 = function () {
-  fill_0(this.t2c_1, null, 0, this.u2c_1);
-  this.u2c_1 = 0;
+protoOf(MutableObjectList).c2 = function () {
+  fill_0(this.m2h_1, null, 0, this.n2h_1);
+  this.n2h_1 = 0;
 };
-protoOf(MutableObjectList).l2d = function (capacity, oldContent) {
+protoOf(MutableObjectList).e2i = function (capacity, oldContent) {
   var oldSize = oldContent.length;
   // Inline function 'kotlin.math.max' call
   var b = imul(oldSize, 3) / 2 | 0;
@@ -3382,49 +3389,49 @@ protoOf(MutableObjectList).l2d = function (capacity, oldContent) {
   var tmp = this;
   // Inline function 'kotlin.collections.copyInto' call
   arrayCopy(oldContent, newContent, 0, 0, oldSize);
-  tmp.t2c_1 = newContent;
+  tmp.m2h_1 = newContent;
 };
-protoOf(MutableObjectList).z1 = function (element) {
+protoOf(MutableObjectList).a2 = function (element) {
   var index = this.u(element);
   if (index >= 0) {
-    this.e2(index);
+    this.f2(index);
     return true;
   }
   return false;
 };
-protoOf(MutableObjectList).e2 = function (index) {
-  if (!(0 <= index ? index < this.u2c_1 : false)) {
-    this.p2d(index);
+protoOf(MutableObjectList).f2 = function (index) {
+  if (!(0 <= index ? index < this.n2h_1 : false)) {
+    this.i2i(index);
   }
-  var content = this.t2c_1;
+  var content = this.m2h_1;
   var element = content[index];
   // Inline function 'androidx.collection.ObjectList.lastIndex' call
-  if (!(index === (this.u2c_1 - 1 | 0))) {
+  if (!(index === (this.n2h_1 - 1 | 0))) {
     var tmp6 = index + 1 | 0;
     // Inline function 'kotlin.collections.copyInto' call
-    var endIndex = this.u2c_1;
+    var endIndex = this.n2h_1;
     arrayCopy(content, content, index, tmp6, endIndex);
   }
-  this.u2c_1 = this.u2c_1 - 1 | 0;
-  content[this.u2c_1] = null;
+  this.n2h_1 = this.n2h_1 - 1 | 0;
+  content[this.n2h_1] = null;
   return element;
 };
-protoOf(MutableObjectList).c2 = function (index, element) {
-  if (!(0 <= index ? index < this.u2c_1 : false)) {
-    this.p2d(index);
+protoOf(MutableObjectList).d2 = function (index, element) {
+  if (!(0 <= index ? index < this.n2h_1 : false)) {
+    this.i2i(index);
   }
-  var content = this.t2c_1;
+  var content = this.m2h_1;
   var old = content[index];
   content[index] = element;
   return old;
 };
-protoOf(MutableObjectList).q2d = function () {
-  var tmp0_elvis_lhs = this.d2d_1;
+protoOf(MutableObjectList).j2i = function () {
+  var tmp0_elvis_lhs = this.w2h_1;
   var tmp;
   if (tmp0_elvis_lhs == null) {
     // Inline function 'kotlin.also' call
     var this_0 = new ObjectListMutableList(this);
-    this.d2d_1 = this_0;
+    this.w2h_1 = this_0;
     tmp = this_0;
   } else {
     tmp = tmp0_elvis_lhs;
@@ -3451,38 +3458,38 @@ function ObjectList(initialCapacity) {
     // Inline function 'kotlin.arrayOfNulls' call
     tmp_0 = Array(initialCapacity);
   }
-  tmp.t2c_1 = tmp_0;
-  this.u2c_1 = 0;
+  tmp.m2h_1 = tmp_0;
+  this.n2h_1 = 0;
 }
 protoOf(ObjectList).l = function () {
-  return this.u2c_1;
+  return this.n2h_1;
 };
 protoOf(ObjectList).t = function (element) {
   return this.u(element) >= 0;
 };
-protoOf(ObjectList).f2b = function () {
+protoOf(ObjectList).y2f = function () {
   if (this.r()) {
     throwNoSuchElementException('ObjectList is empty.');
   }
-  return this.t2c_1[0];
+  return this.m2h_1[0];
 };
 protoOf(ObjectList).m = function (index) {
-  if (!(0 <= index ? index < this.u2c_1 : false)) {
-    this.p2d(index);
+  if (!(0 <= index ? index < this.n2h_1 : false)) {
+    this.i2i(index);
   }
-  return this.t2c_1[index];
+  return this.m2h_1[index];
 };
-protoOf(ObjectList).p2d = function (index) {
+protoOf(ObjectList).i2i = function (index) {
   // Inline function 'androidx.collection.ObjectList.lastIndex' call
-  var tmp$ret$0 = this.u2c_1 - 1 | 0;
+  var tmp$ret$0 = this.n2h_1 - 1 | 0;
   throwIndexOutOfBoundsException('Index ' + index + ' must be in 0..' + tmp$ret$0);
 };
 protoOf(ObjectList).u = function (element) {
   if (element == null) {
     // Inline function 'androidx.collection.ObjectList.forEachIndexed' call
-    var content = this.t2c_1;
+    var content = this.m2h_1;
     var inductionVariable = 0;
-    var last = this.u2c_1;
+    var last = this.n2h_1;
     if (inductionVariable < last)
       do {
         var i = inductionVariable;
@@ -3494,9 +3501,9 @@ protoOf(ObjectList).u = function (element) {
        while (inductionVariable < last);
   } else {
     // Inline function 'androidx.collection.ObjectList.forEachIndexed' call
-    var content_0 = this.t2c_1;
+    var content_0 = this.m2h_1;
     var inductionVariable_0 = 0;
-    var last_0 = this.u2c_1;
+    var last_0 = this.n2h_1;
     if (inductionVariable_0 < last_0)
       do {
         var i_0 = inductionVariable_0;
@@ -3511,12 +3518,12 @@ protoOf(ObjectList).u = function (element) {
   return -1;
 };
 protoOf(ObjectList).r = function () {
-  return this.u2c_1 === 0;
+  return this.n2h_1 === 0;
 };
-protoOf(ObjectList).w2a = function () {
-  return !(this.u2c_1 === 0);
+protoOf(ObjectList).p2f = function () {
+  return !(this.n2h_1 === 0);
 };
-protoOf(ObjectList).r2d = function (separator, prefix, postfix, limit, truncated, transform) {
+protoOf(ObjectList).k2i = function (separator, prefix, postfix, limit, truncated, transform) {
   // Inline function 'kotlin.text.buildString' call
   // Inline function 'kotlin.apply' call
   var this_0 = StringBuilder_init_$Create$();
@@ -3524,9 +3531,9 @@ protoOf(ObjectList).r2d = function (separator, prefix, postfix, limit, truncated
   // Inline function 'kotlin.run' call
   $l$block: {
     // Inline function 'androidx.collection.ObjectList.forEachIndexed' call
-    var content = this.t2c_1;
+    var content = this.m2h_1;
     var inductionVariable = 0;
-    var last = this.u2c_1;
+    var last = this.n2h_1;
     if (inductionVariable < last)
       do {
         var i = inductionVariable;
@@ -3540,7 +3547,7 @@ protoOf(ObjectList).r2d = function (separator, prefix, postfix, limit, truncated
           break $l$block;
         }
         if (transform == null) {
-          this_0.o7(element);
+          this_0.t7(element);
         } else {
           this_0.g(transform(element));
         }
@@ -3550,21 +3557,21 @@ protoOf(ObjectList).r2d = function (separator, prefix, postfix, limit, truncated
   this_0.g(postfix);
   return this_0.toString();
 };
-protoOf(ObjectList).s2d = function (separator, prefix, postfix, limit, truncated, transform, $super) {
+protoOf(ObjectList).l2i = function (separator, prefix, postfix, limit, truncated, transform, $super) {
   separator = separator === VOID ? ', ' : separator;
   prefix = prefix === VOID ? '' : prefix;
   postfix = postfix === VOID ? '' : postfix;
   limit = limit === VOID ? -1 : limit;
   truncated = truncated === VOID ? '...' : truncated;
   transform = transform === VOID ? null : transform;
-  return $super === VOID ? this.r2d(separator, prefix, postfix, limit, truncated, transform) : $super.r2d.call(this, separator, prefix, postfix, limit, truncated, transform);
+  return $super === VOID ? this.k2i(separator, prefix, postfix, limit, truncated, transform) : $super.k2i.call(this, separator, prefix, postfix, limit, truncated, transform);
 };
 protoOf(ObjectList).hashCode = function () {
   var hashCode_0 = 0;
   // Inline function 'androidx.collection.ObjectList.forEach' call
-  var content = this.t2c_1;
+  var content = this.m2h_1;
   var inductionVariable = 0;
-  var last = this.u2c_1;
+  var last = this.n2h_1;
   if (inductionVariable < last)
     do {
       var i = inductionVariable;
@@ -3584,15 +3591,15 @@ protoOf(ObjectList).equals = function (other) {
   if (!(other instanceof ObjectList)) {
     tmp = true;
   } else {
-    tmp = !(other.u2c_1 === this.u2c_1);
+    tmp = !(other.n2h_1 === this.n2h_1);
   }
   if (tmp) {
     return false;
   }
-  var content = this.t2c_1;
-  var otherContent = other.t2c_1;
+  var content = this.m2h_1;
+  var otherContent = other.m2h_1;
   // Inline function 'androidx.collection.ObjectList.indices' call
-  var progression = until(0, this.u2c_1);
+  var progression = until(0, this.n2h_1);
   var inductionVariable = progression.b1_1;
   var last = progression.c1_1;
   if (inductionVariable <= last)
@@ -3607,7 +3614,7 @@ protoOf(ObjectList).equals = function (other) {
   return true;
 };
 protoOf(ObjectList).toString = function () {
-  return this.s2d(VOID, '[', ']', VOID, VOID, ObjectList$toString$lambda(this));
+  return this.l2i(VOID, '[', ']', VOID, VOID, ObjectList$toString$lambda(this));
 };
 function emptyObjectList() {
   _init_properties_ObjectList_kt__fnapct();
@@ -3735,8 +3742,8 @@ function mutableScatterSetOf_0(element1, element2) {
   _init_properties_ScatterSet_kt__vy48mc();
   // Inline function 'kotlin.apply' call
   var this_0 = MutableScatterSet_init_$Create$(2);
-  this_0.u2d(element1);
-  this_0.u2d(element2);
+  this_0.n2i(element1);
+  this_0.n2i(element2);
   return this_0;
 }
 var properties_initialized_ScatterSet_kt_dmj456;
@@ -3783,51 +3790,51 @@ function MutableScatterMap_init_$Create$(initialCapacity) {
 function MutableScatterMap(delegate) {
   ScatterMap.call(this, delegate);
 }
-protoOf(MutableScatterMap).w2d = function (key, value) {
+protoOf(MutableScatterMap).p2i = function (key, value) {
   // Inline function 'kotlin.collections.set' call
-  this.x2d_1.f2(key, value);
+  this.q2i_1.g2(key, value);
 };
-protoOf(MutableScatterMap).f2 = function (key, value) {
-  return this.x2d_1.f2(key, value);
+protoOf(MutableScatterMap).g2 = function (key, value) {
+  return this.q2i_1.g2(key, value);
 };
-protoOf(MutableScatterMap).g2 = function (key) {
-  return this.x2d_1.g2(key);
+protoOf(MutableScatterMap).h2 = function (key) {
+  return this.q2i_1.h2(key);
 };
-protoOf(MutableScatterMap).b2 = function () {
-  this.x2d_1.b2();
+protoOf(MutableScatterMap).c2 = function () {
+  this.q2i_1.c2();
 };
-protoOf(MutableScatterMap).y2d = function () {
-  return new MutableMapWrapper(this, this.x2d_1);
+protoOf(MutableScatterMap).r2i = function () {
+  return new MutableMapWrapper(this, this.q2i_1);
 };
 function ScatterMap(delegate) {
-  this.x2d_1 = delegate;
+  this.q2i_1 = delegate;
 }
 protoOf(ScatterMap).l = function () {
-  return this.x2d_1.l();
+  return this.q2i_1.l();
 };
 protoOf(ScatterMap).r = function () {
   return this.l() === 0;
 };
-protoOf(ScatterMap).w2a = function () {
+protoOf(ScatterMap).p2f = function () {
   return !(this.l() === 0);
 };
-protoOf(ScatterMap).w1 = function (key) {
-  return this.x2d_1.w1(key);
+protoOf(ScatterMap).x1 = function (key) {
+  return this.q2i_1.x1(key);
 };
-protoOf(ScatterMap).c5 = function (key) {
+protoOf(ScatterMap).h5 = function (key) {
   // Inline function 'kotlin.collections.contains' call
   // Inline function 'kotlin.collections.containsKey' call
-  var this_0 = this.x2d_1;
-  return (isInterface(this_0, KtMap) ? this_0 : THROW_CCE()).u1(key);
+  var this_0 = this.q2i_1;
+  return (isInterface(this_0, KtMap) ? this_0 : THROW_CCE()).v1(key);
 };
-protoOf(ScatterMap).u1 = function (key) {
+protoOf(ScatterMap).v1 = function (key) {
   // Inline function 'kotlin.collections.contains' call
   // Inline function 'kotlin.collections.containsKey' call
-  var this_0 = this.x2d_1;
-  return (isInterface(this_0, KtMap) ? this_0 : THROW_CCE()).u1(key);
+  var this_0 = this.q2i_1;
+  return (isInterface(this_0, KtMap) ? this_0 : THROW_CCE()).v1(key);
 };
 protoOf(ScatterMap).hashCode = function () {
-  return hashCode(this.x2d_1);
+  return hashCode(this.q2i_1);
 };
 protoOf(ScatterMap).equals = function (other) {
   if (other === this) {
@@ -3835,7 +3842,7 @@ protoOf(ScatterMap).equals = function (other) {
   }
   var tmp;
   if (other instanceof ScatterMap) {
-    tmp = equals(this.x2d_1, other.x2d_1);
+    tmp = equals(this.q2i_1, other.q2i_1);
   } else {
     tmp = false;
   }
@@ -3845,68 +3852,68 @@ protoOf(ScatterMap).toString = function () {
   if (this.r()) {
     return '{}';
   }
-  var s = StringBuilder_init_$Create$().q7(_Char___init__impl__6a9atx(123));
+  var s = StringBuilder_init_$Create$().v7(_Char___init__impl__6a9atx(123));
   var i = 0;
   // Inline function 'kotlin.collections.iterator' call
-  var _iterator__ex2g4s = this.x2d_1.w().i();
+  var _iterator__ex2g4s = this.q2i_1.w().i();
   while (_iterator__ex2g4s.j()) {
     var _destruct__k2r9zo = _iterator__ex2g4s.k();
     // Inline function 'kotlin.collections.component1' call
     var key = _destruct__k2r9zo.x();
     // Inline function 'kotlin.collections.component2' call
     var value = _destruct__k2r9zo.y();
-    s.o7(key === this ? '(this)' : key);
-    s.q7(_Char___init__impl__6a9atx(61));
-    s.o7(value === this ? '(this)' : value);
+    s.t7(key === this ? '(this)' : key);
+    s.v7(_Char___init__impl__6a9atx(61));
+    s.t7(value === this ? '(this)' : value);
     i = i + 1 | 0;
     if (i < this.l()) {
-      s.p7(', ');
+      s.u7(', ');
     }
   }
-  return s.q7(_Char___init__impl__6a9atx(125)).toString();
+  return s.v7(_Char___init__impl__6a9atx(125)).toString();
 };
 function MutableMapWrapper(scatterMap, map) {
-  this.z2d_1 = scatterMap;
-  this.a2e_1 = map;
+  this.s2i_1 = scatterMap;
+  this.t2i_1 = map;
 }
 protoOf(MutableMapWrapper).hashCode = function () {
-  return hashCode(this.a2e_1);
+  return hashCode(this.t2i_1);
 };
 protoOf(MutableMapWrapper).equals = function (other) {
-  return equals(this.a2e_1, other);
+  return equals(this.t2i_1, other);
 };
 protoOf(MutableMapWrapper).toString = function () {
-  return this.z2d_1.toString();
+  return this.s2i_1.toString();
 };
-protoOf(MutableMapWrapper).f2 = function (key, value) {
-  return this.a2e_1.f2(key, value);
+protoOf(MutableMapWrapper).g2 = function (key, value) {
+  return this.t2i_1.g2(key, value);
 };
-protoOf(MutableMapWrapper).g2 = function (key) {
-  return this.a2e_1.g2(key);
+protoOf(MutableMapWrapper).h2 = function (key) {
+  return this.t2i_1.h2(key);
 };
-protoOf(MutableMapWrapper).b2 = function () {
-  this.a2e_1.b2();
-};
-protoOf(MutableMapWrapper).x1 = function () {
-  return this.a2e_1.x1();
+protoOf(MutableMapWrapper).c2 = function () {
+  this.t2i_1.c2();
 };
 protoOf(MutableMapWrapper).y1 = function () {
-  return this.a2e_1.y1();
+  return this.t2i_1.y1();
+};
+protoOf(MutableMapWrapper).z1 = function () {
+  return this.t2i_1.z1();
 };
 protoOf(MutableMapWrapper).w = function () {
-  return this.a2e_1.w();
+  return this.t2i_1.w();
 };
 protoOf(MutableMapWrapper).r = function () {
-  return this.a2e_1.r();
+  return this.t2i_1.r();
 };
-protoOf(MutableMapWrapper).u1 = function (key) {
-  return this.a2e_1.u1(key);
+protoOf(MutableMapWrapper).v1 = function (key) {
+  return this.t2i_1.v1(key);
 };
-protoOf(MutableMapWrapper).w1 = function (key) {
-  return this.a2e_1.w1(key);
+protoOf(MutableMapWrapper).x1 = function (key) {
+  return this.t2i_1.x1(key);
 };
 protoOf(MutableMapWrapper).l = function () {
-  return this.a2e_1.l();
+  return this.t2i_1.l();
 };
 function ScatterSet$toString$lambda(this$0) {
   return function (element) {
@@ -3920,34 +3927,34 @@ function ScatterSet$toString$lambda(this$0) {
   };
 }
 function ScatterSet(delegate) {
-  this.b2e_1 = delegate;
+  this.u2i_1 = delegate;
 }
 protoOf(ScatterSet).l = function () {
-  return this.b2e_1.l();
+  return this.u2i_1.l();
 };
 protoOf(ScatterSet).r = function () {
   return this.l() === 0;
 };
-protoOf(ScatterSet).w2a = function () {
+protoOf(ScatterSet).p2f = function () {
   return !(this.l() === 0);
 };
 protoOf(ScatterSet).t = function (element) {
-  return this.b2e_1.t(element);
+  return this.u2i_1.t(element);
 };
-protoOf(ScatterSet).r2d = function (separator, prefix, postfix, limit, truncated, transform) {
-  return joinToString(this.b2e_1, separator, prefix, postfix, limit, truncated, transform);
+protoOf(ScatterSet).k2i = function (separator, prefix, postfix, limit, truncated, transform) {
+  return joinToString(this.u2i_1, separator, prefix, postfix, limit, truncated, transform);
 };
-protoOf(ScatterSet).c2e = function (separator, prefix, postfix, limit, truncated, transform, $super) {
+protoOf(ScatterSet).v2i = function (separator, prefix, postfix, limit, truncated, transform, $super) {
   separator = separator === VOID ? ', ' : separator;
   prefix = prefix === VOID ? '' : prefix;
   postfix = postfix === VOID ? '' : postfix;
   limit = limit === VOID ? -1 : limit;
   truncated = truncated === VOID ? '...' : truncated;
   transform = transform === VOID ? null : transform;
-  return $super === VOID ? this.r2d(separator, prefix, postfix, limit, truncated, transform) : $super.r2d.call(this, separator, prefix, postfix, limit, truncated, transform);
+  return $super === VOID ? this.k2i(separator, prefix, postfix, limit, truncated, transform) : $super.k2i.call(this, separator, prefix, postfix, limit, truncated, transform);
 };
 protoOf(ScatterSet).hashCode = function () {
-  return hashCode(this.b2e_1);
+  return hashCode(this.u2i_1);
 };
 protoOf(ScatterSet).equals = function (other) {
   if (other === this) {
@@ -3955,14 +3962,14 @@ protoOf(ScatterSet).equals = function (other) {
   }
   var tmp;
   if (other instanceof ScatterSet) {
-    tmp = equals(this.b2e_1, other.b2e_1);
+    tmp = equals(this.u2i_1, other.u2i_1);
   } else {
     tmp = false;
   }
   return tmp;
 };
 protoOf(ScatterSet).toString = function () {
-  return this.c2e(VOID, '[', ']', VOID, VOID, ScatterSet$toString$lambda(this));
+  return this.v2i(VOID, '[', ']', VOID, VOID, ScatterSet$toString$lambda(this));
 };
 function MutableScatterSet_init_$Init$(initialCapacity, $this) {
   initialCapacity = initialCapacity === VOID ? 6 : initialCapacity;
@@ -3976,77 +3983,77 @@ function MutableScatterSet(delegate) {
   ScatterSet.call(this, delegate);
 }
 protoOf(MutableScatterSet).h = function (element) {
-  return this.b2e_1.h(element);
+  return this.u2i_1.h(element);
 };
-protoOf(MutableScatterSet).u2d = function (element) {
+protoOf(MutableScatterSet).n2i = function (element) {
   // Inline function 'kotlin.collections.plusAssign' call
-  this.b2e_1.h(element);
+  this.u2i_1.h(element);
 };
-protoOf(MutableScatterSet).g2d = function (elements) {
-  return addAll(this.b2e_1, elements);
+protoOf(MutableScatterSet).z2h = function (elements) {
+  return addAll(this.u2i_1, elements);
 };
-protoOf(MutableScatterSet).d2e = function (elements) {
-  return this.b2e_1.q(elements.b2e_1);
+protoOf(MutableScatterSet).w2i = function (elements) {
+  return this.u2i_1.q(elements.u2i_1);
 };
-protoOf(MutableScatterSet).o2d = function (elements) {
+protoOf(MutableScatterSet).h2i = function (elements) {
   // Inline function 'kotlin.collections.plusAssign' call
-  var this_0 = this.b2e_1;
+  var this_0 = this.u2i_1;
   addAll(this_0, elements);
 };
-protoOf(MutableScatterSet).e2e = function (elements) {
-  var tmp0 = this.b2e_1;
+protoOf(MutableScatterSet).x2i = function (elements) {
+  var tmp0 = this.u2i_1;
   // Inline function 'kotlin.collections.plusAssign' call
-  var elements_0 = elements.b2e_1;
+  var elements_0 = elements.u2i_1;
   addAll(tmp0, elements_0);
 };
-protoOf(MutableScatterSet).z1 = function (element) {
-  return this.b2e_1.z1(element);
+protoOf(MutableScatterSet).a2 = function (element) {
+  return this.u2i_1.a2(element);
 };
-protoOf(MutableScatterSet).b2 = function () {
-  this.b2e_1.b2();
+protoOf(MutableScatterSet).c2 = function () {
+  this.u2i_1.c2();
 };
-protoOf(MutableScatterSet).f2e = function () {
-  return new MutableSetWrapper(this, this.b2e_1);
+protoOf(MutableScatterSet).y2i = function () {
+  return new MutableSetWrapper(this, this.u2i_1);
 };
 function MutableSetWrapper(scatterSet, set) {
-  this.g2e_1 = scatterSet;
-  this.h2e_1 = set;
+  this.z2i_1 = scatterSet;
+  this.a2j_1 = set;
 }
 protoOf(MutableSetWrapper).hashCode = function () {
-  return hashCode(this.h2e_1);
+  return hashCode(this.a2j_1);
 };
 protoOf(MutableSetWrapper).equals = function (other) {
-  return equals(this.h2e_1, other);
+  return equals(this.a2j_1, other);
 };
 protoOf(MutableSetWrapper).toString = function () {
-  return this.g2e_1.toString();
+  return this.z2i_1.toString();
 };
 protoOf(MutableSetWrapper).i = function () {
-  return this.h2e_1.i();
+  return this.a2j_1.i();
 };
 protoOf(MutableSetWrapper).h = function (element) {
-  return this.h2e_1.h(element);
+  return this.a2j_1.h(element);
 };
-protoOf(MutableSetWrapper).z1 = function (element) {
-  return this.h2e_1.z1(element);
+protoOf(MutableSetWrapper).a2 = function (element) {
+  return this.a2j_1.a2(element);
 };
 protoOf(MutableSetWrapper).q = function (elements) {
-  return this.h2e_1.q(elements);
+  return this.a2j_1.q(elements);
 };
-protoOf(MutableSetWrapper).b2 = function () {
-  this.h2e_1.b2();
+protoOf(MutableSetWrapper).c2 = function () {
+  this.a2j_1.c2();
 };
 protoOf(MutableSetWrapper).r = function () {
-  return this.h2e_1.r();
+  return this.a2j_1.r();
 };
 protoOf(MutableSetWrapper).t = function (element) {
-  return this.h2e_1.t(element);
+  return this.a2j_1.t(element);
 };
 protoOf(MutableSetWrapper).s1 = function (elements) {
-  return this.h2e_1.s1(elements);
+  return this.a2j_1.s1(elements);
 };
 protoOf(MutableSetWrapper).l = function () {
-  return this.h2e_1.l();
+  return this.a2j_1.l();
 };
 //region block: exports
 export {

@@ -1,18 +1,25 @@
 import {
   Unit_instance3kz1zqli6gr1r as Unit_instance,
   protoOf180f3jzyo7rfj as protoOf,
-  Element2gr7ezmxqaln7 as Element,
   Continuation1aa2oekvx7jm7 as Continuation,
   initMetadataForClassbxx6q50dy2s7 as initMetadataForClass,
   VOID3gxj6tk5isa35 as VOID,
+  toString1pkumu07cwy4m as toString,
+  throwUninitializedPropertyAccessException14fok093f3k3t as throwUninitializedPropertyAccessException,
+  ArrayList_init_$Create$a978fvbbts3d as ArrayList_init_$Create$,
+  Companion_instancejy2056q2ma5w as Companion_instance,
+  _Result___init__impl__xyqfz832zdzqrocazzs as _Result___init__impl__xyqfz8,
+  intercepted2ogpsikxxj4u0 as intercepted,
+  CoroutineImpl2sn3kjnwmfr10 as CoroutineImpl,
+  copyToArray2j022khrow2yi as copyToArray,
+  get_COROUTINE_SUSPENDED3ujt3p13qm4iy as get_COROUTINE_SUSPENDED,
+  emptyList1g2z5xcrvp2zy as emptyList,
+  initMetadataForCoroutine1i7lbatuf5bnt as initMetadataForCoroutine,
   EmptyCoroutineContext_getInstance1sed5rja88eed as EmptyCoroutineContext_getInstance,
   Key_instance3cnd8e28exiq6 as Key_instance,
   equals2au1ep9vhcato as equals,
   createCoroutineUnintercepted3gya308dmbbtg as createCoroutineUnintercepted,
-  toString1pkumu07cwy4m as toString,
   IllegalStateException_init_$Create$38ax6c90susjc as IllegalStateException_init_$Create$,
-  intercepted2ogpsikxxj4u0 as intercepted,
-  get_COROUTINE_SUSPENDED3ujt3p13qm4iy as get_COROUTINE_SUSPENDED,
   initMetadataForInterface1egvbzx539z91 as initMetadataForInterface,
   UnsupportedOperationException_init_$Create$8ua16xru7j39 as UnsupportedOperationException_init_$Create$,
   isInterface3d6p8outrmvmk as isInterface,
@@ -20,8 +27,6 @@ import {
   toString30pk9tzaqopn as toString_0,
   initMetadataForObject1cxne3s9w65el as initMetadataForObject,
   hashCodeq5arwsb9dgti as hashCode,
-  Companion_instancejy2056q2ma5w as Companion_instance,
-  _Result___init__impl__xyqfz832zdzqrocazzs as _Result___init__impl__xyqfz8,
   createFailure8paxfkfa5dc7 as createFailure,
   CancellationException_init_$Create$1flhbcsrur0zx as CancellationException_init_$Create$,
   Result__exceptionOrNull_impl_p6xea93txwfmg154xda as Result__exceptionOrNull_impl_p6xea9,
@@ -37,8 +42,8 @@ import {
   startCoroutine327fwvtqvedik as startCoroutine,
   noWhenBranchMatchedException2a6r7ubxgky5j as noWhenBranchMatchedException,
   Long2qws0ah9gnpki as Long,
-  ArrayDeque_init_$Create$6m79olxzrhzp as ArrayDeque_init_$Create$,
   compare2uud5j30pw5xc as compare,
+  ArrayDeque_init_$Create$6m79olxzrhzp as ArrayDeque_init_$Create$,
   add85si75olwt6n as add,
   subtract16cg4lfi29fq9 as subtract,
   RuntimeException1r3t0zl97011n as RuntimeException,
@@ -46,11 +51,9 @@ import {
   captureStack1fzi4aczwc4hg as captureStack,
   Error3ofk6owajcepa as Error_0,
   Error_init_$Init$2j43vp2z5clwu as Error_init_$Init$,
-  throwUninitializedPropertyAccessException14fok093f3k3t as throwUninitializedPropertyAccessException,
-  ArrayList_init_$Create$a978fvbbts3d as ArrayList_init_$Create$,
+  Element2gr7ezmxqaln7 as Element,
   CancellationException3b36o9qz53rgr as CancellationException,
   ArrayList3it5z8td81qkl as ArrayList,
-  CoroutineImpl2sn3kjnwmfr10 as CoroutineImpl,
   SequenceScope1coiso86pqzq2 as SequenceScope,
   initMetadataForLambda3af3he42mmnh as initMetadataForLambda,
   constructCallableReference23y65rf941mch as constructCallableReference,
@@ -63,14 +66,21 @@ import {
   StringBuilder_init_$Create$b2348mky3co as StringBuilder_init_$Create$,
   anyToString3ho3k49fc56mj as anyToString,
   UnsupportedOperationException2tkumpmhredt3 as UnsupportedOperationException,
+  ensureNotNull1e947j3ixpazm as ensureNotNull,
+  fromInt1lka3ktyu79a4 as fromInt,
   Exceptiondt2hlxn7j7vw as Exception,
   IllegalArgumentException_init_$Create$1gox8sdqs91jy as IllegalArgumentException_init_$Create$,
+  convertToIntofdoxh9bstof as convertToInt,
+  toLongOrNullutqivezb0wx1 as toLongOrNull,
   startCoroutineUninterceptedOrReturnNonGeneratorVersionyfrrvzbtl8bf as startCoroutineUninterceptedOrReturnNonGeneratorVersion,
+  Unitkvevlwgzwiuc as Unit,
+  divide3tol6kxdi8xn6 as divide,
+  modulo3mmbfwxzpcw3a as modulo,
   getKClassFromExpression348iqjl4fnx2f as getKClassFromExpression,
   removeFirstOrNull15yg2tczrh8a7 as removeFirstOrNull,
   KtMutableList1beimitadwkna as KtMutableList,
+  coerceIn302bduskdb54x as coerceIn,
   CancellationException_init_$Init$j2lw4famt4h2 as CancellationException_init_$Init$,
-  ensureNotNull1e947j3ixpazm as ensureNotNull,
   getStringHashCode26igk1bx568vk as getStringHashCode,
   CancellationException_init_$Create$6nn2czcftw2s as CancellationException_init_$Create$_0,
   HashSet_init_$Create$2izef1i1668r1 as HashSet_init_$Create$,
@@ -78,39 +88,62 @@ import {
   LinkedHashSet_init_$Create$vv7nkva6wxy5 as LinkedHashSet_init_$Create$,
 } from './kotlin-kotlin-stdlib.mjs';
 import {
-  atomic$int$11d5swdyn6j0pu as atomic$int$1,
   atomic$ref$130aurmcwdfdf1 as atomic$ref$1,
+  atomic$int$11d5swdyn6j0pu as atomic$int$1,
   atomic$boolean$1iggki4z65a2h as atomic$boolean$1,
+  atomic$long$129k9zwo6n9ogd as atomic$long$1,
+  atomicfu$AtomicRefArray$ofNulls2kz3j9ehigwa3 as atomicfu$AtomicRefArray$ofNulls,
 } from './kotlinx-atomicfu.mjs';
 //region block: imports
 var imul = Math.imul;
 //endregion
 //region block: pre-declaration
-initMetadataForInterface(ParentJob, 'ParentJob', VOID, VOID, [Element], [0]);
-initMetadataForClass(JobSupport, 'JobSupport', VOID, VOID, [Element, ParentJob], [0]);
-initMetadataForInterface(CoroutineScope, 'CoroutineScope');
-initMetadataForClass(AbstractCoroutine, 'AbstractCoroutine', VOID, JobSupport, [Element, Continuation, CoroutineScope], [0]);
-initMetadataForClass(StandaloneCoroutine, 'StandaloneCoroutine', VOID, AbstractCoroutine, VOID, [0]);
-initMetadataForClass(LazyStandaloneCoroutine, 'LazyStandaloneCoroutine', VOID, StandaloneCoroutine, VOID, [0]);
-initMetadataForClass(ScopeCoroutine, 'ScopeCoroutine', VOID, AbstractCoroutine, VOID, [0]);
-initMetadataForClass(DispatchedCoroutine, 'DispatchedCoroutine', VOID, ScopeCoroutine, VOID, [0]);
 function cancel$default(cause, $super) {
   cause = cause === VOID ? null : cause;
-  return $super === VOID ? this.d2h(cause) : $super.d2h.call(this, cause);
+  var tmp;
+  if ($super === VOID) {
+    this.v2k(cause);
+    tmp = Unit_instance;
+  } else {
+    tmp = $super.v2k.call(this, cause);
+  }
+  return tmp;
 }
-initMetadataForInterface(CancellableContinuation, 'CancellableContinuation', VOID, VOID, [Continuation]);
+initMetadataForInterface(Job, 'Job', VOID, VOID, [Element], [0]);
+initMetadataForInterface(ParentJob, 'ParentJob', VOID, VOID, [Job], [0]);
+initMetadataForClass(JobSupport, 'JobSupport', VOID, VOID, [Job, ParentJob], [0]);
+initMetadataForInterface(CoroutineScope, 'CoroutineScope');
+initMetadataForClass(AbstractCoroutine, 'AbstractCoroutine', VOID, JobSupport, [Job, Continuation, CoroutineScope], [0]);
 initMetadataForInterface(NotCompleted, 'NotCompleted');
 initMetadataForInterface(CancelHandler, 'CancelHandler', VOID, VOID, [NotCompleted]);
+initMetadataForClass(DisposeHandlersOnCancel, 'DisposeHandlersOnCancel', VOID, VOID, [CancelHandler]);
+initMetadataForClass(LockFreeLinkedListNode, 'LockFreeLinkedListNode', LockFreeLinkedListNode);
+initMetadataForInterface(Incomplete, 'Incomplete');
+initMetadataForClass(JobNode, 'JobNode', VOID, LockFreeLinkedListNode, [Incomplete]);
+initMetadataForClass(AwaitAllNode, 'AwaitAllNode', VOID, JobNode);
+initMetadataForClass(AwaitAll, 'AwaitAll', VOID, VOID, VOID, [0]);
+initMetadataForCoroutine($awaitAllCOROUTINE$, CoroutineImpl);
+initMetadataForClass(StandaloneCoroutine, 'StandaloneCoroutine', VOID, AbstractCoroutine, VOID, [0]);
+initMetadataForClass(LazyStandaloneCoroutine, 'LazyStandaloneCoroutine', VOID, StandaloneCoroutine, VOID, [0]);
+initMetadataForCoroutine($awaitCOROUTINE$, CoroutineImpl);
+initMetadataForClass(DeferredCoroutine, 'DeferredCoroutine', VOID, AbstractCoroutine, [Job], [0]);
+initMetadataForClass(LazyDeferredCoroutine, 'LazyDeferredCoroutine', VOID, DeferredCoroutine, VOID, [0]);
+initMetadataForClass(ScopeCoroutine, 'ScopeCoroutine', VOID, AbstractCoroutine, VOID, [0]);
+initMetadataForClass(DispatchedCoroutine, 'DispatchedCoroutine', VOID, ScopeCoroutine, VOID, [0]);
+function cancel$default_0(cause, $super) {
+  cause = cause === VOID ? null : cause;
+  return $super === VOID ? this.u2o(cause) : $super.u2o.call(this, cause);
+}
+initMetadataForInterface(CancellableContinuation, 'CancellableContinuation', VOID, VOID, [Continuation]);
+initMetadataForClass(DisposeOnCancel, 'DisposeOnCancel', VOID, VOID, [CancelHandler]);
 initMetadataForClass(UserSupplied, 'UserSupplied', VOID, VOID, [CancelHandler]);
 initMetadataForInterface(Runnable, 'Runnable');
 initMetadataForClass(SchedulerTask, 'SchedulerTask', VOID, VOID, [Runnable]);
 initMetadataForClass(DispatchedTask, 'DispatchedTask', VOID, SchedulerTask);
-initMetadataForClass(CancellableContinuationImpl, 'CancellableContinuationImpl', VOID, DispatchedTask, [CancellableContinuation]);
+initMetadataForInterface(Waiter, 'Waiter');
+initMetadataForClass(CancellableContinuationImpl, 'CancellableContinuationImpl', VOID, DispatchedTask, [CancellableContinuation, Waiter]);
 initMetadataForObject(Active, 'Active', VOID, VOID, [NotCompleted]);
 initMetadataForClass(CompletedContinuation, 'CompletedContinuation');
-initMetadataForClass(LockFreeLinkedListNode, 'LockFreeLinkedListNode', LockFreeLinkedListNode);
-initMetadataForInterface(Incomplete, 'Incomplete');
-initMetadataForClass(JobNode, 'JobNode', VOID, LockFreeLinkedListNode, [Incomplete]);
 initMetadataForClass(ChildContinuation, 'ChildContinuation', VOID, JobNode);
 initMetadataForClass(CompletedExceptionally, 'CompletedExceptionally');
 initMetadataForClass(CancelledContinuation, 'CancelledContinuation', VOID, CompletedExceptionally);
@@ -118,6 +151,7 @@ initMetadataForObject(Key, 'Key', VOID, AbstractCoroutineContextKey);
 initMetadataForClass(CoroutineDispatcher, 'CoroutineDispatcher', VOID, AbstractCoroutineContextElement, [ContinuationInterceptor]);
 initMetadataForObject(Key_0, 'Key');
 initMetadataForClass(CoroutineStart, 'CoroutineStart', VOID, Enum);
+initMetadataForInterface(Delay, 'Delay', VOID, VOID, VOID, [1]);
 initMetadataForClass(EventLoop, 'EventLoop', VOID, CoroutineDispatcher);
 initMetadataForObject(ThreadLocalEventLoop, 'ThreadLocalEventLoop');
 initMetadataForClass(CompletionHandlerException, 'CompletionHandlerException', VOID, RuntimeException);
@@ -127,8 +161,9 @@ initMetadataForObject(NonDisposableHandle, 'NonDisposableHandle');
 initMetadataForClass(SynchronizedObject, 'SynchronizedObject', SynchronizedObject);
 initMetadataForClass(Finishing, 'Finishing', VOID, SynchronizedObject, [Incomplete]);
 initMetadataForClass(ChildCompletion, 'ChildCompletion', VOID, JobNode);
+initMetadataForClass(AwaitContinuation, 'AwaitContinuation', VOID, CancellableContinuationImpl);
 initMetadataForLambda(JobSupport$_get_children_$slambda_k839f8, CoroutineImpl, VOID, [1]);
-initMetadataForClass(JobImpl, 'JobImpl', VOID, JobSupport, [Element], [0]);
+initMetadataForClass(JobImpl, 'JobImpl', VOID, JobSupport, [Job], [0]);
 initMetadataForClass(Empty, 'Empty', VOID, VOID, [Incomplete]);
 initMetadataForClass(LockFreeLinkedListHead, 'LockFreeLinkedListHead', LockFreeLinkedListHead, LockFreeLinkedListNode);
 initMetadataForClass(NodeList, 'NodeList', NodeList, LockFreeLinkedListHead, [Incomplete]);
@@ -136,7 +171,9 @@ initMetadataForClass(IncompleteStateBox, 'IncompleteStateBox');
 initMetadataForClass(InactiveNodeList, 'InactiveNodeList', VOID, VOID, [Incomplete]);
 initMetadataForClass(InvokeOnCompletion, 'InvokeOnCompletion', VOID, JobNode);
 initMetadataForClass(InvokeOnCancelling, 'InvokeOnCancelling', VOID, JobNode);
+initMetadataForClass(ResumeOnCompletion, 'ResumeOnCompletion', VOID, JobNode);
 initMetadataForClass(ChildHandleNode, 'ChildHandleNode', VOID, JobNode);
+initMetadataForClass(ResumeAwaitOnCompletion, 'ResumeAwaitOnCompletion', VOID, JobNode);
 initMetadataForClass(MainCoroutineDispatcher, 'MainCoroutineDispatcher', VOID, CoroutineDispatcher);
 initMetadataForClass(SupervisorJobImpl, 'SupervisorJobImpl', VOID, JobImpl, VOID, [0]);
 initMetadataForClass(TimeoutCancellationException, 'TimeoutCancellationException', VOID, CancellationException);
@@ -150,14 +187,21 @@ initMetadataForObject(ExceptionSuccessfullyProcessed, 'ExceptionSuccessfullyProc
 initMetadataForClass(DispatchedContinuation, 'DispatchedContinuation', VOID, DispatchedTask, [Continuation]);
 initMetadataForClass(ContextScope, 'ContextScope', VOID, VOID, [CoroutineScope]);
 initMetadataForClass(Symbol, 'Symbol');
-initMetadataForClass(SetTimeoutBasedDispatcher, 'SetTimeoutBasedDispatcher', VOID, CoroutineDispatcher, VOID, [1]);
+initMetadataForInterface(SelectInstance, 'SelectInstance');
+initMetadataForClass(CancellableContinuationWithOwner, 'CancellableContinuationWithOwner', VOID, VOID, [CancellableContinuation, Waiter]);
+initMetadataForClass(SemaphoreAndMutexImpl, 'SemaphoreAndMutexImpl', VOID, VOID, VOID, [0]);
+initMetadataForClass(MutexImpl, 'MutexImpl', VOID, SemaphoreAndMutexImpl, VOID, [1, 0]);
+initMetadataForClass(SemaphoreSegment, 'SemaphoreSegment', VOID, Segment);
+initMetadataForClass(SetTimeoutBasedDispatcher, 'SetTimeoutBasedDispatcher', VOID, CoroutineDispatcher, [Delay], [1]);
 initMetadataForObject(NodeDispatcher, 'NodeDispatcher', VOID, SetTimeoutBasedDispatcher, VOID, [1]);
 initMetadataForClass(MessageQueue, 'MessageQueue', VOID, VOID, [KtMutableList]);
 initMetadataForClass(ScheduledMessageQueue, 'ScheduledMessageQueue', VOID, MessageQueue);
 initMetadataForClass(WindowMessageQueue, 'WindowMessageQueue', VOID, MessageQueue);
 initMetadataForClass(UnconfinedEventLoop, 'UnconfinedEventLoop', UnconfinedEventLoop, EventLoop);
 initMetadataForObject(SetTimeoutDispatcher, 'SetTimeoutDispatcher', VOID, SetTimeoutBasedDispatcher, VOID, [1]);
-initMetadataForClass(WindowDispatcher, 'WindowDispatcher', VOID, CoroutineDispatcher, VOID, [1]);
+initMetadataForClass(ClearTimeout, 'ClearTimeout', VOID, VOID, [CancelHandler]);
+initMetadataForClass(WindowClearTimeout, 'WindowClearTimeout', VOID, ClearTimeout);
+initMetadataForClass(WindowDispatcher, 'WindowDispatcher', VOID, CoroutineDispatcher, [Delay], [1]);
 initMetadataForClass(UndispatchedCoroutine, 'UndispatchedCoroutine', VOID, ScopeCoroutine, VOID, [0]);
 initMetadataForObject(Dispatchers, 'Dispatchers');
 initMetadataForClass(JsMainDispatcher, 'JsMainDispatcher', VOID, MainCoroutineDispatcher);
@@ -169,71 +213,245 @@ initMetadataForClass(CommonThreadLocal, 'CommonThreadLocal', CommonThreadLocal);
 function AbstractCoroutine(parentContext, initParentJob, active) {
   JobSupport.call(this, active);
   if (initParentJob) {
-    this.o2e(parentContext.v8(Key_instance_2));
+    this.k2j(parentContext.a9(Key_instance_2));
   }
-  this.r2e_1 = parentContext.eg(this);
+  this.n2j_1 = parentContext.jg(this);
 }
-protoOf(AbstractCoroutine).o8 = function () {
-  return this.r2e_1;
+protoOf(AbstractCoroutine).t8 = function () {
+  return this.n2j_1;
 };
-protoOf(AbstractCoroutine).s2e = function () {
-  return this.r2e_1;
+protoOf(AbstractCoroutine).o2j = function () {
+  return this.n2j_1;
 };
-protoOf(AbstractCoroutine).t2e = function () {
-  return protoOf(JobSupport).t2e.call(this);
+protoOf(AbstractCoroutine).p2j = function () {
+  return protoOf(JobSupport).p2j.call(this);
 };
-protoOf(AbstractCoroutine).u2e = function (value) {
+protoOf(AbstractCoroutine).q2j = function (value) {
 };
-protoOf(AbstractCoroutine).v2e = function (cause, handled) {
+protoOf(AbstractCoroutine).r2j = function (cause, handled) {
 };
-protoOf(AbstractCoroutine).w2e = function () {
+protoOf(AbstractCoroutine).s2j = function () {
   return get_classSimpleName(this) + ' was cancelled';
 };
-protoOf(AbstractCoroutine).x2e = function (state) {
+protoOf(AbstractCoroutine).t2j = function (state) {
   if (state instanceof CompletedExceptionally) {
-    this.v2e(state.y2e_1, state.a2f());
+    this.r2j(state.u2j_1, state.w2j());
   } else {
-    this.u2e(state);
+    this.q2j(state);
   }
 };
-protoOf(AbstractCoroutine).t8 = function (result) {
-  var state = this.b2f(toState_0(result));
+protoOf(AbstractCoroutine).y8 = function (result) {
+  var state = this.x2j(toState_0(result));
   if (state === get_COMPLETING_WAITING_CHILDREN())
     return Unit_instance;
-  this.c2f(state);
+  this.y2j(state);
 };
-protoOf(AbstractCoroutine).c2f = function (state) {
-  return this.d2f(state);
+protoOf(AbstractCoroutine).y2j = function (state) {
+  return this.z2j(state);
 };
-protoOf(AbstractCoroutine).e2f = function (exception) {
-  handleCoroutineException(this.r2e_1, exception);
+protoOf(AbstractCoroutine).a2k = function (exception) {
+  handleCoroutineException(this.n2j_1, exception);
 };
-protoOf(AbstractCoroutine).f2f = function () {
-  var tmp0_elvis_lhs = get_coroutineName(this.r2e_1);
+protoOf(AbstractCoroutine).b2k = function () {
+  var tmp0_elvis_lhs = get_coroutineName(this.n2j_1);
   var tmp;
   if (tmp0_elvis_lhs == null) {
-    return protoOf(JobSupport).f2f.call(this);
+    return protoOf(JobSupport).b2k.call(this);
   } else {
     tmp = tmp0_elvis_lhs;
   }
   var coroutineName = tmp;
-  return '"' + coroutineName + '":' + protoOf(JobSupport).f2f.call(this);
+  return '"' + coroutineName + '":' + protoOf(JobSupport).b2k.call(this);
 };
-protoOf(AbstractCoroutine).g2f = function (start, receiver, block) {
-  start.j2f(block, receiver, this);
+protoOf(AbstractCoroutine).c2k = function (start, receiver, block) {
+  start.f2k(block, receiver, this);
+};
+function awaitAll(_this__u8e3s4, $completion) {
+  var tmp = new $awaitAllCOROUTINE$(_this__u8e3s4, $completion);
+  tmp.p8_1 = Unit_instance;
+  tmp.q8_1 = null;
+  return tmp.v8();
+}
+function DisposeHandlersOnCancel($outer, nodes) {
+  this.w2l_1 = $outer;
+  this.v2l_1 = nodes;
+}
+protoOf(DisposeHandlersOnCancel).x2l = function () {
+  // Inline function 'kotlin.collections.forEach' call
+  var indexedObject = this.v2l_1;
+  var inductionVariable = 0;
+  var last = indexedObject.length;
+  while (inductionVariable < last) {
+    var element = indexedObject[inductionVariable];
+    inductionVariable = inductionVariable + 1 | 0;
+    element.g2m().h2m();
+  }
+};
+protoOf(DisposeHandlersOnCancel).i2m = function (cause) {
+  this.x2l();
+};
+protoOf(DisposeHandlersOnCancel).toString = function () {
+  return 'DisposeHandlersOnCancel[' + toString(this.v2l_1) + ']';
+};
+function AwaitAllNode($outer, continuation) {
+  this.f2m_1 = $outer;
+  JobNode.call(this);
+  this.c2m_1 = continuation;
+  this.e2m_1 = atomic$ref$1(null);
+}
+protoOf(AwaitAllNode).g2m = function () {
+  var tmp = this.d2m_1;
+  if (!(tmp == null))
+    return tmp;
+  else {
+    throwUninitializedPropertyAccessException('handle');
+  }
+};
+protoOf(AwaitAllNode).j2m = function (value) {
+  this.e2m_1.kotlinx$atomicfu$value = value;
+};
+protoOf(AwaitAllNode).k2m = function () {
+  return this.e2m_1.kotlinx$atomicfu$value;
+};
+protoOf(AwaitAllNode).l2m = function () {
+  return false;
+};
+protoOf(AwaitAllNode).i2m = function (cause) {
+  if (!(cause == null)) {
+    var token = this.c2m_1.p2m(cause);
+    if (!(token == null)) {
+      this.c2m_1.q2m(token);
+      var tmp0_safe_receiver = this.k2m();
+      if (tmp0_safe_receiver == null)
+        null;
+      else {
+        tmp0_safe_receiver.x2l();
+      }
+    }
+  } else if (this.f2m_1.n2m_1.atomicfu$decrementAndGet() === 0) {
+    var tmp0 = this.c2m_1;
+    // Inline function 'kotlin.collections.map' call
+    var this_0 = this.f2m_1.m2m_1;
+    // Inline function 'kotlin.collections.mapTo' call
+    var destination = ArrayList_init_$Create$(this_0.length);
+    var inductionVariable = 0;
+    var last = this_0.length;
+    while (inductionVariable < last) {
+      var item = this_0[inductionVariable];
+      inductionVariable = inductionVariable + 1 | 0;
+      var tmp$ret$2 = item.o2m();
+      destination.h(tmp$ret$2);
+    }
+    // Inline function 'kotlin.coroutines.resume' call
+    // Inline function 'kotlin.Companion.success' call
+    var tmp$ret$4 = _Result___init__impl__xyqfz8(destination);
+    tmp0.y8(tmp$ret$4);
+  }
+};
+function AwaitAll(deferreds) {
+  this.m2m_1 = deferreds;
+  this.n2m_1 = atomic$int$1(this.m2m_1.length);
+}
+protoOf(AwaitAll).c2n = function ($completion) {
+  var cancellable = new CancellableContinuationImpl(intercepted($completion), 1);
+  cancellable.j2n();
+  var tmp = 0;
+  var tmp_0 = this.m2m_1.length;
+  // Inline function 'kotlin.arrayOfNulls' call
+  var tmp_1 = Array(tmp_0);
+  while (tmp < tmp_0) {
+    var tmp_2 = tmp;
+    var deferred = this.m2m_1[tmp_2];
+    deferred.k2k();
+    // Inline function 'kotlin.apply' call
+    var this_0 = new AwaitAllNode(this, cancellable);
+    this_0.d2m_1 = invokeOnCompletion(deferred, VOID, this_0);
+    tmp_1[tmp_2] = this_0;
+    tmp = tmp + 1 | 0;
+  }
+  var nodes = tmp_1;
+  var disposer = new DisposeHandlersOnCancel(this, nodes);
+  // Inline function 'kotlin.collections.forEach' call
+  var inductionVariable = 0;
+  var last = nodes.length;
+  while (inductionVariable < last) {
+    var element = nodes[inductionVariable];
+    inductionVariable = inductionVariable + 1 | 0;
+    element.j2m(disposer);
+  }
+  if (cancellable.j2k()) {
+    disposer.x2l();
+  } else {
+    invokeOnCancellation(cancellable, disposer);
+  }
+  return cancellable.k2n();
+};
+function $awaitAllCOROUTINE$(_this__u8e3s4, resultContinuation) {
+  CoroutineImpl.call(this, resultContinuation);
+  this.t2l_1 = _this__u8e3s4;
+}
+protoOf($awaitAllCOROUTINE$).v8 = function () {
+  var suspendResult = this.p8_1;
+  $sm: do
+    try {
+      var tmp = this.n8_1;
+      switch (tmp) {
+        case 0:
+          this.o8_1 = 3;
+          if (this.t2l_1.r()) {
+            this.u2l_1 = emptyList();
+            this.n8_1 = 2;
+            continue $sm;
+          } else {
+            this.n8_1 = 1;
+            var this_0 = this.t2l_1;
+            suspendResult = (new AwaitAll(copyToArray(this_0))).c2n(this);
+            if (suspendResult === get_COROUTINE_SUSPENDED()) {
+              return suspendResult;
+            }
+            continue $sm;
+          }
+
+        case 1:
+          this.u2l_1 = suspendResult;
+          this.n8_1 = 2;
+          continue $sm;
+        case 2:
+          return this.u2l_1;
+        case 3:
+          throw this.q8_1;
+      }
+    } catch ($p) {
+      var e = $p;
+      if (this.o8_1 === 3) {
+        throw e;
+      } else {
+        this.n8_1 = this.o8_1;
+        this.q8_1 = e;
+      }
+    }
+   while (true);
 };
 function launch(_this__u8e3s4, context, start, block) {
   context = context === VOID ? EmptyCoroutineContext_getInstance() : context;
   start = start === VOID ? CoroutineStart_DEFAULT_getInstance() : start;
   var newContext = newCoroutineContext(_this__u8e3s4, context);
-  var coroutine = start.l2g() ? new LazyStandaloneCoroutine(newContext, block) : new StandaloneCoroutine(newContext, true);
-  coroutine.g2f(start, coroutine, block);
+  var coroutine = start.l2n() ? new LazyStandaloneCoroutine(newContext, block) : new StandaloneCoroutine(newContext, true);
+  coroutine.c2k(start, coroutine, block);
+  return coroutine;
+}
+function async(_this__u8e3s4, context, start, block) {
+  context = context === VOID ? EmptyCoroutineContext_getInstance() : context;
+  start = start === VOID ? CoroutineStart_DEFAULT_getInstance() : start;
+  var newContext = newCoroutineContext(_this__u8e3s4, context);
+  var coroutine = start.l2n() ? new LazyDeferredCoroutine(newContext, block) : new DeferredCoroutine(newContext, true);
+  coroutine.c2k(start, coroutine, block);
   return coroutine;
 }
 function withContext(context, block, $completion) {
   var tmp$ret$0;
   $l$block_0: {
-    var oldContext = $completion.o8();
+    var oldContext = $completion.t8();
     var newContext = newCoroutineContext_0(oldContext, context);
     ensureActive(newContext);
     if (newContext === oldContext) {
@@ -241,40 +459,94 @@ function withContext(context, block, $completion) {
       tmp$ret$0 = startUndispatchedOrReturn(coroutine, coroutine, block);
       break $l$block_0;
     }
-    if (equals(newContext.v8(Key_instance), oldContext.v8(Key_instance))) {
+    if (equals(newContext.a9(Key_instance), oldContext.a9(Key_instance))) {
       var coroutine_0 = new UndispatchedCoroutine(newContext, $completion);
       // Inline function 'kotlinx.coroutines.withCoroutineContext' call
-      coroutine_0.r2e_1;
+      coroutine_0.n2j_1;
       tmp$ret$0 = startUndispatchedOrReturn(coroutine_0, coroutine_0, block);
       break $l$block_0;
     }
     var coroutine_1 = new DispatchedCoroutine(newContext, $completion);
     startCoroutineCancellable(block, coroutine_1, coroutine_1);
-    tmp$ret$0 = coroutine_1.r2g();
+    tmp$ret$0 = coroutine_1.k2n();
   }
   return tmp$ret$0;
 }
 function StandaloneCoroutine(parentContext, active) {
   AbstractCoroutine.call(this, parentContext, true, active);
 }
-protoOf(StandaloneCoroutine).j2g = function (exception) {
-  handleCoroutineException(this.r2e_1, exception);
+protoOf(StandaloneCoroutine).h2l = function (exception) {
+  handleCoroutineException(this.n2j_1, exception);
   return true;
 };
 function LazyStandaloneCoroutine(parentContext, block) {
   StandaloneCoroutine.call(this, parentContext, false);
-  this.y2g_1 = createCoroutineUnintercepted(block, this, this);
+  this.x2n_1 = createCoroutineUnintercepted(block, this, this);
 }
-protoOf(LazyStandaloneCoroutine).p2f = function () {
-  startCoroutineCancellable_0(this.y2g_1, this);
+protoOf(LazyStandaloneCoroutine).l2k = function () {
+  startCoroutineCancellable_0(this.x2n_1, this);
+};
+function $awaitCOROUTINE$(_this__u8e3s4, resultContinuation) {
+  CoroutineImpl.call(this, resultContinuation);
+  this.g2o_1 = _this__u8e3s4;
+}
+protoOf($awaitCOROUTINE$).v8 = function () {
+  var suspendResult = this.p8_1;
+  $sm: do
+    try {
+      var tmp = this.n8_1;
+      switch (tmp) {
+        case 0:
+          this.o8_1 = 2;
+          this.n8_1 = 1;
+          suspendResult = this.g2o_1.k2l(this);
+          if (suspendResult === get_COROUTINE_SUSPENDED()) {
+            return suspendResult;
+          }
+
+          continue $sm;
+        case 1:
+          return suspendResult;
+        case 2:
+          throw this.q8_1;
+      }
+    } catch ($p) {
+      var e = $p;
+      if (this.o8_1 === 2) {
+        throw e;
+      } else {
+        this.n8_1 = this.o8_1;
+        this.q8_1 = e;
+      }
+    }
+   while (true);
+};
+function DeferredCoroutine(parentContext, active) {
+  AbstractCoroutine.call(this, parentContext, true, active);
+}
+protoOf(DeferredCoroutine).o2m = function () {
+  return this.j2l();
+};
+protoOf(DeferredCoroutine).k2o = function ($completion) {
+  var tmp = new $awaitCOROUTINE$(this, $completion);
+  tmp.p8_1 = Unit_instance;
+  tmp.q8_1 = null;
+  return tmp.v8();
+};
+function LazyDeferredCoroutine(parentContext, block) {
+  DeferredCoroutine.call(this, parentContext, false);
+  this.o2o_1 = createCoroutineUnintercepted(block, this, this);
+}
+protoOf(LazyDeferredCoroutine).l2k = function () {
+  startCoroutineCancellable_0(this.o2o_1, this);
 };
 function trySuspend($this) {
   // Inline function 'kotlinx.atomicfu.loop' call
-  var this_0 = $this.q2g_1;
+  var this_0 = $this.q2n_1;
   while (true) {
     switch (this_0.kotlinx$atomicfu$value) {
       case 0:
-        if ($this.q2g_1.atomicfu$compareAndSet(0, 1))
+        if ($this.q2n_1.atomicfu$compareAndSet(0, 1))
           return true;
         break;
       case 2:
@@ -289,11 +561,11 @@ function trySuspend($this) {
 }
 function tryResume($this) {
   // Inline function 'kotlinx.atomicfu.loop' call
-  var this_0 = $this.q2g_1;
+  var this_0 = $this.q2n_1;
   while (true) {
     switch (this_0.kotlinx$atomicfu$value) {
       case 0:
-        if ($this.q2g_1.atomicfu$compareAndSet(0, 2))
+        if ($this.q2n_1.atomicfu$compareAndSet(0, 2))
           return true;
         break;
       case 1:
@@ -308,22 +580,22 @@ function tryResume($this) {
 }
 function DispatchedCoroutine(context, uCont) {
   ScopeCoroutine.call(this, context, uCont);
-  this.q2g_1 = atomic$int$1(0);
+  this.q2n_1 = atomic$int$1(0);
 }
-protoOf(DispatchedCoroutine).d2f = function (state) {
-  this.c2f(state);
+protoOf(DispatchedCoroutine).z2j = function (state) {
+  this.y2j(state);
 };
-protoOf(DispatchedCoroutine).c2f = function (state) {
+protoOf(DispatchedCoroutine).y2j = function (state) {
   if (tryResume(this))
     return Unit_instance;
-  resumeCancellableWith(intercepted(this.c2h_1), recoverResult(state, this.c2h_1));
+  resumeCancellableWith(intercepted(this.s2o_1), recoverResult(state, this.s2o_1));
 };
-protoOf(DispatchedCoroutine).r2g = function () {
+protoOf(DispatchedCoroutine).k2n = function () {
   if (trySuspend(this))
     return get_COROUTINE_SUSPENDED();
-  var state = unboxState(this.m2f());
+  var state = unboxState(this.i2k());
   if (state instanceof CompletedExceptionally)
-    throw state.y2e_1;
+    throw state.u2j_1;
   return state;
 };
 function CancellableContinuation() {
@@ -331,29 +603,73 @@ function CancellableContinuation() {
 function invokeOnCancellation(_this__u8e3s4, handler) {
   var tmp;
   if (_this__u8e3s4 instanceof CancellableContinuationImpl) {
-    _this__u8e3s4.m2h(handler);
+    _this__u8e3s4.z2o(handler);
     tmp = Unit_instance;
   } else {
     throw UnsupportedOperationException_init_$Create$('third-party implementation of CancellableContinuation is not supported');
   }
   return tmp;
 }
-function UserSupplied(handler) {
-  this.n2h_1 = handler;
+function disposeOnCancellation(_this__u8e3s4, handle) {
+  return invokeOnCancellation(_this__u8e3s4, new DisposeOnCancel(handle));
 }
-protoOf(UserSupplied).o2h = function (cause) {
-  this.n2h_1(cause);
+function DisposeOnCancel(handle) {
+  this.a2p_1 = handle;
+}
+protoOf(DisposeOnCancel).i2m = function (cause) {
+  return this.a2p_1.h2m();
+};
+protoOf(DisposeOnCancel).toString = function () {
+  return 'DisposeOnCancel[' + toString(this.a2p_1) + ']';
+};
+function getOrCreateCancellableContinuation(delegate) {
+  if (!(delegate instanceof DispatchedContinuation)) {
+    return new CancellableContinuationImpl(delegate, 1);
+  }
+  var tmp4_safe_receiver = delegate.h2p();
+  var tmp;
+  if (tmp4_safe_receiver == null) {
+    tmp = null;
+  } else {
+    // Inline function 'kotlin.takeIf' call
+    var tmp_0;
+    if (tmp4_safe_receiver.i2p()) {
+      tmp_0 = tmp4_safe_receiver;
+    } else {
+      tmp_0 = null;
+    }
+    tmp = tmp_0;
+  }
+  var tmp0_elvis_lhs = tmp;
+  var tmp_1;
+  if (tmp0_elvis_lhs == null) {
+    return new CancellableContinuationImpl(delegate, 2);
+  } else {
+    tmp_1 = tmp0_elvis_lhs;
+  }
+  return tmp_1;
+}
+function get_RESUME_TOKEN() {
+  _init_properties_CancellableContinuationImpl_kt__6rrtdd();
+  return RESUME_TOKEN;
+}
+var RESUME_TOKEN;
+function UserSupplied(handler) {
+  this.j2p_1 = handler;
+}
+protoOf(UserSupplied).i2m = function (cause) {
+  this.j2p_1(cause);
 };
 protoOf(UserSupplied).toString = function () {
-  return 'CancelHandler.UserSupplied[' + get_classSimpleName(this.n2h_1) + '@' + get_hexAddress(this) + ']';
+  return 'CancelHandler.UserSupplied[' + get_classSimpleName(this.j2p_1) + '@' + get_hexAddress(this) + ']';
 };
 function CancelHandler() {
 }
 function _get_parentHandle__f8dcex($this) {
-  return $this.l2h_1.kotlinx$atomicfu$value;
+  return $this.i2n_1.kotlinx$atomicfu$value;
 }
 function _get_stateDebugRepresentation__bf18u4($this) {
-  var tmp5_subject = $this.m2f();
+  var tmp5_subject = $this.i2k();
   var tmp;
   if (!(tmp5_subject == null) ? isInterface(tmp5_subject, NotCompleted) : false) {
     tmp = 'Active';
@@ -368,9 +684,9 @@ function _get_stateDebugRepresentation__bf18u4($this) {
 }
 function isReusable($this) {
   var tmp;
-  if (get_isReusableMode($this.w2h_1)) {
-    var tmp_0 = $this.h2h_1;
-    tmp = (tmp_0 instanceof DispatchedContinuation ? tmp_0 : THROW_CCE()).v2h();
+  if (get_isReusableMode($this.l2p_1)) {
+    var tmp_0 = $this.e2n_1;
+    tmp = (tmp_0 instanceof DispatchedContinuation ? tmp_0 : THROW_CCE()).k2p();
   } else {
     tmp = false;
   }
@@ -379,13 +695,13 @@ function isReusable($this) {
 function cancelLater($this, cause) {
   if (!isReusable($this))
     return false;
-  var tmp = $this.h2h_1;
+  var tmp = $this.e2n_1;
   var dispatched = tmp instanceof DispatchedContinuation ? tmp : THROW_CCE();
-  return dispatched.x2h(cause);
+  return dispatched.m2p(cause);
 }
 function callSegmentOnCancellation($this, segment, cause) {
   // Inline function 'kotlinx.coroutines.index' call
-  var index = $this.j2h_1.kotlinx$atomicfu$value & 536870911;
+  var index = $this.g2n_1.kotlinx$atomicfu$value & 536870911;
   // Inline function 'kotlin.check' call
   if (!!(index === 536870911)) {
     var message = 'The index for Segment.onCancellation(..) is broken';
@@ -393,11 +709,11 @@ function callSegmentOnCancellation($this, segment, cause) {
   }
   // Inline function 'kotlinx.coroutines.CancellableContinuationImpl.callCancelHandlerSafely' call
   try {
-    segment.y2h(index, cause, $this.o8());
+    segment.r2p(index, cause, $this.t8());
   } catch ($p) {
     if ($p instanceof Error) {
       var ex = $p;
-      handleCoroutineException($this.o8(), new CompletionHandlerException('Exception in invokeOnCancellation handler for ' + $this.toString(), ex));
+      handleCoroutineException($this.t8(), new CompletionHandlerException('Exception in invokeOnCancellation handler for ' + $this.toString(), ex));
     } else {
       throw $p;
     }
@@ -405,7 +721,7 @@ function callSegmentOnCancellation($this, segment, cause) {
 }
 function trySuspend_0($this) {
   // Inline function 'kotlinx.atomicfu.loop' call
-  var this_0 = $this.j2h_1;
+  var this_0 = $this.g2n_1;
   while (true) {
     var cur = this_0.kotlinx$atomicfu$value;
     // Inline function 'kotlinx.coroutines.decision' call
@@ -416,7 +732,7 @@ function trySuspend_0($this) {
         // Inline function 'kotlinx.coroutines.decisionAndIndex' call
 
         var tmp$ret$4 = (1 << 29) + (cur & 536870911) | 0;
-        if ($this.j2h_1.atomicfu$compareAndSet(cur, tmp$ret$4))
+        if ($this.g2n_1.atomicfu$compareAndSet(cur, tmp$ret$4))
           return true;
         break;
       case 2:
@@ -431,7 +747,7 @@ function trySuspend_0($this) {
 }
 function tryResume_0($this) {
   // Inline function 'kotlinx.atomicfu.loop' call
-  var this_0 = $this.j2h_1;
+  var this_0 = $this.g2n_1;
   while (true) {
     var cur = this_0.kotlinx$atomicfu$value;
     // Inline function 'kotlinx.coroutines.decision' call
@@ -442,7 +758,7 @@ function tryResume_0($this) {
         // Inline function 'kotlinx.coroutines.decisionAndIndex' call
 
         var tmp$ret$4 = (2 << 29) + (cur & 536870911) | 0;
-        if ($this.j2h_1.atomicfu$compareAndSet(cur, tmp$ret$4))
+        if ($this.g2n_1.atomicfu$compareAndSet(cur, tmp$ret$4))
           return true;
         break;
       case 1:
@@ -456,7 +772,7 @@ function tryResume_0($this) {
   }
 }
 function installParentHandle($this) {
-  var tmp0_elvis_lhs = $this.o8().v8(Key_instance_2);
+  var tmp0_elvis_lhs = $this.t8().a9(Key_instance_2);
   var tmp;
   if (tmp0_elvis_lhs == null) {
     return null;
@@ -465,17 +781,17 @@ function installParentHandle($this) {
   }
   var parent = tmp;
   var handle = invokeOnCompletion(parent, VOID, new ChildContinuation($this));
-  $this.l2h_1.atomicfu$compareAndSet(null, handle);
+  $this.i2n_1.atomicfu$compareAndSet(null, handle);
   return handle;
 }
 function invokeOnCancellationImpl($this, handler) {
   // Inline function 'kotlinx.coroutines.assert' call
   // Inline function 'kotlinx.atomicfu.loop' call
-  var this_0 = $this.k2h_1;
+  var this_0 = $this.h2n_1;
   while (true) {
     var state = this_0.kotlinx$atomicfu$value;
     if (state instanceof Active) {
-      if ($this.k2h_1.atomicfu$compareAndSet(state, handler))
+      if ($this.h2n_1.atomicfu$compareAndSet(state, handler))
         return Unit_instance;
     } else {
       var tmp;
@@ -488,14 +804,14 @@ function invokeOnCancellationImpl($this, handler) {
         multipleHandlersError($this, handler, state);
       } else {
         if (state instanceof CompletedExceptionally) {
-          if (!state.h2i()) {
+          if (!state.a2q()) {
             multipleHandlersError($this, handler, state);
           }
           if (state instanceof CancelledContinuation) {
             var tmp13_safe_receiver = state instanceof CompletedExceptionally ? state : null;
-            var cause = tmp13_safe_receiver == null ? null : tmp13_safe_receiver.y2e_1;
+            var cause = tmp13_safe_receiver == null ? null : tmp13_safe_receiver.u2j_1;
             if (isInterface(handler, CancelHandler)) {
-              $this.e2i(handler, cause);
+              $this.x2p(handler, cause);
             } else {
               var segment = handler instanceof Segment ? handler : THROW_CCE();
               callSegmentOnCancellation($this, segment, cause);
@@ -504,19 +820,19 @@ function invokeOnCancellationImpl($this, handler) {
           return Unit_instance;
         } else {
           if (state instanceof CompletedContinuation) {
-            if (!(state.a2i_1 == null)) {
+            if (!(state.t2p_1 == null)) {
               multipleHandlersError($this, handler, state);
             }
             if (handler instanceof Segment)
               return Unit_instance;
             if (!isInterface(handler, CancelHandler))
               THROW_CCE();
-            if (state.f2i()) {
-              $this.e2i(handler, state.d2i_1);
+            if (state.y2p()) {
+              $this.x2p(handler, state.w2p_1);
               return Unit_instance;
             }
-            var update = state.g2i(VOID, handler);
-            if ($this.k2h_1.atomicfu$compareAndSet(state, update))
+            var update = state.z2p(VOID, handler);
+            if ($this.h2n_1.atomicfu$compareAndSet(state, update))
               return Unit_instance;
           } else {
             if (handler instanceof Segment)
@@ -524,7 +840,7 @@ function invokeOnCancellationImpl($this, handler) {
             if (!isInterface(handler, CancelHandler))
               THROW_CCE();
             var update_0 = new CompletedContinuation(state, handler);
-            if ($this.k2h_1.atomicfu$compareAndSet(state, update_0))
+            if ($this.h2n_1.atomicfu$compareAndSet(state, update_0))
               return Unit_instance;
           }
         }
@@ -573,6 +889,36 @@ function resumedState($this, state, proposedUpdate, resumeMode, onCancellation, 
   }
   return tmp;
 }
+function tryResumeImpl($this, proposedUpdate, idempotent, onCancellation) {
+  // Inline function 'kotlinx.atomicfu.loop' call
+  var this_0 = $this.h2n_1;
+  while (true) {
+    var tmp0 = this_0.kotlinx$atomicfu$value;
+    $l$block: {
+      if (!(tmp0 == null) ? isInterface(tmp0, NotCompleted) : false) {
+        var update = resumedState($this, tmp0, proposedUpdate, $this.l2p_1, onCancellation, idempotent);
+        if (!$this.h2n_1.atomicfu$compareAndSet(tmp0, update)) {
+          break $l$block;
+        }
+        detachChildIfNonResuable($this);
+        return get_RESUME_TOKEN();
+      } else {
+        if (tmp0 instanceof CompletedContinuation) {
+          var tmp;
+          if (!(idempotent == null) && tmp0.v2p_1 === idempotent) {
+            // Inline function 'kotlinx.coroutines.assert' call
+            tmp = get_RESUME_TOKEN();
+          } else {
+            tmp = null;
+          }
+          return tmp;
+        } else {
+          return null;
+        }
+      }
+    }
+  }
+}
 function alreadyResumedError($this, proposedUpdate) {
   // Inline function 'kotlin.error' call
   var message = 'Already resumed, but proposed with update ' + toString_0(proposedUpdate);
@@ -580,35 +926,45 @@ function alreadyResumedError($this, proposedUpdate) {
 }
 function detachChildIfNonResuable($this) {
   if (!isReusable($this)) {
-    $this.i2i();
+    $this.b2q();
   }
+}
+function CancellableContinuationImpl$resume$lambda($onCancellation) {
+  return function (cause, _unused_var__etf5q3, _unused_var__etf5q3_0) {
+    $onCancellation(cause);
+    return Unit_instance;
+  };
 }
 function CancellableContinuationImpl(delegate, resumeMode) {
   DispatchedTask.call(this, resumeMode);
-  this.h2h_1 = delegate;
+  this.e2n_1 = delegate;
   // Inline function 'kotlinx.coroutines.assert' call
-  this.i2h_1 = this.h2h_1.o8();
+  this.f2n_1 = this.e2n_1.t8();
   var tmp = this;
   // Inline function 'kotlinx.coroutines.decisionAndIndex' call
   var tmp$ret$1 = (0 << 29) + 536870911 | 0;
-  tmp.j2h_1 = atomic$int$1(tmp$ret$1);
-  this.k2h_1 = atomic$ref$1(Active_instance);
-  this.l2h_1 = atomic$ref$1(null);
+  tmp.g2n_1 = atomic$int$1(tmp$ret$1);
+  this.h2n_1 = atomic$ref$1(Active_instance);
+  this.i2n_1 = atomic$ref$1(null);
 }
-protoOf(CancellableContinuationImpl).j2i = function () {
-  return this.h2h_1;
+protoOf(CancellableContinuationImpl).c2q = function () {
+  return this.e2n_1;
 };
-protoOf(CancellableContinuationImpl).o8 = function () {
-  return this.i2h_1;
+protoOf(CancellableContinuationImpl).t8 = function () {
+  return this.f2n_1;
 };
-protoOf(CancellableContinuationImpl).m2f = function () {
-  return this.k2h_1.kotlinx$atomicfu$value;
+protoOf(CancellableContinuationImpl).i2k = function () {
+  return this.h2n_1.kotlinx$atomicfu$value;
 };
-protoOf(CancellableContinuationImpl).n2f = function () {
-  var tmp = this.m2f();
+protoOf(CancellableContinuationImpl).p2j = function () {
+  var tmp = this.i2k();
+  return !(tmp == null) ? isInterface(tmp, NotCompleted) : false;
+};
+protoOf(CancellableContinuationImpl).j2k = function () {
+  var tmp = this.i2k();
   return !(!(tmp == null) ? isInterface(tmp, NotCompleted) : false);
 };
-protoOf(CancellableContinuationImpl).k2i = function () {
+protoOf(CancellableContinuationImpl).j2n = function () {
   var tmp0_elvis_lhs = installParentHandle(this);
   var tmp;
   if (tmp0_elvis_lhs == null) {
@@ -617,18 +973,39 @@ protoOf(CancellableContinuationImpl).k2i = function () {
     tmp = tmp0_elvis_lhs;
   }
   var handle = tmp;
-  if (this.n2f()) {
-    handle.l2i();
-    this.l2h_1.kotlinx$atomicfu$value = NonDisposableHandle_instance;
+  if (this.j2k()) {
+    handle.h2m();
+    this.i2n_1.kotlinx$atomicfu$value = NonDisposableHandle_instance;
   }
 };
-protoOf(CancellableContinuationImpl).m2i = function () {
-  return this.m2f();
+protoOf(CancellableContinuationImpl).i2p = function () {
+  // Inline function 'kotlinx.coroutines.assert' call
+  // Inline function 'kotlinx.coroutines.assert' call
+  var state = this.h2n_1.kotlinx$atomicfu$value;
+  // Inline function 'kotlinx.coroutines.assert' call
+  var tmp;
+  if (state instanceof CompletedContinuation) {
+    tmp = !(state.v2p_1 == null);
+  } else {
+    tmp = false;
+  }
+  if (tmp) {
+    this.b2q();
+    return false;
+  }
+  var tmp_0 = this.g2n_1;
+  // Inline function 'kotlinx.coroutines.decisionAndIndex' call
+  tmp_0.kotlinx$atomicfu$value = (0 << 29) + 536870911 | 0;
+  this.h2n_1.kotlinx$atomicfu$value = Active_instance;
+  return true;
 };
-protoOf(CancellableContinuationImpl).n2i = function (takenState, cause) {
+protoOf(CancellableContinuationImpl).d2q = function () {
+  return this.i2k();
+};
+protoOf(CancellableContinuationImpl).e2q = function (takenState, cause) {
   var tmp$ret$0;
   // Inline function 'kotlinx.atomicfu.loop' call
-  var this_0 = this.k2h_1;
+  var this_0 = this.h2n_1;
   while (true) {
     var state = this_0.kotlinx$atomicfu$value;
     if (!(state == null) ? isInterface(state, NotCompleted) : false) {
@@ -641,17 +1018,17 @@ protoOf(CancellableContinuationImpl).n2i = function (takenState, cause) {
       else {
         if (state instanceof CompletedContinuation) {
           // Inline function 'kotlin.check' call
-          if (!!state.f2i()) {
+          if (!!state.y2p()) {
             var message_0 = 'Must be called at most once';
             throw IllegalStateException_init_$Create$(toString(message_0));
           }
-          var update = state.g2i(VOID, VOID, VOID, VOID, cause);
-          if (this.k2h_1.atomicfu$compareAndSet(state, update)) {
-            state.o2i(this, cause);
+          var update = state.z2p(VOID, VOID, VOID, VOID, cause);
+          if (this.h2n_1.atomicfu$compareAndSet(state, update)) {
+            state.f2q(this, cause);
             return Unit_instance;
           }
         } else {
-          if (this.k2h_1.atomicfu$compareAndSet(state, new CompletedContinuation(state, VOID, VOID, VOID, cause))) {
+          if (this.h2n_1.atomicfu$compareAndSet(state, new CompletedContinuation(state, VOID, VOID, VOID, cause))) {
             return Unit_instance;
           }
         }
@@ -660,9 +1037,9 @@ protoOf(CancellableContinuationImpl).n2i = function (takenState, cause) {
   }
   return tmp$ret$0;
 };
-protoOf(CancellableContinuationImpl).d2h = function (cause) {
+protoOf(CancellableContinuationImpl).u2o = function (cause) {
   // Inline function 'kotlinx.atomicfu.loop' call
-  var this_0 = this.k2h_1;
+  var this_0 = this.h2n_1;
   while (true) {
     var tmp0 = this_0.kotlinx$atomicfu$value;
     $l$block: {
@@ -675,88 +1052,88 @@ protoOf(CancellableContinuationImpl).d2h = function (cause) {
         tmp = tmp0 instanceof Segment;
       }
       var update = new CancelledContinuation(this, cause, tmp);
-      if (!this.k2h_1.atomicfu$compareAndSet(tmp0, update)) {
+      if (!this.h2n_1.atomicfu$compareAndSet(tmp0, update)) {
         break $l$block;
       }
       if (isInterface(tmp0, CancelHandler)) {
-        this.e2i(tmp0, cause);
+        this.x2p(tmp0, cause);
       } else {
         if (tmp0 instanceof Segment) {
           callSegmentOnCancellation(this, tmp0, cause);
         }
       }
       detachChildIfNonResuable(this);
-      dispatchResume(this, this.w2h_1);
+      dispatchResume(this, this.l2p_1);
       return true;
     }
   }
 };
-protoOf(CancellableContinuationImpl).p2i = function (cause) {
+protoOf(CancellableContinuationImpl).g2q = function (cause) {
   if (cancelLater(this, cause))
     return Unit_instance;
-  this.d2h(cause);
+  this.u2o(cause);
   detachChildIfNonResuable(this);
 };
-protoOf(CancellableContinuationImpl).e2i = function (handler, cause) {
+protoOf(CancellableContinuationImpl).x2p = function (handler, cause) {
   // Inline function 'kotlinx.coroutines.CancellableContinuationImpl.callCancelHandlerSafely' call
   try {
-    handler.o2h(cause);
+    handler.i2m(cause);
   } catch ($p) {
     if ($p instanceof Error) {
       var ex = $p;
-      handleCoroutineException(this.o8(), new CompletionHandlerException('Exception in invokeOnCancellation handler for ' + this.toString(), ex));
+      handleCoroutineException(this.t8(), new CompletionHandlerException('Exception in invokeOnCancellation handler for ' + this.toString(), ex));
     } else {
       throw $p;
     }
   }
   return Unit_instance;
 };
-protoOf(CancellableContinuationImpl).q2i = function (onCancellation, cause, value) {
+protoOf(CancellableContinuationImpl).h2q = function (onCancellation, cause, value) {
   try {
-    onCancellation(cause, value, this.o8());
+    onCancellation(cause, value, this.t8());
   } catch ($p) {
     if ($p instanceof Error) {
       var ex = $p;
-      handleCoroutineException(this.o8(), new CompletionHandlerException('Exception in resume onCancellation handler for ' + this.toString(), ex));
+      handleCoroutineException(this.t8(), new CompletionHandlerException('Exception in resume onCancellation handler for ' + this.toString(), ex));
     } else {
       throw $p;
     }
   }
 };
-protoOf(CancellableContinuationImpl).r2i = function (parent) {
-  return parent.q2f();
+protoOf(CancellableContinuationImpl).i2q = function (parent) {
+  return parent.m2k();
 };
-protoOf(CancellableContinuationImpl).r2g = function () {
+protoOf(CancellableContinuationImpl).k2n = function () {
   var isReusable_0 = isReusable(this);
   if (trySuspend_0(this)) {
     if (_get_parentHandle__f8dcex(this) == null) {
       installParentHandle(this);
     }
     if (isReusable_0) {
-      this.s2i();
+      this.j2q();
     }
     return get_COROUTINE_SUSPENDED();
   }
   if (isReusable_0) {
-    this.s2i();
+    this.j2q();
   }
-  var state = this.m2f();
+  var state = this.i2k();
   if (state instanceof CompletedExceptionally)
-    throw recoverStackTrace(state.y2e_1, this);
-  if (get_isCancellableMode(this.w2h_1)) {
-    var job = this.o8().v8(Key_instance_2);
-    if (!(job == null) && !job.t2e()) {
-      var cause = job.q2f();
-      this.n2i(state, cause);
+    throw recoverStackTrace(state.u2j_1, this);
+  if (get_isCancellableMode(this.l2p_1)) {
+    var job = this.t8().a9(Key_instance_2);
+    if (!(job == null) && !job.p2j()) {
+      var cause = job.m2k();
+      this.e2q(state, cause);
       throw recoverStackTrace(cause, this);
     }
   }
-  return this.t2i(state);
+  return this.k2q(state);
 };
-protoOf(CancellableContinuationImpl).s2i = function () {
-  var tmp = this.h2h_1;
+protoOf(CancellableContinuationImpl).j2q = function () {
+  var tmp = this.e2n_1;
   var tmp10_safe_receiver = tmp instanceof DispatchedContinuation ? tmp : null;
-  var tmp0_elvis_lhs = tmp10_safe_receiver == null ? null : tmp10_safe_receiver.u2i(this);
+  var tmp0_elvis_lhs = tmp10_safe_receiver == null ? null : tmp10_safe_receiver.l2q(this);
   var tmp_0;
   if (tmp0_elvis_lhs == null) {
     return Unit_instance;
@@ -764,27 +1141,63 @@ protoOf(CancellableContinuationImpl).s2i = function () {
     tmp_0 = tmp0_elvis_lhs;
   }
   var cancellationCause = tmp_0;
-  this.i2i();
-  this.d2h(cancellationCause);
+  this.b2q();
+  this.u2o(cancellationCause);
 };
-protoOf(CancellableContinuationImpl).t8 = function (result) {
-  return this.v2i(toState(result, this), this.w2h_1);
+protoOf(CancellableContinuationImpl).y8 = function (result) {
+  return this.m2q(toState(result, this), this.l2p_1);
 };
-protoOf(CancellableContinuationImpl).f2h = function (handler) {
+protoOf(CancellableContinuationImpl).n2q = function (value, onCancellation) {
+  var tmp = this.l2p_1;
+  var tmp_0;
+  if (onCancellation == null) {
+    tmp_0 = null;
+  } else {
+    // Inline function 'kotlin.let' call
+    tmp_0 = CancellableContinuationImpl$resume$lambda(onCancellation);
+  }
+  return this.o2q(value, tmp, tmp_0);
+};
+protoOf(CancellableContinuationImpl).y2o = function (value, onCancellation) {
+  return this.o2q(value, this.l2p_1, onCancellation);
+};
+protoOf(CancellableContinuationImpl).p2q = function (segment, index) {
+  var tmp0 = this.g2n_1;
+  $l$block: {
+    // Inline function 'kotlinx.atomicfu.update' call
+    while (true) {
+      var cur = tmp0.kotlinx$atomicfu$value;
+      // Inline function 'kotlinx.coroutines.index' call
+      // Inline function 'kotlin.check' call
+      if (!((cur & 536870911) === 536870911)) {
+        var message = 'invokeOnCancellation should be called at most once';
+        throw IllegalStateException_init_$Create$(toString(message));
+      }
+      // Inline function 'kotlinx.coroutines.decision' call
+      // Inline function 'kotlinx.coroutines.decisionAndIndex' call
+      var upd = (cur >> 29 << 29) + index | 0;
+      if (tmp0.atomicfu$compareAndSet(cur, upd)) {
+        break $l$block;
+      }
+    }
+  }
+  invokeOnCancellationImpl(this, segment);
+};
+protoOf(CancellableContinuationImpl).w2o = function (handler) {
   return invokeOnCancellation(this, new UserSupplied(handler));
 };
-protoOf(CancellableContinuationImpl).m2h = function (handler) {
+protoOf(CancellableContinuationImpl).z2o = function (handler) {
   return invokeOnCancellationImpl(this, handler);
 };
-protoOf(CancellableContinuationImpl).w2i = function (proposedUpdate, resumeMode, onCancellation) {
+protoOf(CancellableContinuationImpl).o2q = function (proposedUpdate, resumeMode, onCancellation) {
   // Inline function 'kotlinx.atomicfu.loop' call
-  var this_0 = this.k2h_1;
+  var this_0 = this.h2n_1;
   while (true) {
     var tmp0 = this_0.kotlinx$atomicfu$value;
     $l$block: {
       if (!(tmp0 == null) ? isInterface(tmp0, NotCompleted) : false) {
         var update = resumedState(this, tmp0, proposedUpdate, resumeMode, onCancellation, null);
-        if (!this.k2h_1.atomicfu$compareAndSet(tmp0, update)) {
+        if (!this.h2n_1.atomicfu$compareAndSet(tmp0, update)) {
           break $l$block;
         }
         detachChildIfNonResuable(this);
@@ -792,12 +1205,12 @@ protoOf(CancellableContinuationImpl).w2i = function (proposedUpdate, resumeMode,
         return Unit_instance;
       } else {
         if (tmp0 instanceof CancelledContinuation) {
-          if (tmp0.a2j()) {
+          if (tmp0.t2q()) {
             if (onCancellation == null)
               null;
             else {
               // Inline function 'kotlin.let' call
-              this.q2i(onCancellation, tmp0.y2e_1, proposedUpdate);
+              this.h2q(onCancellation, tmp0.u2j_1, proposedUpdate);
             }
             return Unit_instance;
           }
@@ -807,18 +1220,18 @@ protoOf(CancellableContinuationImpl).w2i = function (proposedUpdate, resumeMode,
     }
   }
 };
-protoOf(CancellableContinuationImpl).v2i = function (proposedUpdate, resumeMode, onCancellation, $super) {
+protoOf(CancellableContinuationImpl).m2q = function (proposedUpdate, resumeMode, onCancellation, $super) {
   onCancellation = onCancellation === VOID ? null : onCancellation;
   var tmp;
   if ($super === VOID) {
-    this.w2i(proposedUpdate, resumeMode, onCancellation);
+    this.o2q(proposedUpdate, resumeMode, onCancellation);
     tmp = Unit_instance;
   } else {
-    tmp = $super.w2i.call(this, proposedUpdate, resumeMode, onCancellation);
+    tmp = $super.o2q.call(this, proposedUpdate, resumeMode, onCancellation);
   }
   return tmp;
 };
-protoOf(CancellableContinuationImpl).i2i = function () {
+protoOf(CancellableContinuationImpl).b2q = function () {
   var tmp0_elvis_lhs = _get_parentHandle__f8dcex(this);
   var tmp;
   if (tmp0_elvis_lhs == null) {
@@ -827,33 +1240,54 @@ protoOf(CancellableContinuationImpl).i2i = function () {
     tmp = tmp0_elvis_lhs;
   }
   var handle = tmp;
-  handle.l2i();
-  this.l2h_1.kotlinx$atomicfu$value = NonDisposableHandle_instance;
+  handle.h2m();
+  this.i2n_1.kotlinx$atomicfu$value = NonDisposableHandle_instance;
 };
-protoOf(CancellableContinuationImpl).t2i = function (state) {
+protoOf(CancellableContinuationImpl).t2o = function (value, idempotent, onCancellation) {
+  return tryResumeImpl(this, value, idempotent, onCancellation);
+};
+protoOf(CancellableContinuationImpl).p2m = function (exception) {
+  return tryResumeImpl(this, new CompletedExceptionally(exception), null, null);
+};
+protoOf(CancellableContinuationImpl).q2m = function (token) {
+  // Inline function 'kotlinx.coroutines.assert' call
+  dispatchResume(this, this.l2p_1);
+};
+protoOf(CancellableContinuationImpl).x2o = function (_this__u8e3s4, value) {
+  var tmp = this.e2n_1;
+  var dc = tmp instanceof DispatchedContinuation ? tmp : null;
+  var tmp_0;
+  if ((dc == null ? null : dc.c2p_1) === _this__u8e3s4) {
+    tmp_0 = 4;
+  } else {
+    tmp_0 = this.l2p_1;
+  }
+  this.m2q(value, tmp_0);
+};
+protoOf(CancellableContinuationImpl).k2q = function (state) {
   var tmp;
   if (state instanceof CompletedContinuation) {
-    tmp = state.z2h_1;
+    tmp = state.s2p_1;
   } else {
     tmp = state;
   }
   return tmp;
 };
-protoOf(CancellableContinuationImpl).b2j = function (state) {
-  var tmp20_safe_receiver = protoOf(DispatchedTask).b2j.call(this, state);
+protoOf(CancellableContinuationImpl).u2q = function (state) {
+  var tmp20_safe_receiver = protoOf(DispatchedTask).u2q.call(this, state);
   var tmp;
   if (tmp20_safe_receiver == null) {
     tmp = null;
   } else {
     // Inline function 'kotlin.let' call
-    tmp = recoverStackTrace(tmp20_safe_receiver, this.h2h_1);
+    tmp = recoverStackTrace(tmp20_safe_receiver, this.e2n_1);
   }
   return tmp;
 };
 protoOf(CancellableContinuationImpl).toString = function () {
-  return this.c2j() + '(' + toDebugString(this.h2h_1) + '){' + _get_stateDebugRepresentation__bf18u4(this) + '}@' + get_hexAddress(this);
+  return this.v2q() + '(' + toDebugString(this.e2n_1) + '){' + _get_stateDebugRepresentation__bf18u4(this) + '}@' + get_hexAddress(this);
 };
-protoOf(CancellableContinuationImpl).c2j = function () {
+protoOf(CancellableContinuationImpl).v2q = function () {
   return 'CancellableContinuation';
 };
 function NotCompleted() {
@@ -872,51 +1306,51 @@ function CompletedContinuation(result, cancelHandler, onCancellation, idempotent
   onCancellation = onCancellation === VOID ? null : onCancellation;
   idempotentResume = idempotentResume === VOID ? null : idempotentResume;
   cancelCause = cancelCause === VOID ? null : cancelCause;
-  this.z2h_1 = result;
-  this.a2i_1 = cancelHandler;
-  this.b2i_1 = onCancellation;
-  this.c2i_1 = idempotentResume;
-  this.d2i_1 = cancelCause;
+  this.s2p_1 = result;
+  this.t2p_1 = cancelHandler;
+  this.u2p_1 = onCancellation;
+  this.v2p_1 = idempotentResume;
+  this.w2p_1 = cancelCause;
 }
-protoOf(CompletedContinuation).f2i = function () {
-  return !(this.d2i_1 == null);
+protoOf(CompletedContinuation).y2p = function () {
+  return !(this.w2p_1 == null);
 };
-protoOf(CompletedContinuation).o2i = function (cont, cause) {
-  var tmp21_safe_receiver = this.a2i_1;
+protoOf(CompletedContinuation).f2q = function (cont, cause) {
+  var tmp21_safe_receiver = this.t2p_1;
   if (tmp21_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
-    cont.e2i(tmp21_safe_receiver, cause);
+    cont.x2p(tmp21_safe_receiver, cause);
   }
-  var tmp22_safe_receiver = this.b2i_1;
+  var tmp22_safe_receiver = this.u2p_1;
   if (tmp22_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
-    cont.q2i(tmp22_safe_receiver, cause, this.z2h_1);
+    cont.h2q(tmp22_safe_receiver, cause, this.s2p_1);
   }
 };
-protoOf(CompletedContinuation).f2j = function (result, cancelHandler, onCancellation, idempotentResume, cancelCause) {
+protoOf(CompletedContinuation).y2q = function (result, cancelHandler, onCancellation, idempotentResume, cancelCause) {
   return new CompletedContinuation(result, cancelHandler, onCancellation, idempotentResume, cancelCause);
 };
-protoOf(CompletedContinuation).g2i = function (result, cancelHandler, onCancellation, idempotentResume, cancelCause, $super) {
-  result = result === VOID ? this.z2h_1 : result;
-  cancelHandler = cancelHandler === VOID ? this.a2i_1 : cancelHandler;
-  onCancellation = onCancellation === VOID ? this.b2i_1 : onCancellation;
-  idempotentResume = idempotentResume === VOID ? this.c2i_1 : idempotentResume;
-  cancelCause = cancelCause === VOID ? this.d2i_1 : cancelCause;
-  return $super === VOID ? this.f2j(result, cancelHandler, onCancellation, idempotentResume, cancelCause) : $super.f2j.call(this, result, cancelHandler, onCancellation, idempotentResume, cancelCause);
+protoOf(CompletedContinuation).z2p = function (result, cancelHandler, onCancellation, idempotentResume, cancelCause, $super) {
+  result = result === VOID ? this.s2p_1 : result;
+  cancelHandler = cancelHandler === VOID ? this.t2p_1 : cancelHandler;
+  onCancellation = onCancellation === VOID ? this.u2p_1 : onCancellation;
+  idempotentResume = idempotentResume === VOID ? this.v2p_1 : idempotentResume;
+  cancelCause = cancelCause === VOID ? this.w2p_1 : cancelCause;
+  return $super === VOID ? this.y2q(result, cancelHandler, onCancellation, idempotentResume, cancelCause) : $super.y2q.call(this, result, cancelHandler, onCancellation, idempotentResume, cancelCause);
 };
 protoOf(CompletedContinuation).toString = function () {
-  return 'CompletedContinuation(result=' + toString_0(this.z2h_1) + ', cancelHandler=' + toString_0(this.a2i_1) + ', onCancellation=' + toString_0(this.b2i_1) + ', idempotentResume=' + toString_0(this.c2i_1) + ', cancelCause=' + toString_0(this.d2i_1) + ')';
+  return 'CompletedContinuation(result=' + toString_0(this.s2p_1) + ', cancelHandler=' + toString_0(this.t2p_1) + ', onCancellation=' + toString_0(this.u2p_1) + ', idempotentResume=' + toString_0(this.v2p_1) + ', cancelCause=' + toString_0(this.w2p_1) + ')';
 };
 protoOf(CompletedContinuation).hashCode = function () {
-  var result = this.z2h_1 == null ? 0 : hashCode(this.z2h_1);
-  result = imul(result, 31) + (this.a2i_1 == null ? 0 : hashCode(this.a2i_1)) | 0;
-  result = imul(result, 31) + (this.b2i_1 == null ? 0 : hashCode(this.b2i_1)) | 0;
-  result = imul(result, 31) + (this.c2i_1 == null ? 0 : hashCode(this.c2i_1)) | 0;
-  result = imul(result, 31) + (this.d2i_1 == null ? 0 : hashCode(this.d2i_1)) | 0;
+  var result = this.s2p_1 == null ? 0 : hashCode(this.s2p_1);
+  result = imul(result, 31) + (this.t2p_1 == null ? 0 : hashCode(this.t2p_1)) | 0;
+  result = imul(result, 31) + (this.u2p_1 == null ? 0 : hashCode(this.u2p_1)) | 0;
+  result = imul(result, 31) + (this.v2p_1 == null ? 0 : hashCode(this.v2p_1)) | 0;
+  result = imul(result, 31) + (this.w2p_1 == null ? 0 : hashCode(this.w2p_1)) | 0;
   return result;
 };
 protoOf(CompletedContinuation).equals = function (other) {
@@ -925,33 +1359,40 @@ protoOf(CompletedContinuation).equals = function (other) {
   if (!(other instanceof CompletedContinuation))
     return false;
   var tmp0_other_with_cast = other instanceof CompletedContinuation ? other : THROW_CCE();
-  if (!equals(this.z2h_1, tmp0_other_with_cast.z2h_1))
+  if (!equals(this.s2p_1, tmp0_other_with_cast.s2p_1))
     return false;
-  if (!equals(this.a2i_1, tmp0_other_with_cast.a2i_1))
+  if (!equals(this.t2p_1, tmp0_other_with_cast.t2p_1))
     return false;
-  if (!equals(this.b2i_1, tmp0_other_with_cast.b2i_1))
+  if (!equals(this.u2p_1, tmp0_other_with_cast.u2p_1))
     return false;
-  if (!equals(this.c2i_1, tmp0_other_with_cast.c2i_1))
+  if (!equals(this.v2p_1, tmp0_other_with_cast.v2p_1))
     return false;
-  if (!equals(this.d2i_1, tmp0_other_with_cast.d2i_1))
+  if (!equals(this.w2p_1, tmp0_other_with_cast.w2p_1))
     return false;
   return true;
 };
 function ChildContinuation(child) {
   JobNode.call(this);
-  this.k2j_1 = child;
+  this.d2r_1 = child;
 }
-protoOf(ChildContinuation).l2j = function () {
+protoOf(ChildContinuation).l2m = function () {
   return true;
 };
-protoOf(ChildContinuation).o2h = function (cause) {
-  this.k2j_1.p2i(this.k2j_1.r2i(this.q2j()));
+protoOf(ChildContinuation).i2m = function (cause) {
+  this.d2r_1.g2q(this.d2r_1.i2q(this.v2m()));
 };
+var properties_initialized_CancellableContinuationImpl_kt_xtzb03;
+function _init_properties_CancellableContinuationImpl_kt__6rrtdd() {
+  if (!properties_initialized_CancellableContinuationImpl_kt_xtzb03) {
+    properties_initialized_CancellableContinuationImpl_kt_xtzb03 = true;
+    RESUME_TOKEN = new Symbol('RESUME_TOKEN');
+  }
+}
 function recoverResult(state, uCont) {
   var tmp;
   if (state instanceof CompletedExceptionally) {
     // Inline function 'kotlin.Companion.failure' call
-    var exception = recoverStackTrace(state.y2e_1, uCont);
+    var exception = recoverStackTrace(state.u2j_1, uCont);
     tmp = _Result___init__impl__xyqfz8(createFailure(exception));
   } else {
     // Inline function 'kotlin.Companion.success' call
@@ -961,24 +1402,24 @@ function recoverResult(state, uCont) {
 }
 function CompletedExceptionally(cause, handled) {
   handled = handled === VOID ? false : handled;
-  this.y2e_1 = cause;
-  this.z2e_1 = atomic$boolean$1(handled);
+  this.u2j_1 = cause;
+  this.v2j_1 = atomic$boolean$1(handled);
 }
-protoOf(CompletedExceptionally).a2f = function () {
-  return this.z2e_1.kotlinx$atomicfu$value;
+protoOf(CompletedExceptionally).w2j = function () {
+  return this.v2j_1.kotlinx$atomicfu$value;
 };
-protoOf(CompletedExceptionally).h2i = function () {
-  return this.z2e_1.atomicfu$compareAndSet(false, true);
+protoOf(CompletedExceptionally).a2q = function () {
+  return this.v2j_1.atomicfu$compareAndSet(false, true);
 };
 protoOf(CompletedExceptionally).toString = function () {
-  return get_classSimpleName(this) + '[' + this.y2e_1.toString() + ']';
+  return get_classSimpleName(this) + '[' + this.u2j_1.toString() + ']';
 };
 function CancelledContinuation(continuation, cause, handled) {
   CompletedExceptionally.call(this, cause == null ? CancellationException_init_$Create$('Continuation ' + toString(continuation) + ' was cancelled normally') : cause, handled);
-  this.z2i_1 = atomic$boolean$1(false);
+  this.s2q_1 = atomic$boolean$1(false);
 }
-protoOf(CancelledContinuation).a2j = function () {
-  return this.z2i_1.atomicfu$compareAndSet(false, true);
+protoOf(CancelledContinuation).t2q = function () {
+  return this.s2q_1.atomicfu$compareAndSet(false, true);
 };
 function toState(_this__u8e3s4, caller) {
   // Inline function 'kotlin.getOrElse' call
@@ -1020,27 +1461,27 @@ function CoroutineDispatcher() {
   Key_getInstance();
   AbstractCoroutineContextElement.call(this, Key_instance);
 }
-protoOf(CoroutineDispatcher).y2j = function (context) {
+protoOf(CoroutineDispatcher).f2r = function (context) {
   return true;
 };
-protoOf(CoroutineDispatcher).w8 = function (continuation) {
+protoOf(CoroutineDispatcher).b9 = function (continuation) {
   return new DispatchedContinuation(this, continuation);
 };
-protoOf(CoroutineDispatcher).x8 = function (continuation) {
+protoOf(CoroutineDispatcher).c9 = function (continuation) {
   var dispatched = continuation instanceof DispatchedContinuation ? continuation : THROW_CCE();
-  dispatched.a2k();
+  dispatched.h2r();
 };
 protoOf(CoroutineDispatcher).toString = function () {
   return get_classSimpleName(this) + '@' + get_hexAddress(this);
 };
 function handleCoroutineException(context, exception) {
   try {
-    var tmp23_safe_receiver = context.v8(Key_instance_1);
+    var tmp23_safe_receiver = context.a9(Key_instance_1);
     if (tmp23_safe_receiver == null)
       null;
     else {
       // Inline function 'kotlin.let' call
-      tmp23_safe_receiver.b2k(context, exception);
+      tmp23_safe_receiver.i2r(context, exception);
       return Unit_instance;
     }
   } catch ($p) {
@@ -1070,12 +1511,15 @@ function handlerException(originalException, thrownException) {
 }
 function CoroutineScope() {
 }
+function MainScope() {
+  return new ContextScope(SupervisorJob().jg(Dispatchers_getInstance().n2r()));
+}
 function coroutineScope(block, $completion) {
-  var coroutine = new ScopeCoroutine($completion.o8(), $completion);
+  var coroutine = new ScopeCoroutine($completion.t8(), $completion);
   return startUndispatchedOrReturn(coroutine, coroutine, block);
 }
 function CoroutineScope_0(context) {
-  return new ContextScope(!(context.v8(Key_instance_2) == null) ? context : context.eg(Job()));
+  return new ContextScope(!(context.a9(Key_instance_2) == null) ? context : context.jg(Job_0()));
 }
 var static_init_called;
 function static_init() {
@@ -1094,9 +1538,9 @@ var CoroutineStart_UNDISPATCHED_instance;
 function CoroutineStart(name, ordinal) {
   Enum.call(this, name, ordinal);
 }
-protoOf(CoroutineStart).j2f = function (block, receiver, completion) {
+protoOf(CoroutineStart).f2k = function (block, receiver, completion) {
   var tmp;
-  switch (this.j2_1) {
+  switch (this.k2_1) {
     case 0:
       startCoroutineCancellable(block, receiver, completion);
       tmp = Unit_instance;
@@ -1118,7 +1562,7 @@ protoOf(CoroutineStart).j2f = function (block, receiver, completion) {
   }
   return tmp;
 };
-protoOf(CoroutineStart).l2g = function () {
+protoOf(CoroutineStart).l2n = function () {
   return this === CoroutineStart_LAZY_getInstance();
 };
 function CoroutineStart_DEFAULT_getInstance() {
@@ -1133,17 +1577,34 @@ function CoroutineStart_UNDISPATCHED_getInstance() {
   static_init();
   return CoroutineStart_UNDISPATCHED_instance;
 }
+function delay(timeMillis, $completion) {
+  if (compare(timeMillis, new Long(0, 0)) <= 0)
+    return Unit_instance;
+  var cancellable = new CancellableContinuationImpl(intercepted($completion), 1);
+  cancellable.j2n();
+  if (compare(timeMillis, new Long(-1, 2147483647)) < 0) {
+    get_delay(cancellable.t8()).o2r(timeMillis, cancellable);
+  }
+  return cancellable.k2n();
+}
+function Delay() {
+}
+function get_delay(_this__u8e3s4) {
+  var tmp = _this__u8e3s4.a9(Key_instance);
+  var tmp0_elvis_lhs = (!(tmp == null) ? isInterface(tmp, Delay) : false) ? tmp : null;
+  return tmp0_elvis_lhs == null ? get_DefaultDelay() : tmp0_elvis_lhs;
+}
 function delta($this, unconfined) {
   return unconfined ? new Long(0, 1) : new Long(1, 0);
 }
 function EventLoop() {
   CoroutineDispatcher.call(this);
-  this.d2k_1 = new Long(0, 0);
-  this.e2k_1 = false;
-  this.f2k_1 = null;
+  this.q2r_1 = new Long(0, 0);
+  this.r2r_1 = false;
+  this.s2r_1 = null;
 }
-protoOf(EventLoop).g2k = function () {
-  var tmp0_elvis_lhs = this.f2k_1;
+protoOf(EventLoop).t2r = function () {
+  var tmp0_elvis_lhs = this.s2r_1;
   var tmp;
   if (tmp0_elvis_lhs == null) {
     return false;
@@ -1151,7 +1612,7 @@ protoOf(EventLoop).g2k = function () {
     tmp = tmp0_elvis_lhs;
   }
   var queue = tmp;
-  var tmp1_elvis_lhs = queue.he();
+  var tmp1_elvis_lhs = queue.me();
   var tmp_0;
   if (tmp1_elvis_lhs == null) {
     return false;
@@ -1159,58 +1620,58 @@ protoOf(EventLoop).g2k = function () {
     tmp_0 = tmp1_elvis_lhs;
   }
   var task = tmp_0;
-  task.d2j();
+  task.w2q();
   return true;
 };
-protoOf(EventLoop).h2k = function (task) {
-  var tmp0_elvis_lhs = this.f2k_1;
+protoOf(EventLoop).u2r = function (task) {
+  var tmp0_elvis_lhs = this.s2r_1;
   var tmp;
   if (tmp0_elvis_lhs == null) {
     // Inline function 'kotlin.also' call
     var this_0 = ArrayDeque_init_$Create$();
-    this.f2k_1 = this_0;
+    this.s2r_1 = this_0;
     tmp = this_0;
   } else {
     tmp = tmp0_elvis_lhs;
   }
   var queue = tmp;
-  queue.fe(task);
+  queue.ke(task);
 };
-protoOf(EventLoop).i2k = function () {
-  return compare(this.d2k_1, delta(this, true)) >= 0;
+protoOf(EventLoop).v2r = function () {
+  return compare(this.q2r_1, delta(this, true)) >= 0;
 };
-protoOf(EventLoop).j2k = function () {
-  var tmp27_safe_receiver = this.f2k_1;
+protoOf(EventLoop).w2r = function () {
+  var tmp27_safe_receiver = this.s2r_1;
   var tmp0_elvis_lhs = tmp27_safe_receiver == null ? null : tmp27_safe_receiver.r();
   return tmp0_elvis_lhs == null ? true : tmp0_elvis_lhs;
 };
-protoOf(EventLoop).k2k = function (unconfined) {
-  this.d2k_1 = add(this.d2k_1, delta(this, unconfined));
+protoOf(EventLoop).x2r = function (unconfined) {
+  this.q2r_1 = add(this.q2r_1, delta(this, unconfined));
   if (!unconfined)
-    this.e2k_1 = true;
+    this.r2r_1 = true;
 };
-protoOf(EventLoop).l2k = function (unconfined) {
-  this.d2k_1 = subtract(this.d2k_1, delta(this, unconfined));
-  if (compare(this.d2k_1, new Long(0, 0)) > 0)
+protoOf(EventLoop).y2r = function (unconfined) {
+  this.q2r_1 = subtract(this.q2r_1, delta(this, unconfined));
+  if (compare(this.q2r_1, new Long(0, 0)) > 0)
     return Unit_instance;
   // Inline function 'kotlinx.coroutines.assert' call
-  if (this.e2k_1) {
-    this.m2k();
+  if (this.r2r_1) {
+    this.z2r();
   }
 };
-protoOf(EventLoop).m2k = function () {
+protoOf(EventLoop).z2r = function () {
 };
 function ThreadLocalEventLoop() {
   ThreadLocalEventLoop_instance = this;
-  this.n2k_1 = commonThreadLocal(new Symbol('ThreadLocalEventLoop'));
+  this.a2s_1 = commonThreadLocal(new Symbol('ThreadLocalEventLoop'));
 }
-protoOf(ThreadLocalEventLoop).o2k = function () {
-  var tmp0_elvis_lhs = this.n2k_1.q2k();
+protoOf(ThreadLocalEventLoop).b2s = function () {
+  var tmp0_elvis_lhs = this.a2s_1.d2s();
   var tmp;
   if (tmp0_elvis_lhs == null) {
     // Inline function 'kotlin.also' call
     var this_0 = createEventLoop();
-    ThreadLocalEventLoop_getInstance().n2k_1.r2k(this_0);
+    ThreadLocalEventLoop_getInstance().a2s_1.e2s(this_0);
     tmp = this_0;
   } else {
     tmp = tmp0_elvis_lhs;
@@ -1237,12 +1698,14 @@ var Key_instance_2;
 function Key_getInstance_1() {
   return Key_instance_2;
 }
-function Job(parent) {
+function Job() {
+}
+function Job_0(parent) {
   parent = parent === VOID ? null : parent;
   return new JobImpl(parent);
 }
 function get_job(_this__u8e3s4) {
-  var tmp0_elvis_lhs = _this__u8e3s4.v8(Key_instance_2);
+  var tmp0_elvis_lhs = _this__u8e3s4.a9(Key_instance_2);
   var tmp;
   if (tmp0_elvis_lhs == null) {
     // Inline function 'kotlin.error' call
@@ -1257,15 +1720,15 @@ function invokeOnCompletion(_this__u8e3s4, invokeImmediately, handler) {
   invokeImmediately = invokeImmediately === VOID ? true : invokeImmediately;
   var tmp;
   if (_this__u8e3s4 instanceof JobSupport) {
-    tmp = _this__u8e3s4.v2f(invokeImmediately, handler);
+    tmp = _this__u8e3s4.r2k(invokeImmediately, handler);
   } else {
-    var tmp_0 = handler.l2j();
-    tmp = _this__u8e3s4.u2f(tmp_0, invokeImmediately, JobNode$invoke$ref(handler));
+    var tmp_0 = handler.l2m();
+    tmp = _this__u8e3s4.q2k(tmp_0, invokeImmediately, JobNode$invoke$ref(handler));
   }
   return tmp;
 }
 function ensureActive(_this__u8e3s4) {
-  var tmp41_safe_receiver = _this__u8e3s4.v8(Key_instance_2);
+  var tmp41_safe_receiver = _this__u8e3s4.a9(Key_instance_2);
   if (tmp41_safe_receiver == null)
     null;
   else {
@@ -1274,9 +1737,9 @@ function ensureActive(_this__u8e3s4) {
 }
 function NonDisposableHandle() {
 }
-protoOf(NonDisposableHandle).l2i = function () {
+protoOf(NonDisposableHandle).h2m = function () {
 };
-protoOf(NonDisposableHandle).b2g = function (cause) {
+protoOf(NonDisposableHandle).z2k = function (cause) {
   return false;
 };
 protoOf(NonDisposableHandle).toString = function () {
@@ -1287,14 +1750,14 @@ function NonDisposableHandle_getInstance() {
   return NonDisposableHandle_instance;
 }
 function ensureActive_0(_this__u8e3s4) {
-  if (!_this__u8e3s4.t2e())
-    throw _this__u8e3s4.q2f();
+  if (!_this__u8e3s4.p2j())
+    throw _this__u8e3s4.m2k();
 }
 function ParentJob() {
 }
 function cancel(_this__u8e3s4, message, cause) {
   cause = cause === VOID ? null : cause;
-  return _this__u8e3s4.y2f(CancellationException_0(message, cause));
+  return _this__u8e3s4.v2k(CancellationException_0(message, cause));
 }
 function get_COMPLETING_ALREADY() {
   _init_properties_JobSupport_kt__68f172();
@@ -1334,37 +1797,37 @@ var EMPTY_ACTIVE;
 function JobNode() {
   LockFreeLinkedListNode.call(this);
 }
-protoOf(JobNode).q2j = function () {
-  var tmp = this.p2j_1;
+protoOf(JobNode).v2m = function () {
+  var tmp = this.u2m_1;
   if (!(tmp == null))
     return tmp;
   else {
     throwUninitializedPropertyAccessException('job');
   }
 };
-protoOf(JobNode).t2e = function () {
+protoOf(JobNode).p2j = function () {
   return true;
 };
-protoOf(JobNode).c1p = function () {
+protoOf(JobNode).b1q = function () {
   return null;
 };
-protoOf(JobNode).l2i = function () {
-  return this.q2j().w2f(this);
+protoOf(JobNode).h2m = function () {
+  return this.v2m().t2k(this);
 };
 protoOf(JobNode).toString = function () {
-  return get_classSimpleName(this) + '@' + get_hexAddress(this) + '[job@' + get_hexAddress(this.q2j()) + ']';
+  return get_classSimpleName(this) + '@' + get_hexAddress(this) + '[job@' + get_hexAddress(this.v2m()) + ']';
 };
 function unboxState(_this__u8e3s4) {
   _init_properties_JobSupport_kt__68f172();
   var tmp74_safe_receiver = _this__u8e3s4 instanceof IncompleteStateBox ? _this__u8e3s4 : null;
-  var tmp0_elvis_lhs = tmp74_safe_receiver == null ? null : tmp74_safe_receiver.s2k_1;
+  var tmp0_elvis_lhs = tmp74_safe_receiver == null ? null : tmp74_safe_receiver.f2s_1;
   return tmp0_elvis_lhs == null ? _this__u8e3s4 : tmp0_elvis_lhs;
 }
 function _set_exceptionsHolder__tqm22h($this, value) {
-  $this.w2k_1.kotlinx$atomicfu$value = value;
+  $this.j2s_1.kotlinx$atomicfu$value = value;
 }
 function _get_exceptionsHolder__nhszp($this) {
-  return $this.w2k_1.kotlinx$atomicfu$value;
+  return $this.j2s_1.kotlinx$atomicfu$value;
 }
 function allocateList($this) {
   return ArrayList_init_$Create$(4);
@@ -1374,12 +1837,12 @@ function finalizeFinishingState($this, state, proposedUpdate) {
   // Inline function 'kotlinx.coroutines.assert' call
   // Inline function 'kotlinx.coroutines.assert' call
   var tmp46_safe_receiver = proposedUpdate instanceof CompletedExceptionally ? proposedUpdate : null;
-  var proposedException = tmp46_safe_receiver == null ? null : tmp46_safe_receiver.y2e_1;
+  var proposedException = tmp46_safe_receiver == null ? null : tmp46_safe_receiver.u2j_1;
   var wasCancelling;
   // Inline function 'kotlinx.coroutines.internal.synchronized' call
   // Inline function 'kotlinx.coroutines.internal.synchronizedImpl' call
-  wasCancelling = state.x2k();
-  var exceptions = state.y2k(proposedException);
+  wasCancelling = state.k2s();
+  var exceptions = state.l2s(proposedException);
   var finalCause = getFinalRootCause($this, state, exceptions);
   if (!(finalCause == null)) {
     addSuppressedExceptions($this, finalCause, exceptions);
@@ -1387,25 +1850,25 @@ function finalizeFinishingState($this, state, proposedUpdate) {
   var finalException = finalCause;
   var finalState = finalException == null ? proposedUpdate : finalException === proposedException ? proposedUpdate : new CompletedExceptionally(finalException);
   if (!(finalException == null)) {
-    var handled = cancelParent($this, finalException) || $this.j2g(finalException);
+    var handled = cancelParent($this, finalException) || $this.h2l(finalException);
     if (handled) {
-      (finalState instanceof CompletedExceptionally ? finalState : THROW_CCE()).h2i();
+      (finalState instanceof CompletedExceptionally ? finalState : THROW_CCE()).a2q();
     }
   }
   if (!wasCancelling) {
-    $this.g2g(finalException);
+    $this.e2l(finalException);
   }
-  $this.x2e(finalState);
-  var casSuccess = $this.m2e_1.atomicfu$compareAndSet(state, boxIncomplete(finalState));
+  $this.t2j(finalState);
+  var casSuccess = $this.i2j_1.atomicfu$compareAndSet(state, boxIncomplete(finalState));
   // Inline function 'kotlinx.coroutines.assert' call
   completeStateFinalization($this, state, finalState);
   return finalState;
 }
 function getFinalRootCause($this, state, exceptions) {
   if (exceptions.r()) {
-    if (state.x2k()) {
+    if (state.k2s()) {
       // Inline function 'kotlinx.coroutines.JobSupport.defaultCancellationException' call
-      return new JobCancellationException(null == null ? $this.w2e() : null, null, $this);
+      return new JobCancellationException(null == null ? $this.s2j() : null, null, $this);
     }
     return null;
   }
@@ -1481,37 +1944,37 @@ function addSuppressedExceptions($this, rootCause, exceptions) {
 function tryFinalizeSimpleState($this, state, update) {
   // Inline function 'kotlinx.coroutines.assert' call
   // Inline function 'kotlinx.coroutines.assert' call
-  if (!$this.m2e_1.atomicfu$compareAndSet(state, boxIncomplete(update)))
+  if (!$this.i2j_1.atomicfu$compareAndSet(state, boxIncomplete(update)))
     return false;
-  $this.g2g(null);
-  $this.x2e(update);
+  $this.e2l(null);
+  $this.t2j(update);
   completeStateFinalization($this, state, update);
   return true;
 }
 function completeStateFinalization($this, state, update) {
-  var tmp47_safe_receiver = $this.l2f();
+  var tmp47_safe_receiver = $this.h2k();
   if (tmp47_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
-    tmp47_safe_receiver.l2i();
-    $this.k2f(NonDisposableHandle_instance);
+    tmp47_safe_receiver.h2m();
+    $this.g2k(NonDisposableHandle_instance);
   }
   var tmp48_safe_receiver = update instanceof CompletedExceptionally ? update : null;
-  var cause = tmp48_safe_receiver == null ? null : tmp48_safe_receiver.y2e_1;
+  var cause = tmp48_safe_receiver == null ? null : tmp48_safe_receiver.u2j_1;
   if (state instanceof JobNode) {
     try {
-      state.o2h(cause);
+      state.i2m(cause);
     } catch ($p) {
       if ($p instanceof Error) {
         var ex = $p;
-        $this.e2f(new CompletionHandlerException('Exception in completion handler ' + state.toString() + ' for ' + $this.toString(), ex));
+        $this.a2k(new CompletionHandlerException('Exception in completion handler ' + state.toString() + ' for ' + $this.toString(), ex));
       } else {
         throw $p;
       }
     }
   } else {
-    var tmp49_safe_receiver = state.c1p();
+    var tmp49_safe_receiver = state.b1q();
     if (tmp49_safe_receiver == null)
       null;
     else {
@@ -1520,23 +1983,23 @@ function completeStateFinalization($this, state, update) {
   }
 }
 function notifyCancelling($this, list, cause) {
-  $this.g2g(cause);
-  list.z2k(4);
+  $this.e2l(cause);
+  list.m2s(4);
   // Inline function 'kotlinx.coroutines.JobSupport.notifyHandlers' call
   var exception = null;
   // Inline function 'kotlinx.coroutines.internal.LockFreeLinkedListHead.forEach' call
-  var cur = list.r2j_1;
+  var cur = list.w2m_1;
   while (!equals(cur, list)) {
     var node = cur;
     var tmp;
     if (node instanceof JobNode) {
-      tmp = node.l2j();
+      tmp = node.l2m();
     } else {
       tmp = false;
     }
     if (tmp) {
       try {
-        node.o2h(cause);
+        node.i2m(cause);
       } catch ($p) {
         if ($p instanceof Error) {
           var ex = $p;
@@ -1558,33 +2021,33 @@ function notifyCancelling($this, list, cause) {
         }
       }
     }
-    cur = cur.r2j_1;
+    cur = cur.w2m_1;
   }
   var tmp51_safe_receiver = exception;
   if (tmp51_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
-    $this.e2f(tmp51_safe_receiver);
+    $this.a2k(tmp51_safe_receiver);
   }
   cancelParent($this, cause);
 }
 function cancelParent($this, cause) {
-  if ($this.h2g())
+  if ($this.f2l())
     return true;
   var isCancellation = cause instanceof CancellationException;
-  var parent = $this.l2f();
+  var parent = $this.h2k();
   if (parent === null || parent === NonDisposableHandle_instance) {
     return isCancellation;
   }
-  return parent.b2g(cause) || isCancellation;
+  return parent.z2k(cause) || isCancellation;
 }
 function notifyCompletion($this, $receiver, cause) {
-  $receiver.z2k(1);
+  $receiver.m2s(1);
   // Inline function 'kotlinx.coroutines.JobSupport.notifyHandlers' call
   var exception = null;
   // Inline function 'kotlinx.coroutines.internal.LockFreeLinkedListHead.forEach' call
-  var cur = $receiver.r2j_1;
+  var cur = $receiver.w2m_1;
   while (!equals(cur, $receiver)) {
     var node = cur;
     var tmp;
@@ -1595,7 +2058,7 @@ function notifyCompletion($this, $receiver, cause) {
     }
     if (tmp) {
       try {
-        node.o2h(cause);
+        node.i2m(cause);
       } catch ($p) {
         if ($p instanceof Error) {
           var ex = $p;
@@ -1617,29 +2080,29 @@ function notifyCompletion($this, $receiver, cause) {
         }
       }
     }
-    cur = cur.r2j_1;
+    cur = cur.w2m_1;
   }
   var tmp51_safe_receiver = exception;
   if (tmp51_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
-    $this.e2f(tmp51_safe_receiver);
+    $this.a2k(tmp51_safe_receiver);
   }
 }
 function startInternal($this, state) {
   if (state instanceof Empty) {
-    if (state.b2l_1)
+    if (state.o2s_1)
       return 0;
-    if (!$this.m2e_1.atomicfu$compareAndSet(state, get_EMPTY_ACTIVE()))
+    if (!$this.i2j_1.atomicfu$compareAndSet(state, get_EMPTY_ACTIVE()))
       return -1;
-    $this.p2f();
+    $this.l2k();
     return 1;
   } else {
     if (state instanceof InactiveNodeList) {
-      if (!$this.m2e_1.atomicfu$compareAndSet(state, state.a2l_1))
+      if (!$this.i2j_1.atomicfu$compareAndSet(state, state.n2s_1))
         return -1;
-      $this.p2f();
+      $this.l2k();
       return 1;
     } else {
       return 0;
@@ -1648,26 +2111,42 @@ function startInternal($this, state) {
 }
 function promoteEmptyToNodeList($this, state) {
   var list = new NodeList();
-  var update = state.b2l_1 ? list : new InactiveNodeList(list);
-  $this.m2e_1.atomicfu$compareAndSet(state, update);
+  var update = state.o2s_1 ? list : new InactiveNodeList(list);
+  $this.i2j_1.atomicfu$compareAndSet(state, update);
 }
 function promoteSingleToNodeList($this, state) {
-  state.w2j(new NodeList());
+  state.b2n(new NodeList());
   // Inline function 'kotlinx.coroutines.internal.LockFreeLinkedListNode.nextNode' call
-  var list = state.r2j_1;
-  $this.m2e_1.atomicfu$compareAndSet(state, list);
+  var list = state.w2m_1;
+  $this.i2j_1.atomicfu$compareAndSet(state, list);
+}
+function joinInternal($this) {
+  // Inline function 'kotlinx.coroutines.JobSupport.loopOnState' call
+  while (true) {
+    var state = $this.i2k();
+    if (!(!(state == null) ? isInterface(state, Incomplete) : false))
+      return false;
+    if (startInternal($this, state) >= 0)
+      return true;
+  }
+}
+function joinSuspend($this, $completion) {
+  var cancellable = new CancellableContinuationImpl(intercepted($completion), 1);
+  cancellable.j2n();
+  disposeOnCancellation(cancellable, invokeOnCompletion($this, VOID, new ResumeOnCompletion(cancellable)));
+  return cancellable.k2n();
 }
 function cancelMakeCompleting($this, cause) {
   // Inline function 'kotlinx.coroutines.JobSupport.loopOnState' call
   while (true) {
-    var state = $this.m2f();
+    var state = $this.i2k();
     var tmp;
     if (!(!(state == null) ? isInterface(state, Incomplete) : false)) {
       tmp = true;
     } else {
       var tmp_0;
       if (state instanceof Finishing) {
-        tmp_0 = state.c2l();
+        tmp_0 = state.p2s();
       } else {
         tmp_0 = false;
       }
@@ -1688,13 +2167,13 @@ function createCauseException($this, cause) {
     var tmp_0;
     if (cause == null) {
       // Inline function 'kotlinx.coroutines.JobSupport.defaultCancellationException' call
-      tmp_0 = new JobCancellationException(null == null ? $this.w2e() : null, null, $this);
+      tmp_0 = new JobCancellationException(null == null ? $this.s2j() : null, null, $this);
     } else {
       tmp_0 = cause;
     }
     tmp = tmp_0;
   } else {
-    tmp = ((!(cause == null) ? isInterface(cause, ParentJob) : false) ? cause : THROW_CCE()).d2g();
+    tmp = ((!(cause == null) ? isInterface(cause, ParentJob) : false) ? cause : THROW_CCE()).b2l();
   }
   return tmp;
 }
@@ -1702,14 +2181,14 @@ function makeCancelling($this, cause) {
   var causeExceptionCache = null;
   // Inline function 'kotlinx.coroutines.JobSupport.loopOnState' call
   while (true) {
-    var tmp0 = $this.m2f();
+    var tmp0 = $this.i2k();
     $l$block: {
       if (tmp0 instanceof Finishing) {
         // Inline function 'kotlinx.coroutines.internal.synchronized' call
         // Inline function 'kotlinx.coroutines.internal.synchronizedImpl' call
-        if (tmp0.d2l())
+        if (tmp0.q2s())
           return get_TOO_LATE_TO_CANCEL();
-        var wasCancelling = tmp0.x2k();
+        var wasCancelling = tmp0.k2s();
         if (!(cause == null) || !wasCancelling) {
           var tmp0_elvis_lhs = causeExceptionCache;
           var tmp;
@@ -1722,10 +2201,10 @@ function makeCancelling($this, cause) {
             tmp = tmp0_elvis_lhs;
           }
           var causeException = tmp;
-          tmp0.e2l(causeException);
+          tmp0.r2s(causeException);
         }
         // Inline function 'kotlin.takeIf' call
-        var this_1 = tmp0.f2l();
+        var this_1 = tmp0.s2s();
         var tmp_0;
         if (!wasCancelling) {
           tmp_0 = this_1;
@@ -1737,7 +2216,7 @@ function makeCancelling($this, cause) {
           null;
         else {
           // Inline function 'kotlin.let' call
-          notifyCancelling($this, tmp0.t2k_1, notifyRootCause);
+          notifyCancelling($this, tmp0.g2s_1, notifyRootCause);
         }
         return get_COMPLETING_ALREADY();
       } else {
@@ -1753,7 +2232,7 @@ function makeCancelling($this, cause) {
             tmp_1 = tmp0_elvis_lhs_0;
           }
           var causeException_0 = tmp_1;
-          if (tmp0.t2e()) {
+          if (tmp0.p2j()) {
             if (tryMakeCancelling($this, tmp0, causeException_0))
               return get_COMPLETING_ALREADY();
           } else {
@@ -1775,7 +2254,7 @@ function makeCancelling($this, cause) {
   }
 }
 function getOrPromoteCancellingList($this, state) {
-  var tmp0_elvis_lhs = state.c1p();
+  var tmp0_elvis_lhs = state.b1q();
   var tmp;
   if (tmp0_elvis_lhs == null) {
     var tmp_0;
@@ -1809,7 +2288,7 @@ function tryMakeCancelling($this, state, rootCause) {
   }
   var list = tmp;
   var cancelling = new Finishing(list, false, rootCause);
-  if (!$this.m2e_1.atomicfu$compareAndSet(state, cancelling))
+  if (!$this.i2j_1.atomicfu$compareAndSet(state, cancelling))
     return false;
   notifyCancelling($this, list, rootCause);
   return true;
@@ -1857,24 +2336,24 @@ function tryMakeCompletingSlowPath($this, state, proposedUpdate) {
   var notifyRootCause;
   // Inline function 'kotlinx.coroutines.internal.synchronized' call
   // Inline function 'kotlinx.coroutines.internal.synchronizedImpl' call
-  if (finishing.c2l())
+  if (finishing.p2s())
     return get_COMPLETING_ALREADY();
-  finishing.g2l(true);
+  finishing.t2s(true);
   if (!(finishing === state)) {
-    if (!$this.m2e_1.atomicfu$compareAndSet(state, finishing))
+    if (!$this.i2j_1.atomicfu$compareAndSet(state, finishing))
       return get_COMPLETING_RETRY();
   }
   // Inline function 'kotlinx.coroutines.assert' call
-  var wasCancelling = finishing.x2k();
+  var wasCancelling = finishing.k2s();
   var tmp65_safe_receiver = proposedUpdate instanceof CompletedExceptionally ? proposedUpdate : null;
   if (tmp65_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
-    finishing.e2l(tmp65_safe_receiver.y2e_1);
+    finishing.r2s(tmp65_safe_receiver.u2j_1);
   }
   // Inline function 'kotlin.takeIf' call
-  var this_0 = finishing.f2l();
+  var this_0 = finishing.s2s();
   var tmp_0;
   if (!wasCancelling) {
     tmp_0 = this_0;
@@ -1891,7 +2370,7 @@ function tryMakeCompletingSlowPath($this, state, proposedUpdate) {
   var child = nextChild($this, list);
   if (!(child == null) && tryWaitForChild($this, finishing, child, proposedUpdate))
     return get_COMPLETING_WAITING_CHILDREN();
-  list.z2k(2);
+  list.m2s(2);
   var anotherChild = nextChild($this, list);
   if (!(anotherChild == null) && tryWaitForChild($this, finishing, anotherChild, proposedUpdate))
     return get_COMPLETING_WAITING_CHILDREN();
@@ -1899,7 +2378,7 @@ function tryMakeCompletingSlowPath($this, state, proposedUpdate) {
 }
 function _get_exceptionOrNull__b3j7js($this, $receiver) {
   var tmp67_safe_receiver = $receiver instanceof CompletedExceptionally ? $receiver : null;
-  return tmp67_safe_receiver == null ? null : tmp67_safe_receiver.y2e_1;
+  return tmp67_safe_receiver == null ? null : tmp67_safe_receiver.u2j_1;
 }
 function tryWaitForChild($this, state, child, proposedUpdate) {
   var $this_0 = $this;
@@ -1908,7 +2387,7 @@ function tryWaitForChild($this, state, child, proposedUpdate) {
   var proposedUpdate_0 = proposedUpdate;
   $l$1: do {
     $l$0: do {
-      var handle = invokeOnCompletion(child_0.l2l_1, false, new ChildCompletion($this_0, state_0, child_0, proposedUpdate_0));
+      var handle = invokeOnCompletion(child_0.y2s_1, false, new ChildCompletion($this_0, state_0, child_0, proposedUpdate_0));
       if (!(handle === NonDisposableHandle_instance))
         return true;
       var tmp0_elvis_lhs = nextChild($this_0, child_0);
@@ -1937,29 +2416,29 @@ function continueCompleting($this, state, lastChild, proposedUpdate) {
   var waitChild = nextChild($this, lastChild);
   if (!(waitChild == null) && tryWaitForChild($this, state, waitChild, proposedUpdate))
     return Unit_instance;
-  state.t2k_1.z2k(2);
+  state.g2s_1.m2s(2);
   var waitChildAgain = nextChild($this, lastChild);
   if (!(waitChildAgain == null) && tryWaitForChild($this, state, waitChildAgain, proposedUpdate)) {
     return Unit_instance;
   }
   var finalState = finalizeFinishingState($this, state, proposedUpdate);
-  $this.d2f(finalState);
+  $this.z2j(finalState);
 }
 function nextChild($this, $receiver) {
   var cur = $receiver;
   $l$loop: while (true) {
     // Inline function 'kotlinx.coroutines.internal.LockFreeLinkedListNode.isRemoved' call
-    if (!cur.t2j_1) {
+    if (!cur.y2m_1) {
       break $l$loop;
     }
     // Inline function 'kotlinx.coroutines.internal.LockFreeLinkedListNode.prevNode' call
-    cur = cur.s2j_1;
+    cur = cur.x2m_1;
   }
   $l$loop_0: while (true) {
     // Inline function 'kotlinx.coroutines.internal.LockFreeLinkedListNode.nextNode' call
-    cur = cur.r2j_1;
+    cur = cur.w2m_1;
     // Inline function 'kotlinx.coroutines.internal.LockFreeLinkedListNode.isRemoved' call
-    if (cur.t2j_1)
+    if (cur.y2m_1)
       continue $l$loop_0;
     if (cur instanceof ChildHandleNode)
       return cur;
@@ -1970,10 +2449,10 @@ function nextChild($this, $receiver) {
 function stateString($this, state) {
   var tmp;
   if (state instanceof Finishing) {
-    tmp = state.x2k() ? 'Cancelling' : state.c2l() ? 'Completing' : 'Active';
+    tmp = state.k2s() ? 'Cancelling' : state.p2s() ? 'Completing' : 'Active';
   } else {
     if (!(state == null) ? isInterface(state, Incomplete) : false) {
-      tmp = state.t2e() ? 'Active' : 'New';
+      tmp = state.p2j() ? 'Active' : 'New';
     } else {
       if (state instanceof CompletedExceptionally) {
         tmp = 'Cancelled';
@@ -1986,36 +2465,36 @@ function stateString($this, state) {
 }
 function Finishing(list, isCompleting, rootCause) {
   SynchronizedObject.call(this);
-  this.t2k_1 = list;
-  this.u2k_1 = atomic$boolean$1(isCompleting);
-  this.v2k_1 = atomic$ref$1(rootCause);
-  this.w2k_1 = atomic$ref$1(null);
+  this.g2s_1 = list;
+  this.h2s_1 = atomic$boolean$1(isCompleting);
+  this.i2s_1 = atomic$ref$1(rootCause);
+  this.j2s_1 = atomic$ref$1(null);
 }
-protoOf(Finishing).c1p = function () {
-  return this.t2k_1;
+protoOf(Finishing).b1q = function () {
+  return this.g2s_1;
 };
-protoOf(Finishing).g2l = function (value) {
-  this.u2k_1.kotlinx$atomicfu$value = value;
+protoOf(Finishing).t2s = function (value) {
+  this.h2s_1.kotlinx$atomicfu$value = value;
 };
-protoOf(Finishing).c2l = function () {
-  return this.u2k_1.kotlinx$atomicfu$value;
+protoOf(Finishing).p2s = function () {
+  return this.h2s_1.kotlinx$atomicfu$value;
 };
-protoOf(Finishing).m2l = function (value) {
-  this.v2k_1.kotlinx$atomicfu$value = value;
+protoOf(Finishing).z2s = function (value) {
+  this.i2s_1.kotlinx$atomicfu$value = value;
 };
-protoOf(Finishing).f2l = function () {
-  return this.v2k_1.kotlinx$atomicfu$value;
+protoOf(Finishing).s2s = function () {
+  return this.i2s_1.kotlinx$atomicfu$value;
 };
-protoOf(Finishing).d2l = function () {
+protoOf(Finishing).q2s = function () {
   return _get_exceptionsHolder__nhszp(this) === get_SEALED();
 };
-protoOf(Finishing).x2k = function () {
-  return !(this.f2l() == null);
+protoOf(Finishing).k2s = function () {
+  return !(this.s2s() == null);
 };
-protoOf(Finishing).t2e = function () {
-  return this.f2l() == null;
+protoOf(Finishing).p2j = function () {
+  return this.s2s() == null;
 };
-protoOf(Finishing).y2k = function (proposedException) {
+protoOf(Finishing).l2s = function (proposedException) {
   var eh = _get_exceptionsHolder__nhszp(this);
   var tmp;
   if (eh == null) {
@@ -2037,12 +2516,12 @@ protoOf(Finishing).y2k = function (proposedException) {
     }
   }
   var list = tmp;
-  var rootCause = this.f2l();
+  var rootCause = this.s2s();
   if (rootCause == null)
     null;
   else {
     // Inline function 'kotlin.let' call
-    list.d2(0, rootCause);
+    list.e2(0, rootCause);
   }
   if (!(proposedException == null) && !equals(proposedException, rootCause)) {
     list.h(proposedException);
@@ -2050,10 +2529,10 @@ protoOf(Finishing).y2k = function (proposedException) {
   _set_exceptionsHolder__tqm22h(this, get_SEALED());
   return list;
 };
-protoOf(Finishing).e2l = function (exception) {
-  var rootCause = this.f2l();
+protoOf(Finishing).r2s = function (exception) {
+  var rootCause = this.s2s();
   if (rootCause == null) {
-    this.m2l(exception);
+    this.z2s(exception);
     return Unit_instance;
   }
   if (exception === rootCause)
@@ -2082,181 +2561,209 @@ protoOf(Finishing).e2l = function (exception) {
   }
 };
 protoOf(Finishing).toString = function () {
-  return 'Finishing[cancelling=' + this.x2k() + ', completing=' + this.c2l() + ', rootCause=' + toString_0(this.f2l()) + ', exceptions=' + toString_0(_get_exceptionsHolder__nhszp(this)) + ', list=' + this.t2k_1.toString() + ']';
+  return 'Finishing[cancelling=' + this.k2s() + ', completing=' + this.p2s() + ', rootCause=' + toString_0(this.s2s()) + ', exceptions=' + toString_0(_get_exceptionsHolder__nhszp(this)) + ', list=' + this.g2s_1.toString() + ']';
 };
 function ChildCompletion(parent, state, child, proposedUpdate) {
   JobNode.call(this);
-  this.r2l_1 = parent;
-  this.s2l_1 = state;
-  this.t2l_1 = child;
-  this.u2l_1 = proposedUpdate;
+  this.e2t_1 = parent;
+  this.f2t_1 = state;
+  this.g2t_1 = child;
+  this.h2t_1 = proposedUpdate;
 }
-protoOf(ChildCompletion).l2j = function () {
+protoOf(ChildCompletion).l2m = function () {
   return false;
 };
-protoOf(ChildCompletion).o2h = function (cause) {
-  continueCompleting(this.r2l_1, this.s2l_1, this.t2l_1, this.u2l_1);
+protoOf(ChildCompletion).i2m = function (cause) {
+  continueCompleting(this.e2t_1, this.f2t_1, this.g2t_1, this.h2t_1);
 };
+function AwaitContinuation(delegate, job) {
+  CancellableContinuationImpl.call(this, delegate, 1);
+  this.o2t_1 = job;
+}
+protoOf(AwaitContinuation).i2q = function (parent) {
+  var state = this.o2t_1.i2k();
+  if (state instanceof Finishing) {
+    var tmp73_safe_receiver = state.s2s();
+    if (tmp73_safe_receiver == null)
+      null;
+    else {
+      // Inline function 'kotlin.let' call
+      return tmp73_safe_receiver;
+    }
+  }
+  if (state instanceof CompletedExceptionally)
+    return state.u2j_1;
+  return parent.m2k();
+};
+protoOf(AwaitContinuation).v2q = function () {
+  return 'AwaitContinuation';
+};
+function awaitSuspend($this, $completion) {
+  var cont = new AwaitContinuation(intercepted($completion), $this);
+  cont.j2n();
+  disposeOnCancellation(cont, invokeOnCompletion($this, VOID, new ResumeAwaitOnCompletion(cont)));
+  return cont.k2n();
+}
 function JobSupport$_get_children_$slambda_k839f8(this$0, resultContinuation) {
-  this.d2m_1 = this$0;
+  this.x2t_1 = this$0;
   CoroutineImpl.call(this, resultContinuation);
 }
-protoOf(JobSupport$_get_children_$slambda_k839f8).i2m = function ($this$sequence, $completion) {
-  var tmp = this.j2m($this$sequence, $completion);
-  tmp.k8_1 = Unit_instance;
-  tmp.l8_1 = null;
-  return tmp.q8();
+protoOf(JobSupport$_get_children_$slambda_k839f8).c2u = function ($this$sequence, $completion) {
+  var tmp = this.d2u($this$sequence, $completion);
+  tmp.p8_1 = Unit_instance;
+  tmp.q8_1 = null;
+  return tmp.v8();
 };
-protoOf(JobSupport$_get_children_$slambda_k839f8).d9 = function (p1, $completion) {
-  return this.i2m(p1 instanceof SequenceScope ? p1 : THROW_CCE(), $completion);
+protoOf(JobSupport$_get_children_$slambda_k839f8).i9 = function (p1, $completion) {
+  return this.c2u(p1 instanceof SequenceScope ? p1 : THROW_CCE(), $completion);
 };
-protoOf(JobSupport$_get_children_$slambda_k839f8).q8 = function () {
-  var suspendResult = this.k8_1;
+protoOf(JobSupport$_get_children_$slambda_k839f8).v8 = function () {
+  var suspendResult = this.p8_1;
   $sm: do
     try {
-      var tmp = this.i8_1;
+      var tmp = this.n8_1;
       switch (tmp) {
         case 0:
-          this.j8_1 = 8;
-          var state = this.d2m_1.m2f();
+          this.o8_1 = 8;
+          var state = this.x2t_1.i2k();
           if (state instanceof ChildHandleNode) {
-            this.i8_1 = 6;
-            suspendResult = this.e2m_1.kf(state.l2l_1, this);
+            this.n8_1 = 6;
+            suspendResult = this.y2t_1.pf(state.y2s_1, this);
             if (suspendResult === get_COROUTINE_SUSPENDED()) {
               return suspendResult;
             }
             continue $sm;
           } else {
             if (!(state == null) ? isInterface(state, Incomplete) : false) {
-              var tmp68_safe_receiver = state.c1p();
+              var tmp68_safe_receiver = state.b1q();
               if (tmp68_safe_receiver == null) {
-                this.f2m_1 = null;
-                this.i8_1 = 5;
+                this.z2t_1 = null;
+                this.n8_1 = 5;
                 continue $sm;
               } else {
-                this.h2m_1 = tmp68_safe_receiver;
-                this.g2m_1 = this.h2m_1.r2j_1;
-                this.i8_1 = 1;
+                this.b2u_1 = tmp68_safe_receiver;
+                this.a2u_1 = this.b2u_1.w2m_1;
+                this.n8_1 = 1;
                 continue $sm;
               }
             } else {
-              this.i8_1 = 7;
+              this.n8_1 = 7;
               continue $sm;
             }
           }
 
         case 1:
-          if (!!equals(this.g2m_1, this.h2m_1)) {
-            this.i8_1 = 4;
+          if (!!equals(this.a2u_1, this.b2u_1)) {
+            this.n8_1 = 4;
             continue $sm;
           }
 
-          var it = this.g2m_1;
+          var it = this.a2u_1;
           if (it instanceof ChildHandleNode) {
-            this.i8_1 = 2;
-            suspendResult = this.e2m_1.kf(it.l2l_1, this);
+            this.n8_1 = 2;
+            suspendResult = this.y2t_1.pf(it.y2s_1, this);
             if (suspendResult === get_COROUTINE_SUSPENDED()) {
               return suspendResult;
             }
             continue $sm;
           } else {
-            this.i8_1 = 3;
+            this.n8_1 = 3;
             continue $sm;
           }
 
         case 2:
-          this.i8_1 = 3;
+          this.n8_1 = 3;
           continue $sm;
         case 3:
-          this.g2m_1 = this.g2m_1.r2j_1;
-          this.i8_1 = 1;
+          this.a2u_1 = this.a2u_1.w2m_1;
+          this.n8_1 = 1;
           continue $sm;
         case 4:
           var tmp_0 = this;
-          tmp_0.f2m_1 = Unit_instance;
-          this.i8_1 = 5;
+          tmp_0.z2t_1 = Unit_instance;
+          this.n8_1 = 5;
           continue $sm;
         case 5:
-          this.i8_1 = 7;
+          this.n8_1 = 7;
           continue $sm;
         case 6:
-          this.i8_1 = 7;
+          this.n8_1 = 7;
           continue $sm;
         case 7:
           return Unit_instance;
         case 8:
-          throw this.l8_1;
+          throw this.q8_1;
       }
     } catch ($p) {
       var e = $p;
-      if (this.j8_1 === 8) {
+      if (this.o8_1 === 8) {
         throw e;
       } else {
-        this.i8_1 = this.j8_1;
-        this.l8_1 = e;
+        this.n8_1 = this.o8_1;
+        this.q8_1 = e;
       }
     }
    while (true);
 };
-protoOf(JobSupport$_get_children_$slambda_k839f8).j2m = function ($this$sequence, completion) {
-  var i = new JobSupport$_get_children_$slambda_k839f8(this.d2m_1, completion);
-  i.e2m_1 = $this$sequence;
+protoOf(JobSupport$_get_children_$slambda_k839f8).d2u = function ($this$sequence, completion) {
+  var i = new JobSupport$_get_children_$slambda_k839f8(this.x2t_1, completion);
+  i.y2t_1 = $this$sequence;
   return i;
 };
 function JobSupport$_get_children_$slambda_k839f8_0(this$0, resultContinuation) {
   var i = new JobSupport$_get_children_$slambda_k839f8(this$0, resultContinuation);
   return constructCallableReference(function ($this$sequence, $completion) {
-    return i.i2m($this$sequence, $completion);
+    return i.c2u($this$sequence, $completion);
   }, 1);
 }
 function JobSupport(active) {
-  this.m2e_1 = atomic$ref$1(active ? get_EMPTY_ACTIVE() : get_EMPTY_NEW());
-  this.n2e_1 = atomic$ref$1(null);
+  this.i2j_1 = atomic$ref$1(active ? get_EMPTY_ACTIVE() : get_EMPTY_NEW());
+  this.j2j_1 = atomic$ref$1(null);
 }
 protoOf(JobSupport).x = function () {
   return Key_instance_2;
 };
-protoOf(JobSupport).k2f = function (value) {
-  this.n2e_1.kotlinx$atomicfu$value = value;
+protoOf(JobSupport).g2k = function (value) {
+  this.j2j_1.kotlinx$atomicfu$value = value;
 };
-protoOf(JobSupport).l2f = function () {
-  return this.n2e_1.kotlinx$atomicfu$value;
+protoOf(JobSupport).h2k = function () {
+  return this.j2j_1.kotlinx$atomicfu$value;
 };
-protoOf(JobSupport).o2e = function (parent) {
+protoOf(JobSupport).k2j = function (parent) {
   // Inline function 'kotlinx.coroutines.assert' call
   if (parent == null) {
-    this.k2f(NonDisposableHandle_instance);
+    this.g2k(NonDisposableHandle_instance);
     return Unit_instance;
   }
-  parent.o2f();
-  var handle = parent.f2g(this);
-  this.k2f(handle);
-  if (this.n2f()) {
-    handle.l2i();
-    this.k2f(NonDisposableHandle_instance);
+  parent.k2k();
+  var handle = parent.d2l(this);
+  this.g2k(handle);
+  if (this.j2k()) {
+    handle.h2m();
+    this.g2k(NonDisposableHandle_instance);
   }
 };
-protoOf(JobSupport).m2f = function () {
-  return this.m2e_1.kotlinx$atomicfu$value;
+protoOf(JobSupport).i2k = function () {
+  return this.i2j_1.kotlinx$atomicfu$value;
 };
-protoOf(JobSupport).t2e = function () {
-  var state = this.m2f();
+protoOf(JobSupport).p2j = function () {
+  var state = this.i2k();
   var tmp;
   if (!(state == null) ? isInterface(state, Incomplete) : false) {
-    tmp = state.t2e();
+    tmp = state.p2j();
   } else {
     tmp = false;
   }
   return tmp;
 };
-protoOf(JobSupport).n2f = function () {
-  var tmp = this.m2f();
+protoOf(JobSupport).j2k = function () {
+  var tmp = this.i2k();
   return !(!(tmp == null) ? isInterface(tmp, Incomplete) : false);
 };
-protoOf(JobSupport).o2f = function () {
+protoOf(JobSupport).k2k = function () {
   // Inline function 'kotlinx.coroutines.JobSupport.loopOnState' call
   while (true) {
-    var state = this.m2f();
+    var state = this.i2k();
     var tmp52_subject = startInternal(this, state);
     if (tmp52_subject === 0)
       return false;
@@ -2264,14 +2771,14 @@ protoOf(JobSupport).o2f = function () {
       return true;
   }
 };
-protoOf(JobSupport).p2f = function () {
+protoOf(JobSupport).l2k = function () {
 };
-protoOf(JobSupport).q2f = function () {
-  var state = this.m2f();
+protoOf(JobSupport).m2k = function () {
+  var state = this.i2k();
   var tmp;
   if (state instanceof Finishing) {
-    var tmp54_safe_receiver = state.f2l();
-    var tmp0_elvis_lhs = tmp54_safe_receiver == null ? null : this.r2f(tmp54_safe_receiver, get_classSimpleName(this) + ' is cancelling');
+    var tmp54_safe_receiver = state.s2s();
+    var tmp0_elvis_lhs = tmp54_safe_receiver == null ? null : this.n2k(tmp54_safe_receiver, get_classSimpleName(this) + ' is cancelling');
     var tmp_0;
     if (tmp0_elvis_lhs == null) {
       // Inline function 'kotlin.error' call
@@ -2288,7 +2795,7 @@ protoOf(JobSupport).q2f = function () {
       throw IllegalStateException_init_$Create$(toString(message_0));
     } else {
       if (state instanceof CompletedExceptionally) {
-        tmp = this.s2f(state.y2e_1);
+        tmp = this.o2k(state.u2j_1);
       } else {
         tmp = new JobCancellationException(get_classSimpleName(this) + ' has completed normally', null, this);
       }
@@ -2296,44 +2803,44 @@ protoOf(JobSupport).q2f = function () {
   }
   return tmp;
 };
-protoOf(JobSupport).r2f = function (_this__u8e3s4, message) {
+protoOf(JobSupport).n2k = function (_this__u8e3s4, message) {
   var tmp0_elvis_lhs = _this__u8e3s4 instanceof CancellationException ? _this__u8e3s4 : null;
   var tmp;
   if (tmp0_elvis_lhs == null) {
     // Inline function 'kotlinx.coroutines.JobSupport.defaultCancellationException' call
-    tmp = new JobCancellationException(message == null ? this.w2e() : message, _this__u8e3s4, this);
+    tmp = new JobCancellationException(message == null ? this.s2j() : message, _this__u8e3s4, this);
   } else {
     tmp = tmp0_elvis_lhs;
   }
   return tmp;
 };
-protoOf(JobSupport).s2f = function (_this__u8e3s4, message, $super) {
+protoOf(JobSupport).o2k = function (_this__u8e3s4, message, $super) {
   message = message === VOID ? null : message;
-  return $super === VOID ? this.r2f(_this__u8e3s4, message) : $super.r2f.call(this, _this__u8e3s4, message);
+  return $super === VOID ? this.n2k(_this__u8e3s4, message) : $super.n2k.call(this, _this__u8e3s4, message);
 };
-protoOf(JobSupport).t2f = function (handler) {
-  return this.v2f(true, new InvokeOnCompletion(handler));
+protoOf(JobSupport).p2k = function (handler) {
+  return this.r2k(true, new InvokeOnCompletion(handler));
 };
-protoOf(JobSupport).u2f = function (onCancelling, invokeImmediately, handler) {
+protoOf(JobSupport).q2k = function (onCancelling, invokeImmediately, handler) {
   var tmp;
   if (onCancelling) {
     tmp = new InvokeOnCancelling(handler);
   } else {
     tmp = new InvokeOnCompletion(handler);
   }
-  return this.v2f(invokeImmediately, tmp);
+  return this.r2k(invokeImmediately, tmp);
 };
-protoOf(JobSupport).v2f = function (invokeImmediately, node) {
-  node.p2j_1 = this;
+protoOf(JobSupport).r2k = function (invokeImmediately, node) {
+  node.u2m_1 = this;
   var tmp$ret$0;
   $l$block_1: {
     // Inline function 'kotlinx.coroutines.JobSupport.tryPutNodeIntoList' call
     // Inline function 'kotlinx.coroutines.JobSupport.loopOnState' call
     while (true) {
-      var state = this.m2f();
+      var state = this.i2k();
       if (state instanceof Empty) {
-        if (state.b2l_1) {
-          if (this.m2e_1.atomicfu$compareAndSet(state, node)) {
+        if (state.o2s_1) {
+          if (this.i2j_1.atomicfu$compareAndSet(state, node)) {
             tmp$ret$0 = true;
             break $l$block_1;
           }
@@ -2342,26 +2849,26 @@ protoOf(JobSupport).v2f = function (invokeImmediately, node) {
         }
       } else {
         if (!(state == null) ? isInterface(state, Incomplete) : false) {
-          var list = state.c1p();
+          var list = state.b1q();
           if (list == null) {
             promoteSingleToNodeList(this, state instanceof JobNode ? state : THROW_CCE());
           } else {
             var tmp;
-            if (node.l2j()) {
+            if (node.l2m()) {
               var tmp55_safe_receiver = state instanceof Finishing ? state : null;
-              var rootCause = tmp55_safe_receiver == null ? null : tmp55_safe_receiver.f2l();
+              var rootCause = tmp55_safe_receiver == null ? null : tmp55_safe_receiver.s2s();
               var tmp_0;
               if (rootCause == null) {
-                tmp_0 = list.u2j(node, 5);
+                tmp_0 = list.z2m(node, 5);
               } else {
                 if (invokeImmediately) {
-                  node.o2h(rootCause);
+                  node.i2m(rootCause);
                 }
                 return NonDisposableHandle_instance;
               }
               tmp = tmp_0;
             } else {
-              tmp = list.u2j(node, 1);
+              tmp = list.z2m(node, 1);
             }
             if (tmp) {
               tmp$ret$0 = true;
@@ -2379,25 +2886,34 @@ protoOf(JobSupport).v2f = function (invokeImmediately, node) {
   if (added)
     return node;
   else if (invokeImmediately) {
-    var tmp_1 = this.m2f();
+    var tmp_1 = this.i2k();
     var tmp56_safe_receiver = tmp_1 instanceof CompletedExceptionally ? tmp_1 : null;
-    node.o2h(tmp56_safe_receiver == null ? null : tmp56_safe_receiver.y2e_1);
+    node.i2m(tmp56_safe_receiver == null ? null : tmp56_safe_receiver.u2j_1);
   }
   return NonDisposableHandle_instance;
 };
-protoOf(JobSupport).w2f = function (node) {
+protoOf(JobSupport).s2k = function ($completion) {
+  if (!joinInternal(this)) {
+    // Inline function 'kotlin.js.getCoroutineContext' call
+    var tmp$ret$0 = $completion.t8();
+    ensureActive(tmp$ret$0);
+    return Unit_instance;
+  }
+  return joinSuspend(this, $completion);
+};
+protoOf(JobSupport).t2k = function (node) {
   // Inline function 'kotlinx.coroutines.JobSupport.loopOnState' call
   while (true) {
-    var state = this.m2f();
+    var state = this.i2k();
     if (state instanceof JobNode) {
       if (!(state === node))
         return Unit_instance;
-      if (this.m2e_1.atomicfu$compareAndSet(state, get_EMPTY_ACTIVE()))
+      if (this.i2j_1.atomicfu$compareAndSet(state, get_EMPTY_ACTIVE()))
         return Unit_instance;
     } else {
       if (!(state == null) ? isInterface(state, Incomplete) : false) {
-        if (!(state.c1p() == null)) {
-          node.v2j();
+        if (!(state.b1q() == null)) {
+          node.a2n();
         }
         return Unit_instance;
       } else {
@@ -2406,36 +2922,36 @@ protoOf(JobSupport).w2f = function (node) {
     }
   }
 };
-protoOf(JobSupport).x2f = function () {
+protoOf(JobSupport).u2k = function () {
   return false;
 };
-protoOf(JobSupport).y2f = function (cause) {
+protoOf(JobSupport).v2k = function (cause) {
   var tmp;
   if (cause == null) {
     // Inline function 'kotlinx.coroutines.JobSupport.defaultCancellationException' call
-    tmp = new JobCancellationException(null == null ? this.w2e() : null, null, this);
+    tmp = new JobCancellationException(null == null ? this.s2j() : null, null, this);
   } else {
     tmp = cause;
   }
-  this.z2f(tmp);
+  this.x2k(tmp);
 };
-protoOf(JobSupport).w2e = function () {
+protoOf(JobSupport).s2j = function () {
   return 'Job was cancelled';
 };
-protoOf(JobSupport).z2f = function (cause) {
-  this.c2g(cause);
+protoOf(JobSupport).x2k = function (cause) {
+  this.a2l(cause);
 };
-protoOf(JobSupport).a2g = function (parentJob) {
-  this.c2g(parentJob);
+protoOf(JobSupport).y2k = function (parentJob) {
+  this.a2l(parentJob);
 };
-protoOf(JobSupport).b2g = function (cause) {
+protoOf(JobSupport).z2k = function (cause) {
   if (cause instanceof CancellationException)
     return true;
-  return this.c2g(cause) && this.i2g();
+  return this.a2l(cause) && this.g2l();
 };
-protoOf(JobSupport).c2g = function (cause) {
+protoOf(JobSupport).a2l = function (cause) {
   var finalState = get_COMPLETING_ALREADY();
-  if (this.x2f()) {
+  if (this.u2k()) {
     finalState = cancelMakeCompleting(this, cause);
     if (finalState === get_COMPLETING_WAITING_CHILDREN())
       return true;
@@ -2451,19 +2967,19 @@ protoOf(JobSupport).c2g = function (cause) {
   } else if (finalState === get_TOO_LATE_TO_CANCEL()) {
     tmp = false;
   } else {
-    this.d2f(finalState);
+    this.z2j(finalState);
     tmp = true;
   }
   return tmp;
 };
-protoOf(JobSupport).d2g = function () {
-  var state = this.m2f();
+protoOf(JobSupport).b2l = function () {
+  var state = this.i2k();
   var tmp;
   if (state instanceof Finishing) {
-    tmp = state.f2l();
+    tmp = state.s2s();
   } else {
     if (state instanceof CompletedExceptionally) {
-      tmp = state.y2e_1;
+      tmp = state.u2j_1;
     } else {
       if (!(state == null) ? isInterface(state, Incomplete) : false) {
         // Inline function 'kotlin.error' call
@@ -2478,10 +2994,10 @@ protoOf(JobSupport).d2g = function () {
   var tmp0_elvis_lhs = rootCause instanceof CancellationException ? rootCause : null;
   return tmp0_elvis_lhs == null ? new JobCancellationException('Parent job is ' + stateString(this, state), rootCause, this) : tmp0_elvis_lhs;
 };
-protoOf(JobSupport).b2f = function (proposedUpdate) {
+protoOf(JobSupport).x2j = function (proposedUpdate) {
   // Inline function 'kotlinx.coroutines.JobSupport.loopOnState' call
   while (true) {
-    var tmp0 = this.m2f();
+    var tmp0 = this.i2k();
     $l$block: {
       var finalState = tryMakeCompleting(this, tmp0, proposedUpdate);
       if (finalState === get_COMPLETING_ALREADY())
@@ -2493,23 +3009,23 @@ protoOf(JobSupport).b2f = function (proposedUpdate) {
     }
   }
 };
-protoOf(JobSupport).e2g = function () {
+protoOf(JobSupport).c2l = function () {
   return sequence(JobSupport$_get_children_$slambda_k839f8_0(this, null));
 };
-protoOf(JobSupport).f2g = function (child) {
+protoOf(JobSupport).d2l = function (child) {
   // Inline function 'kotlin.also' call
   var this_0 = new ChildHandleNode(child);
-  this_0.p2j_1 = this;
+  this_0.u2m_1 = this;
   var node = this_0;
   var tmp$ret$2;
   $l$block_1: {
     // Inline function 'kotlinx.coroutines.JobSupport.tryPutNodeIntoList' call
     // Inline function 'kotlinx.coroutines.JobSupport.loopOnState' call
     while (true) {
-      var state = this.m2f();
+      var state = this.i2k();
       if (state instanceof Empty) {
-        if (state.b2l_1) {
-          if (this.m2e_1.atomicfu$compareAndSet(state, node)) {
+        if (state.o2s_1) {
+          if (this.i2j_1.atomicfu$compareAndSet(state, node)) {
             tmp$ret$2 = true;
             break $l$block_1;
           }
@@ -2518,27 +3034,27 @@ protoOf(JobSupport).f2g = function (child) {
         }
       } else {
         if (!(state == null) ? isInterface(state, Incomplete) : false) {
-          var list = state.c1p();
+          var list = state.b1q();
           if (list == null) {
             promoteSingleToNodeList(this, state instanceof JobNode ? state : THROW_CCE());
           } else {
-            var addedBeforeCancellation = list.u2j(node, 7);
+            var addedBeforeCancellation = list.z2m(node, 7);
             var tmp;
             if (addedBeforeCancellation) {
               tmp = true;
             } else {
-              var addedBeforeCompletion = list.u2j(node, 3);
-              var latestState = this.m2f();
+              var addedBeforeCompletion = list.z2m(node, 3);
+              var latestState = this.i2k();
               var tmp_0;
               if (latestState instanceof Finishing) {
-                tmp_0 = latestState.f2l();
+                tmp_0 = latestState.s2s();
               } else {
                 // Inline function 'kotlinx.coroutines.assert' call
                 var tmp69_safe_receiver = latestState instanceof CompletedExceptionally ? latestState : null;
-                tmp_0 = tmp69_safe_receiver == null ? null : tmp69_safe_receiver.y2e_1;
+                tmp_0 = tmp69_safe_receiver == null ? null : tmp69_safe_receiver.u2j_1;
               }
               var rootCause = tmp_0;
-              node.o2h(rootCause);
+              node.i2m(rootCause);
               var tmp_1;
               if (addedBeforeCompletion) {
                 // Inline function 'kotlinx.coroutines.assert' call
@@ -2563,42 +3079,68 @@ protoOf(JobSupport).f2g = function (child) {
   var added = tmp$ret$2;
   if (added)
     return node;
-  var tmp_2 = this.m2f();
+  var tmp_2 = this.i2k();
   var tmp70_safe_receiver = tmp_2 instanceof CompletedExceptionally ? tmp_2 : null;
-  node.o2h(tmp70_safe_receiver == null ? null : tmp70_safe_receiver.y2e_1);
+  node.i2m(tmp70_safe_receiver == null ? null : tmp70_safe_receiver.u2j_1);
   return NonDisposableHandle_instance;
 };
-protoOf(JobSupport).e2f = function (exception) {
+protoOf(JobSupport).a2k = function (exception) {
   throw exception;
 };
-protoOf(JobSupport).g2g = function (cause) {
+protoOf(JobSupport).e2l = function (cause) {
 };
-protoOf(JobSupport).h2g = function () {
+protoOf(JobSupport).f2l = function () {
   return false;
 };
-protoOf(JobSupport).i2g = function () {
+protoOf(JobSupport).g2l = function () {
   return true;
 };
-protoOf(JobSupport).j2g = function (exception) {
+protoOf(JobSupport).h2l = function (exception) {
   return false;
 };
-protoOf(JobSupport).x2e = function (state) {
+protoOf(JobSupport).t2j = function (state) {
 };
-protoOf(JobSupport).d2f = function (state) {
+protoOf(JobSupport).z2j = function (state) {
 };
 protoOf(JobSupport).toString = function () {
-  return this.k2g() + '@' + get_hexAddress(this);
+  return this.i2l() + '@' + get_hexAddress(this);
 };
-protoOf(JobSupport).k2g = function () {
-  return this.f2f() + '{' + stateString(this, this.m2f()) + '}';
+protoOf(JobSupport).i2l = function () {
+  return this.b2k() + '{' + stateString(this, this.i2k()) + '}';
 };
-protoOf(JobSupport).f2f = function () {
+protoOf(JobSupport).b2k = function () {
   return get_classSimpleName(this);
 };
+protoOf(JobSupport).j2l = function () {
+  var state = this.i2k();
+  // Inline function 'kotlin.check' call
+  if (!!(!(state == null) ? isInterface(state, Incomplete) : false)) {
+    var message = 'This job has not completed yet';
+    throw IllegalStateException_init_$Create$(toString(message));
+  }
+  if (state instanceof CompletedExceptionally)
+    throw state.u2j_1;
+  return unboxState(state);
+};
+protoOf(JobSupport).k2l = function ($completion) {
+  $l$loop: while (true) {
+    var state = this.i2k();
+    if (!(!(state == null) ? isInterface(state, Incomplete) : false)) {
+      if (state instanceof CompletedExceptionally) {
+        // Inline function 'kotlinx.coroutines.internal.recoverAndThrow' call
+        throw state.u2j_1;
+      }
+      return unboxState(state);
+    }
+    if (startInternal(this, state) >= 0)
+      break $l$loop;
+  }
+  return awaitSuspend(this, $completion);
+};
 function handlesExceptionF($this) {
-  var tmp = $this.l2f();
+  var tmp = $this.h2k();
   var tmp75_safe_receiver = tmp instanceof ChildHandleNode ? tmp : null;
-  var tmp0_elvis_lhs = tmp75_safe_receiver == null ? null : tmp75_safe_receiver.q2j();
+  var tmp0_elvis_lhs = tmp75_safe_receiver == null ? null : tmp75_safe_receiver.v2m();
   var tmp_0;
   if (tmp0_elvis_lhs == null) {
     return false;
@@ -2607,11 +3149,11 @@ function handlesExceptionF($this) {
   }
   var parentJob = tmp_0;
   while (true) {
-    if (parentJob.i2g())
+    if (parentJob.g2l())
       return true;
-    var tmp_1 = parentJob.l2f();
+    var tmp_1 = parentJob.h2k();
     var tmp76_safe_receiver = tmp_1 instanceof ChildHandleNode ? tmp_1 : null;
-    var tmp1_elvis_lhs = tmp76_safe_receiver == null ? null : tmp76_safe_receiver.q2j();
+    var tmp1_elvis_lhs = tmp76_safe_receiver == null ? null : tmp76_safe_receiver.v2m();
     var tmp_2;
     if (tmp1_elvis_lhs == null) {
       return false;
@@ -2623,67 +3165,67 @@ function handlesExceptionF($this) {
 }
 function JobImpl(parent) {
   JobSupport.call(this, true);
-  this.o2e(parent);
-  this.m2m_1 = handlesExceptionF(this);
+  this.k2j(parent);
+  this.g2u_1 = handlesExceptionF(this);
 }
-protoOf(JobImpl).x2f = function () {
+protoOf(JobImpl).u2k = function () {
   return true;
 };
-protoOf(JobImpl).i2g = function () {
-  return this.m2m_1;
+protoOf(JobImpl).g2l = function () {
+  return this.g2u_1;
 };
 function Empty(isActive) {
-  this.b2l_1 = isActive;
+  this.o2s_1 = isActive;
 }
-protoOf(Empty).t2e = function () {
-  return this.b2l_1;
+protoOf(Empty).p2j = function () {
+  return this.o2s_1;
 };
-protoOf(Empty).c1p = function () {
+protoOf(Empty).b1q = function () {
   return null;
 };
 protoOf(Empty).toString = function () {
-  return 'Empty{' + (this.b2l_1 ? 'Active' : 'New') + '}';
+  return 'Empty{' + (this.o2s_1 ? 'Active' : 'New') + '}';
 };
 function Incomplete() {
 }
 function NodeList() {
   LockFreeLinkedListHead.call(this);
 }
-protoOf(NodeList).t2e = function () {
+protoOf(NodeList).p2j = function () {
   return true;
 };
-protoOf(NodeList).c1p = function () {
+protoOf(NodeList).b1q = function () {
   return this;
 };
-protoOf(NodeList).q2m = function (state) {
+protoOf(NodeList).k2u = function (state) {
   // Inline function 'kotlin.text.buildString' call
   // Inline function 'kotlin.apply' call
   var this_0 = StringBuilder_init_$Create$();
-  this_0.p7('List{');
-  this_0.p7(state);
-  this_0.p7('}[');
+  this_0.u7('List{');
+  this_0.u7(state);
+  this_0.u7('}[');
   var first = true;
   // Inline function 'kotlinx.coroutines.internal.LockFreeLinkedListHead.forEach' call
-  var cur = this.r2j_1;
+  var cur = this.w2m_1;
   while (!equals(cur, this)) {
     var node = cur;
     if (node instanceof JobNode) {
       if (first) {
         first = false;
       } else
-        this_0.p7(', ');
-      this_0.o7(node);
+        this_0.u7(', ');
+      this_0.t7(node);
     }
-    cur = cur.r2j_1;
+    cur = cur.w2m_1;
   }
-  this_0.p7(']');
+  this_0.u7(']');
   return this_0.toString();
 };
 protoOf(NodeList).toString = function () {
-  return get_DEBUG() ? this.q2m('Active') : protoOf(LockFreeLinkedListHead).toString.call(this);
+  return get_DEBUG() ? this.k2u('Active') : protoOf(LockFreeLinkedListHead).toString.call(this);
 };
 function IncompleteStateBox(state) {
-  this.s2k_1 = state;
+  this.f2s_1 = state;
 }
 function boxIncomplete(_this__u8e3s4) {
   _init_properties_JobSupport_kt__68f172();
@@ -2696,51 +3238,92 @@ function boxIncomplete(_this__u8e3s4) {
   return tmp;
 }
 function InactiveNodeList(list) {
-  this.a2l_1 = list;
+  this.n2s_1 = list;
 }
-protoOf(InactiveNodeList).c1p = function () {
-  return this.a2l_1;
+protoOf(InactiveNodeList).b1q = function () {
+  return this.n2s_1;
 };
-protoOf(InactiveNodeList).t2e = function () {
+protoOf(InactiveNodeList).p2j = function () {
   return false;
 };
 protoOf(InactiveNodeList).toString = function () {
-  return get_DEBUG() ? this.a2l_1.q2m('New') : anyToString(this);
+  return get_DEBUG() ? this.n2s_1.k2u('New') : anyToString(this);
 };
 function InvokeOnCompletion(handler) {
   JobNode.call(this);
-  this.v2m_1 = handler;
+  this.p2u_1 = handler;
 }
-protoOf(InvokeOnCompletion).l2j = function () {
+protoOf(InvokeOnCompletion).l2m = function () {
   return false;
 };
-protoOf(InvokeOnCompletion).o2h = function (cause) {
-  return this.v2m_1(cause);
+protoOf(InvokeOnCompletion).i2m = function (cause) {
+  return this.p2u_1(cause);
 };
 function InvokeOnCancelling(handler) {
   JobNode.call(this);
-  this.a2n_1 = handler;
-  this.b2n_1 = atomic$boolean$1(false);
+  this.u2u_1 = handler;
+  this.v2u_1 = atomic$boolean$1(false);
 }
-protoOf(InvokeOnCancelling).l2j = function () {
+protoOf(InvokeOnCancelling).l2m = function () {
   return true;
 };
-protoOf(InvokeOnCancelling).o2h = function (cause) {
-  if (this.b2n_1.atomicfu$compareAndSet(false, true))
-    this.a2n_1(cause);
+protoOf(InvokeOnCancelling).i2m = function (cause) {
+  if (this.v2u_1.atomicfu$compareAndSet(false, true))
+    this.u2u_1(cause);
+};
+function ResumeOnCompletion(continuation) {
+  JobNode.call(this);
+  this.a2v_1 = continuation;
+}
+protoOf(ResumeOnCompletion).l2m = function () {
+  return false;
+};
+protoOf(ResumeOnCompletion).i2m = function (cause) {
+  // Inline function 'kotlin.coroutines.resume' call
+  var this_0 = this.a2v_1;
+  // Inline function 'kotlin.Companion.success' call
+  var tmp$ret$1 = _Result___init__impl__xyqfz8(Unit_instance);
+  this_0.y8(tmp$ret$1);
+  return Unit_instance;
 };
 function ChildHandleNode(childJob) {
   JobNode.call(this);
-  this.l2l_1 = childJob;
+  this.y2s_1 = childJob;
 }
-protoOf(ChildHandleNode).l2j = function () {
+protoOf(ChildHandleNode).l2m = function () {
   return true;
 };
-protoOf(ChildHandleNode).o2h = function (cause) {
-  return this.l2l_1.a2g(this.q2j());
+protoOf(ChildHandleNode).i2m = function (cause) {
+  return this.y2s_1.y2k(this.v2m());
 };
-protoOf(ChildHandleNode).b2g = function (cause) {
-  return this.q2j().b2g(cause);
+protoOf(ChildHandleNode).z2k = function (cause) {
+  return this.v2m().z2k(cause);
+};
+function ResumeAwaitOnCompletion(continuation) {
+  JobNode.call(this);
+  this.f2v_1 = continuation;
+}
+protoOf(ResumeAwaitOnCompletion).l2m = function () {
+  return false;
+};
+protoOf(ResumeAwaitOnCompletion).i2m = function (cause) {
+  var state = this.v2m().i2k();
+  // Inline function 'kotlinx.coroutines.assert' call
+  if (state instanceof CompletedExceptionally) {
+    var tmp0 = this.f2v_1;
+    // Inline function 'kotlin.coroutines.resumeWithException' call
+    // Inline function 'kotlin.Companion.failure' call
+    var exception = state.u2j_1;
+    var tmp$ret$2 = _Result___init__impl__xyqfz8(createFailure(exception));
+    tmp0.y8(tmp$ret$2);
+  } else {
+    var tmp0_0 = this.f2v_1;
+    // Inline function 'kotlin.coroutines.resume' call
+    // Inline function 'kotlin.Companion.success' call
+    var value = unboxState(state);
+    var tmp$ret$4 = _Result___init__impl__xyqfz8(value);
+    tmp0_0.y8(tmp$ret$4);
+  }
 };
 var properties_initialized_JobSupport_kt_5iq8a4;
 function _init_properties_JobSupport_kt__68f172() {
@@ -2757,24 +3340,24 @@ function _init_properties_JobSupport_kt__68f172() {
 }
 function JobNode$invoke$ref(p0) {
   return constructCallableReference(function (p0_0) {
-    p0.o2h(p0_0);
+    p0.i2m(p0_0);
     return Unit_instance;
-  }, 1, 0, 52, 'invoke', [p0]);
+  }, 1, 0, 53, 'invoke', [p0]);
 }
 function MainCoroutineDispatcher() {
   CoroutineDispatcher.call(this);
 }
 protoOf(MainCoroutineDispatcher).toString = function () {
-  var tmp0_elvis_lhs = this.e2n();
+  var tmp0_elvis_lhs = this.i2v();
   return tmp0_elvis_lhs == null ? get_classSimpleName(this) + '@' + get_hexAddress(this) : tmp0_elvis_lhs;
 };
-protoOf(MainCoroutineDispatcher).e2n = function () {
-  var main = Dispatchers_getInstance().j2n();
+protoOf(MainCoroutineDispatcher).i2v = function () {
+  var main = Dispatchers_getInstance().n2r();
   if (this === main)
     return 'Dispatchers.Main';
   var tmp;
   try {
-    tmp = main.d2n();
+    tmp = main.h2v();
   } catch ($p) {
     var tmp_0;
     if ($p instanceof UnsupportedOperationException) {
@@ -2797,7 +3380,7 @@ function SupervisorJob(parent) {
 function SupervisorJobImpl(parent) {
   JobImpl.call(this, parent);
 }
-protoOf(SupervisorJobImpl).b2g = function (cause) {
+protoOf(SupervisorJobImpl).z2k = function (cause) {
   return false;
 };
 function TimeoutCancellationException() {
@@ -2806,13 +3389,13 @@ function Unconfined() {
   Unconfined_instance = this;
   CoroutineDispatcher.call(this);
 }
-protoOf(Unconfined).y2j = function (context) {
+protoOf(Unconfined).f2r = function (context) {
   return false;
 };
-protoOf(Unconfined).z2j = function (context, block) {
-  var yieldContext = context.v8(Key_instance_3);
+protoOf(Unconfined).g2r = function (context, block) {
+  var yieldContext = context.a9(Key_instance_3);
   if (!(yieldContext == null)) {
-    yieldContext.p2n_1 = true;
+    yieldContext.o2v_1 = true;
     return Unit_instance;
   }
   throw UnsupportedOperationException_init_$Create$('Dispatchers.Unconfined.dispatch function can only be used by the yield function. If you wrap Unconfined dispatcher in your code, make sure you properly delegate isDispatchNeeded and dispatch calls.');
@@ -2831,6 +3414,8 @@ function Key_2() {
 var Key_instance_3;
 function Key_getInstance_2() {
   return Key_instance_3;
+}
+function Waiter() {
 }
 function get_NONE() {
   _init_properties_StateFlow_kt__eu9yi5();
@@ -2851,21 +3436,21 @@ function updateState($this, expectedState, newState) {
   var curSlots;
   // Inline function 'kotlinx.coroutines.internal.synchronized' call
   // Inline function 'kotlinx.coroutines.internal.synchronizedImpl' call
-  var oldState = $this.u2n_1.kotlinx$atomicfu$value;
+  var oldState = $this.t2v_1.kotlinx$atomicfu$value;
   if (!(expectedState == null) && !equals(oldState, expectedState))
     return false;
   if (equals(oldState, newState))
     return true;
-  $this.u2n_1.kotlinx$atomicfu$value = newState;
-  curSequence = $this.v2n_1;
+  $this.t2v_1.kotlinx$atomicfu$value = newState;
+  curSequence = $this.u2v_1;
   if ((curSequence & 1) === 0) {
     curSequence = curSequence + 1 | 0;
-    $this.v2n_1 = curSequence;
+    $this.u2v_1 = curSequence;
   } else {
-    $this.v2n_1 = curSequence + 2 | 0;
+    $this.u2v_1 = curSequence + 2 | 0;
     return true;
   }
-  curSlots = $this.w2n_1;
+  curSlots = $this.v2v_1;
   while (true) {
     var tmp127_safe_receiver = curSlots;
     if (tmp127_safe_receiver == null)
@@ -2880,35 +3465,35 @@ function updateState($this, expectedState, newState) {
         if (element == null)
           null;
         else {
-          element.b2o();
+          element.a2w();
         }
       }
     }
     // Inline function 'kotlinx.coroutines.internal.synchronized' call
     // Inline function 'kotlinx.coroutines.internal.synchronizedImpl' call
-    if ($this.v2n_1 === curSequence) {
-      $this.v2n_1 = curSequence + 1 | 0;
+    if ($this.u2v_1 === curSequence) {
+      $this.u2v_1 = curSequence + 1 | 0;
       return true;
     }
-    curSequence = $this.v2n_1;
-    curSlots = $this.w2n_1;
+    curSequence = $this.u2v_1;
+    curSlots = $this.v2v_1;
   }
 }
 function StateFlowImpl(initialState) {
   AbstractSharedFlow.call(this);
-  this.u2n_1 = atomic$ref$1(initialState);
-  this.v2n_1 = 0;
+  this.t2v_1 = atomic$ref$1(initialState);
+  this.u2v_1 = 0;
 }
-protoOf(StateFlowImpl).c2o = function (value) {
+protoOf(StateFlowImpl).b2w = function (value) {
   updateState(this, null, value == null ? get_NULL() : value);
 };
 protoOf(StateFlowImpl).y = function () {
   var tmp0 = get_NULL();
   // Inline function 'kotlinx.coroutines.internal.Symbol.unbox' call
-  var value = this.u2n_1.kotlinx$atomicfu$value;
+  var value = this.t2v_1.kotlinx$atomicfu$value;
   return value === tmp0 ? null : value;
 };
-protoOf(StateFlowImpl).d2o = function (expect, update) {
+protoOf(StateFlowImpl).c2w = function (expect, update) {
   var tmp = expect == null ? get_NULL() : expect;
   return updateState(this, tmp, update == null ? get_NULL() : update);
 };
@@ -2922,10 +3507,10 @@ function _init_properties_StateFlow_kt__eu9yi5() {
 }
 function AbstractSharedFlow() {
   SynchronizedObject.call(this);
-  this.w2n_1 = null;
-  this.x2n_1 = 0;
-  this.y2n_1 = 0;
-  this.z2n_1 = null;
+  this.v2v_1 = null;
+  this.w2v_1 = 0;
+  this.x2v_1 = 0;
+  this.y2v_1 = null;
 }
 function get_NULL() {
   _init_properties_NullSurrogate_kt__n2yti9();
@@ -2944,18 +3529,199 @@ function _init_properties_NullSurrogate_kt__n2yti9() {
   }
 }
 function get_value(_this__u8e3s4) {
-  return _this__u8e3s4.q2k();
+  return _this__u8e3s4.d2s();
 }
-function Segment() {
+function get_CLOSED() {
+  _init_properties_ConcurrentLinkedList_kt__5gcgzy();
+  return CLOSED;
 }
-function ConcurrentLinkedListNode() {
+var CLOSED;
+function Segment(id, prev, pointers) {
+  ConcurrentLinkedListNode.call(this, prev);
+  this.p2p_1 = id;
+  this.q2p_1 = atomic$int$1(pointers << 16);
+}
+protoOf(Segment).f2w = function () {
+  return this.q2p_1.kotlinx$atomicfu$value === this.e2w() && !this.i2w();
+};
+protoOf(Segment).j2w = function () {
+  var tmp0 = this.q2p_1;
+  var tmp$ret$0;
+  $l$block_0: {
+    // Inline function 'kotlinx.coroutines.internal.addConditionally' call
+    while (true) {
+      var cur = tmp0.kotlinx$atomicfu$value;
+      if (!(!(cur === this.e2w()) || this.i2w())) {
+        tmp$ret$0 = false;
+        break $l$block_0;
+      }
+      if (tmp0.atomicfu$compareAndSet(cur, cur + 65536 | 0)) {
+        tmp$ret$0 = true;
+        break $l$block_0;
+      }
+    }
+  }
+  return tmp$ret$0;
+};
+protoOf(Segment).k2w = function () {
+  return this.q2p_1.atomicfu$addAndGet(-65536) === this.e2w() && !this.i2w();
+};
+protoOf(Segment).l2w = function () {
+  if (this.q2p_1.atomicfu$incrementAndGet() === this.e2w()) {
+    this.q3();
+  }
+};
+function _SegmentOrClosed___init__impl__jnexvb(value) {
+  return value;
+}
+function _get_value__a43j40($this) {
+  return $this;
+}
+function _SegmentOrClosed___get_isClosed__impl__qmxmlo($this) {
+  return _get_value__a43j40($this) === get_CLOSED();
+}
+function _SegmentOrClosed___get_segment__impl__jvcr9l($this) {
+  var tmp;
+  if (_get_value__a43j40($this) === get_CLOSED()) {
+    // Inline function 'kotlin.error' call
+    var message = 'Does not contain segment';
+    throw IllegalStateException_init_$Create$(toString(message));
+  } else {
+    var tmp_0 = _get_value__a43j40($this);
+    tmp = tmp_0 instanceof Segment ? tmp_0 : THROW_CCE();
+  }
+  return tmp;
+}
+function _get_nextOrClosed__w0gmuv($this) {
+  return $this.g2w_1.kotlinx$atomicfu$value;
+}
+function _get_aliveSegmentLeft__mr4ndu($this) {
+  var cur = $this.o2w();
+  while (!(cur === null) && cur.f2w())
+    cur = cur.h2w_1.kotlinx$atomicfu$value;
+  return cur;
+}
+function _get_aliveSegmentRight__7ulr0b($this) {
+  // Inline function 'kotlinx.coroutines.assert' call
+  var cur = ensureNotNull($this.m2w());
+  while (cur.f2w()) {
+    var tmp0_elvis_lhs = cur.m2w();
+    var tmp;
+    if (tmp0_elvis_lhs == null) {
+      return cur;
+    } else {
+      tmp = tmp0_elvis_lhs;
+    }
+    cur = tmp;
+  }
+  return cur;
+}
+function access$_get_nextOrClosed__ywzond($this) {
+  return _get_nextOrClosed__w0gmuv($this);
+}
+function ConcurrentLinkedListNode(prev) {
+  this.g2w_1 = atomic$ref$1(null);
+  this.h2w_1 = atomic$ref$1(prev);
+}
+protoOf(ConcurrentLinkedListNode).m2w = function () {
+  // Inline function 'kotlinx.coroutines.internal.ConcurrentLinkedListNode.nextOrIfClosed' call
+  // Inline function 'kotlin.let' call
+  var it = access$_get_nextOrClosed__ywzond(this);
+  var tmp;
+  if (it === access$_get_CLOSED_$tConcurrentLinkedListKt_wmtpdy()) {
+    return null;
+  } else {
+    tmp = (it == null ? true : it instanceof ConcurrentLinkedListNode) ? it : THROW_CCE();
+  }
+  return tmp;
+};
+protoOf(ConcurrentLinkedListNode).n2w = function (value) {
+  return this.g2w_1.atomicfu$compareAndSet(null, value);
+};
+protoOf(ConcurrentLinkedListNode).i2w = function () {
+  return this.m2w() == null;
+};
+protoOf(ConcurrentLinkedListNode).o2w = function () {
+  return this.h2w_1.kotlinx$atomicfu$value;
+};
+protoOf(ConcurrentLinkedListNode).p2w = function () {
+  // Inline function 'kotlinx.atomicfu.AtomicRef.lazySet' call
+  this.h2w_1.kotlinx$atomicfu$value = null;
+};
+protoOf(ConcurrentLinkedListNode).q3 = function () {
+  // Inline function 'kotlinx.coroutines.assert' call
+  if (this.i2w())
+    return Unit_instance;
+  $l$loop_0: while (true) {
+    var prev = _get_aliveSegmentLeft__mr4ndu(this);
+    var next = _get_aliveSegmentRight__7ulr0b(this);
+    var tmp0 = next.h2w_1;
+    $l$block: {
+      // Inline function 'kotlinx.atomicfu.update' call
+      while (true) {
+        var cur = tmp0.kotlinx$atomicfu$value;
+        var upd = cur === null ? null : prev;
+        if (tmp0.atomicfu$compareAndSet(cur, upd)) {
+          break $l$block;
+        }
+      }
+    }
+    if (!(prev === null))
+      prev.g2w_1.kotlinx$atomicfu$value = next;
+    if (next.f2w() && !next.i2w())
+      continue $l$loop_0;
+    if (!(prev === null) && prev.f2w())
+      continue $l$loop_0;
+    return Unit_instance;
+  }
+};
+function findSegmentInternal(_this__u8e3s4, id, createNewSegment) {
+  _init_properties_ConcurrentLinkedList_kt__5gcgzy();
+  var cur = _this__u8e3s4;
+  $l$loop: while (compare(cur.p2p_1, id) < 0 || cur.f2w()) {
+    // Inline function 'kotlinx.coroutines.internal.ConcurrentLinkedListNode.nextOrIfClosed' call
+    var this_0 = cur;
+    // Inline function 'kotlin.let' call
+    var it = access$_get_nextOrClosed__ywzond(this_0);
+    var tmp;
+    if (it === access$_get_CLOSED_$tConcurrentLinkedListKt_wmtpdy()) {
+      return _SegmentOrClosed___init__impl__jnexvb(get_CLOSED());
+    } else {
+      tmp = (it == null ? true : it instanceof ConcurrentLinkedListNode) ? it : THROW_CCE();
+    }
+    var next = tmp;
+    if (!(next == null)) {
+      cur = next;
+      continue $l$loop;
+    }
+    // Inline function 'kotlin.Long.plus' call
+    var this_1 = cur.p2p_1;
+    var newTail = createNewSegment(add(this_1, fromInt(1)), cur);
+    if (cur.n2w(newTail)) {
+      if (cur.f2w()) {
+        cur.q3();
+      }
+      cur = newTail;
+    }
+  }
+  return _SegmentOrClosed___init__impl__jnexvb(cur);
+}
+function access$_get_CLOSED_$tConcurrentLinkedListKt_wmtpdy() {
+  return get_CLOSED();
+}
+var properties_initialized_ConcurrentLinkedList_kt_kwt434;
+function _init_properties_ConcurrentLinkedList_kt__5gcgzy() {
+  if (!properties_initialized_ConcurrentLinkedList_kt_kwt434) {
+    properties_initialized_ConcurrentLinkedList_kt_kwt434 = true;
+    CLOSED = new Symbol('CLOSED');
+  }
 }
 function handleUncaughtCoroutineException(context, exception) {
   var _iterator__ex2g4s = get_platformExceptionHandlers().i();
   while (_iterator__ex2g4s.j()) {
     var handler = _iterator__ex2g4s.k();
     try {
-      handler.b2k(context, exception);
+      handler.i2r(context, exception);
     } catch ($p) {
       if ($p instanceof ExceptionSuccessfullyProcessed) {
         var _unused_var__etf5q3 = $p;
@@ -2999,39 +3765,39 @@ function resumeCancellableWith(_this__u8e3s4, result) {
   if (_this__u8e3s4 instanceof DispatchedContinuation) {
     // Inline function 'kotlinx.coroutines.internal.DispatchedContinuation.resumeCancellableWith' call
     var state = toState_0(result);
-    if (_this__u8e3s4.q2h_1.y2j(_this__u8e3s4.o8())) {
-      _this__u8e3s4.s2h_1 = state;
-      _this__u8e3s4.w2h_1 = 1;
-      _this__u8e3s4.q2h_1.z2j(_this__u8e3s4.o8(), _this__u8e3s4);
+    if (_this__u8e3s4.c2p_1.f2r(_this__u8e3s4.t8())) {
+      _this__u8e3s4.e2p_1 = state;
+      _this__u8e3s4.l2p_1 = 1;
+      _this__u8e3s4.c2p_1.g2r(_this__u8e3s4.t8(), _this__u8e3s4);
     } else {
       $l$block: {
         // Inline function 'kotlinx.coroutines.internal.executeUnconfined' call
         // Inline function 'kotlinx.coroutines.assert' call
-        var eventLoop = ThreadLocalEventLoop_getInstance().o2k();
-        if (false && eventLoop.j2k()) {
+        var eventLoop = ThreadLocalEventLoop_getInstance().b2s();
+        if (false && eventLoop.w2r()) {
           break $l$block;
         }
         var tmp_0;
-        if (eventLoop.i2k()) {
-          _this__u8e3s4.s2h_1 = state;
-          _this__u8e3s4.w2h_1 = 1;
-          eventLoop.h2k(_this__u8e3s4);
+        if (eventLoop.v2r()) {
+          _this__u8e3s4.e2p_1 = state;
+          _this__u8e3s4.l2p_1 = 1;
+          eventLoop.u2r(_this__u8e3s4);
           tmp_0 = true;
         } else {
           // Inline function 'kotlinx.coroutines.runUnconfinedEventLoop' call
-          eventLoop.k2k(true);
+          eventLoop.x2r(true);
           try {
             var tmp$ret$5;
             $l$block_0: {
               // Inline function 'kotlinx.coroutines.internal.DispatchedContinuation.resumeCancelled' call
-              var job = _this__u8e3s4.o8().v8(Key_instance_2);
-              if (!(job == null) && !job.t2e()) {
-                var cause = job.q2f();
-                _this__u8e3s4.n2i(state, cause);
+              var job = _this__u8e3s4.t8().a9(Key_instance_2);
+              if (!(job == null) && !job.p2j()) {
+                var cause = job.m2k();
+                _this__u8e3s4.e2q(state, cause);
                 // Inline function 'kotlin.coroutines.resumeWithException' call
                 // Inline function 'kotlin.Companion.failure' call
                 var tmp$ret$7 = _Result___init__impl__xyqfz8(createFailure(cause));
-                _this__u8e3s4.t8(tmp$ret$7);
+                _this__u8e3s4.y8(tmp$ret$7);
                 tmp$ret$5 = true;
                 break $l$block_0;
               }
@@ -3039,23 +3805,23 @@ function resumeCancellableWith(_this__u8e3s4, result) {
             }
             if (!tmp$ret$5) {
               // Inline function 'kotlinx.coroutines.internal.DispatchedContinuation.resumeUndispatchedWith' call
-              _this__u8e3s4.r2h_1;
+              _this__u8e3s4.d2p_1;
               // Inline function 'kotlinx.coroutines.withContinuationContext' call
-              _this__u8e3s4.t2h_1;
-              _this__u8e3s4.r2h_1.t8(result);
+              _this__u8e3s4.f2p_1;
+              _this__u8e3s4.d2p_1.y8(result);
             }
-            $l$loop: while (eventLoop.g2k()) {
+            $l$loop: while (eventLoop.t2r()) {
             }
           } catch ($p) {
             if ($p instanceof Error) {
               var e = $p;
-              _this__u8e3s4.e2j(e);
+              _this__u8e3s4.x2q(e);
             } else {
               throw $p;
             }
           }
           finally {
-            eventLoop.l2k(true);
+            eventLoop.y2r(true);
           }
           tmp_0 = false;
         }
@@ -3063,59 +3829,84 @@ function resumeCancellableWith(_this__u8e3s4, result) {
     }
     tmp = Unit_instance;
   } else {
-    _this__u8e3s4.t8(result);
+    _this__u8e3s4.y8(result);
     tmp = Unit_instance;
   }
   return tmp;
 }
 function _get_reusableCancellableContinuation__9qex09($this) {
-  var tmp = $this.u2h_1.kotlinx$atomicfu$value;
+  var tmp = $this.g2p_1.kotlinx$atomicfu$value;
   return tmp instanceof CancellableContinuationImpl ? tmp : null;
 }
 function DispatchedContinuation(dispatcher, continuation) {
   DispatchedTask.call(this, -1);
-  this.q2h_1 = dispatcher;
-  this.r2h_1 = continuation;
-  this.s2h_1 = get_UNDEFINED();
-  this.t2h_1 = threadContextElements(this.o8());
-  this.u2h_1 = atomic$ref$1(null);
+  this.c2p_1 = dispatcher;
+  this.d2p_1 = continuation;
+  this.e2p_1 = get_UNDEFINED();
+  this.f2p_1 = threadContextElements(this.t8());
+  this.g2p_1 = atomic$ref$1(null);
 }
-protoOf(DispatchedContinuation).o8 = function () {
-  return this.r2h_1.o8();
+protoOf(DispatchedContinuation).t8 = function () {
+  return this.d2p_1.t8();
 };
-protoOf(DispatchedContinuation).v2h = function () {
-  return !(this.u2h_1.kotlinx$atomicfu$value == null);
+protoOf(DispatchedContinuation).k2p = function () {
+  return !(this.g2p_1.kotlinx$atomicfu$value == null);
 };
-protoOf(DispatchedContinuation).f2o = function () {
+protoOf(DispatchedContinuation).q2w = function () {
   // Inline function 'kotlinx.atomicfu.loop' call
-  var this_0 = this.u2h_1;
+  var this_0 = this.g2p_1;
   while (true) {
     if (!(this_0.kotlinx$atomicfu$value === get_REUSABLE_CLAIMED()))
       return Unit_instance;
   }
 };
-protoOf(DispatchedContinuation).a2k = function () {
-  this.f2o();
+protoOf(DispatchedContinuation).h2r = function () {
+  this.q2w();
   var tmp148_safe_receiver = _get_reusableCancellableContinuation__9qex09(this);
   if (tmp148_safe_receiver == null)
     null;
   else {
-    tmp148_safe_receiver.i2i();
+    tmp148_safe_receiver.b2q();
   }
 };
-protoOf(DispatchedContinuation).u2i = function (continuation) {
+protoOf(DispatchedContinuation).h2p = function () {
   // Inline function 'kotlinx.atomicfu.loop' call
-  var this_0 = this.u2h_1;
+  var this_0 = this.g2p_1;
+  while (true) {
+    var state = this_0.kotlinx$atomicfu$value;
+    if (state === null) {
+      this.g2p_1.kotlinx$atomicfu$value = get_REUSABLE_CLAIMED();
+      return null;
+    } else {
+      if (state instanceof CancellableContinuationImpl) {
+        if (this.g2p_1.atomicfu$compareAndSet(state, get_REUSABLE_CLAIMED())) {
+          return state instanceof CancellableContinuationImpl ? state : THROW_CCE();
+        }
+      } else {
+        if (state !== get_REUSABLE_CLAIMED()) {
+          if (!(state instanceof Error)) {
+            // Inline function 'kotlin.error' call
+            var message = 'Inconsistent state ' + toString_0(state);
+            throw IllegalStateException_init_$Create$(toString(message));
+          }
+        }
+      }
+    }
+  }
+};
+protoOf(DispatchedContinuation).l2q = function (continuation) {
+  // Inline function 'kotlinx.atomicfu.loop' call
+  var this_0 = this.g2p_1;
   while (true) {
     var state = this_0.kotlinx$atomicfu$value;
     if (state === get_REUSABLE_CLAIMED()) {
-      if (this.u2h_1.atomicfu$compareAndSet(get_REUSABLE_CLAIMED(), continuation))
+      if (this.g2p_1.atomicfu$compareAndSet(get_REUSABLE_CLAIMED(), continuation))
         return null;
     } else {
       if (state instanceof Error) {
         // Inline function 'kotlin.require' call
         // Inline function 'kotlin.require' call
-        if (!this.u2h_1.atomicfu$compareAndSet(state, null)) {
+        if (!this.g2p_1.atomicfu$compareAndSet(state, null)) {
           var message = 'Failed requirement.';
           throw IllegalArgumentException_init_$Create$(toString(message));
         }
@@ -3128,73 +3919,73 @@ protoOf(DispatchedContinuation).u2i = function (continuation) {
     }
   }
 };
-protoOf(DispatchedContinuation).x2h = function (cause) {
+protoOf(DispatchedContinuation).m2p = function (cause) {
   // Inline function 'kotlinx.atomicfu.loop' call
-  var this_0 = this.u2h_1;
+  var this_0 = this.g2p_1;
   while (true) {
     var state = this_0.kotlinx$atomicfu$value;
     if (equals(state, get_REUSABLE_CLAIMED())) {
-      if (this.u2h_1.atomicfu$compareAndSet(get_REUSABLE_CLAIMED(), cause))
+      if (this.g2p_1.atomicfu$compareAndSet(get_REUSABLE_CLAIMED(), cause))
         return true;
     } else {
       if (state instanceof Error)
         return true;
       else {
-        if (this.u2h_1.atomicfu$compareAndSet(state, null))
+        if (this.g2p_1.atomicfu$compareAndSet(state, null))
           return false;
       }
     }
   }
 };
-protoOf(DispatchedContinuation).m2i = function () {
-  var state = this.s2h_1;
+protoOf(DispatchedContinuation).d2q = function () {
+  var state = this.e2p_1;
   // Inline function 'kotlinx.coroutines.assert' call
-  this.s2h_1 = get_UNDEFINED();
+  this.e2p_1 = get_UNDEFINED();
   return state;
 };
-protoOf(DispatchedContinuation).j2i = function () {
+protoOf(DispatchedContinuation).c2q = function () {
   return this;
 };
-protoOf(DispatchedContinuation).t8 = function (result) {
+protoOf(DispatchedContinuation).y8 = function (result) {
   var state = toState_0(result);
-  if (this.q2h_1.y2j(this.o8())) {
-    this.s2h_1 = state;
-    this.w2h_1 = 0;
-    this.q2h_1.z2j(this.o8(), this);
+  if (this.c2p_1.f2r(this.t8())) {
+    this.e2p_1 = state;
+    this.l2p_1 = 0;
+    this.c2p_1.g2r(this.t8(), this);
   } else {
     $l$block: {
       // Inline function 'kotlinx.coroutines.internal.executeUnconfined' call
       // Inline function 'kotlinx.coroutines.assert' call
-      var eventLoop = ThreadLocalEventLoop_getInstance().o2k();
-      if (false && eventLoop.j2k()) {
+      var eventLoop = ThreadLocalEventLoop_getInstance().b2s();
+      if (false && eventLoop.w2r()) {
         break $l$block;
       }
       var tmp;
-      if (eventLoop.i2k()) {
-        this.s2h_1 = state;
-        this.w2h_1 = 0;
-        eventLoop.h2k(this);
+      if (eventLoop.v2r()) {
+        this.e2p_1 = state;
+        this.l2p_1 = 0;
+        eventLoop.u2r(this);
         tmp = true;
       } else {
         // Inline function 'kotlinx.coroutines.runUnconfinedEventLoop' call
-        eventLoop.k2k(true);
+        eventLoop.x2r(true);
         try {
-          this.o8();
+          this.t8();
           // Inline function 'kotlinx.coroutines.withCoroutineContext' call
-          this.t2h_1;
-          this.r2h_1.t8(result);
-          $l$loop: while (eventLoop.g2k()) {
+          this.f2p_1;
+          this.d2p_1.y8(result);
+          $l$loop: while (eventLoop.t2r()) {
           }
         } catch ($p) {
           if ($p instanceof Error) {
             var e = $p;
-            this.e2j(e);
+            this.x2q(e);
           } else {
             throw $p;
           }
         }
         finally {
-          eventLoop.l2k(true);
+          eventLoop.y2r(true);
         }
         tmp = false;
       }
@@ -3202,7 +3993,7 @@ protoOf(DispatchedContinuation).t8 = function (result) {
   }
 };
 protoOf(DispatchedContinuation).toString = function () {
-  return 'DispatchedContinuation[' + this.q2h_1.toString() + ', ' + toDebugString(this.r2h_1) + ']';
+  return 'DispatchedContinuation[' + this.c2p_1.toString() + ', ' + toDebugString(this.d2p_1) + ']';
 };
 var properties_initialized_DispatchedContinuation_kt_2siadq;
 function _init_properties_DispatchedContinuation_kt__tnmqc0() {
@@ -3214,50 +4005,50 @@ function _init_properties_DispatchedContinuation_kt__tnmqc0() {
 }
 function DispatchedTask(resumeMode) {
   SchedulerTask.call(this);
-  this.w2h_1 = resumeMode;
+  this.l2p_1 = resumeMode;
 }
-protoOf(DispatchedTask).n2i = function (takenState, cause) {
+protoOf(DispatchedTask).e2q = function (takenState, cause) {
 };
-protoOf(DispatchedTask).t2i = function (state) {
+protoOf(DispatchedTask).k2q = function (state) {
   return state;
 };
-protoOf(DispatchedTask).b2j = function (state) {
+protoOf(DispatchedTask).u2q = function (state) {
   var tmp151_safe_receiver = state instanceof CompletedExceptionally ? state : null;
-  return tmp151_safe_receiver == null ? null : tmp151_safe_receiver.y2e_1;
+  return tmp151_safe_receiver == null ? null : tmp151_safe_receiver.u2j_1;
 };
-protoOf(DispatchedTask).d2j = function () {
+protoOf(DispatchedTask).w2q = function () {
   // Inline function 'kotlinx.coroutines.assert' call
   var fatalException = null;
   try {
-    var tmp = this.j2i();
+    var tmp = this.c2q();
     var delegate = tmp instanceof DispatchedContinuation ? tmp : THROW_CCE();
-    var continuation = delegate.r2h_1;
+    var continuation = delegate.d2p_1;
     // Inline function 'kotlinx.coroutines.withContinuationContext' call
-    delegate.t2h_1;
-    var context = continuation.o8();
-    var state = this.m2i();
-    var exception = this.b2j(state);
-    var job = exception == null && get_isCancellableMode(this.w2h_1) ? context.v8(Key_instance_2) : null;
-    if (!(job == null) && !job.t2e()) {
-      var cause = job.q2f();
-      this.n2i(state, cause);
+    delegate.f2p_1;
+    var context = continuation.t8();
+    var state = this.d2q();
+    var exception = this.u2q(state);
+    var job = exception == null && get_isCancellableMode(this.l2p_1) ? context.a9(Key_instance_2) : null;
+    if (!(job == null) && !job.p2j()) {
+      var cause = job.m2k();
+      this.e2q(state, cause);
       // Inline function 'kotlinx.coroutines.resumeWithStackTrace' call
       // Inline function 'kotlin.Companion.failure' call
       var exception_0 = recoverStackTrace(cause, continuation);
       var tmp$ret$4 = _Result___init__impl__xyqfz8(createFailure(exception_0));
-      continuation.t8(tmp$ret$4);
+      continuation.y8(tmp$ret$4);
     } else {
       if (!(exception == null)) {
         // Inline function 'kotlin.coroutines.resumeWithException' call
         // Inline function 'kotlin.Companion.failure' call
         var tmp$ret$6 = _Result___init__impl__xyqfz8(createFailure(exception));
-        continuation.t8(tmp$ret$6);
+        continuation.y8(tmp$ret$6);
       } else {
         // Inline function 'kotlin.coroutines.resume' call
         // Inline function 'kotlin.Companion.success' call
-        var value = this.t2i(state);
+        var value = this.k2q(state);
         var tmp$ret$8 = _Result___init__impl__xyqfz8(value);
-        continuation.t8(tmp$ret$8);
+        continuation.y8(tmp$ret$8);
       }
     }
   } catch ($p) {
@@ -3274,13 +4065,13 @@ protoOf(DispatchedTask).d2j = function () {
       null;
     else {
       // Inline function 'kotlin.let' call
-      this.e2j(tmp152_safe_receiver);
+      this.x2q(tmp152_safe_receiver);
     }
   }
 };
-protoOf(DispatchedTask).e2j = function (exception) {
+protoOf(DispatchedTask).x2q = function (exception) {
   var reason = new CoroutinesInternalError('Fatal exception in coroutines machinery for ' + toString(this) + '. ' + "Please read KDoc to 'handleFatalException' method and report this incident to maintainers", exception);
-  handleCoroutineException(this.j2i().o8(), reason);
+  handleCoroutineException(this.c2q().t8(), reason);
 };
 function get_isReusableMode(_this__u8e3s4) {
   return _this__u8e3s4 === 2;
@@ -3290,7 +4081,7 @@ function get_isCancellableMode(_this__u8e3s4) {
 }
 function dispatch(_this__u8e3s4, mode) {
   // Inline function 'kotlinx.coroutines.assert' call
-  var delegate = _this__u8e3s4.j2i();
+  var delegate = _this__u8e3s4.c2q();
   var undispatched = mode === 4;
   var tmp;
   var tmp_0;
@@ -3300,15 +4091,15 @@ function dispatch(_this__u8e3s4, mode) {
     tmp_0 = false;
   }
   if (tmp_0) {
-    tmp = get_isCancellableMode(mode) === get_isCancellableMode(_this__u8e3s4.w2h_1);
+    tmp = get_isCancellableMode(mode) === get_isCancellableMode(_this__u8e3s4.l2p_1);
   } else {
     tmp = false;
   }
   if (tmp) {
-    var dispatcher = delegate.q2h_1;
-    var context = delegate.o8();
-    if (dispatcher.y2j(context)) {
-      dispatcher.z2j(context, _this__u8e3s4);
+    var dispatcher = delegate.c2p_1;
+    var context = delegate.t8();
+    if (dispatcher.f2r(context)) {
+      dispatcher.g2r(context, _this__u8e3s4);
     } else {
       resumeUnconfined(_this__u8e3s4);
     }
@@ -3317,81 +4108,114 @@ function dispatch(_this__u8e3s4, mode) {
   }
 }
 function resumeUnconfined(_this__u8e3s4) {
-  var eventLoop = ThreadLocalEventLoop_getInstance().o2k();
-  if (eventLoop.i2k()) {
-    eventLoop.h2k(_this__u8e3s4);
+  var eventLoop = ThreadLocalEventLoop_getInstance().b2s();
+  if (eventLoop.v2r()) {
+    eventLoop.u2r(_this__u8e3s4);
   } else {
     // Inline function 'kotlinx.coroutines.runUnconfinedEventLoop' call
-    eventLoop.k2k(true);
+    eventLoop.x2r(true);
     try {
-      resume(_this__u8e3s4, _this__u8e3s4.j2i(), true);
-      $l$loop: while (eventLoop.g2k()) {
+      resume(_this__u8e3s4, _this__u8e3s4.c2q(), true);
+      $l$loop: while (eventLoop.t2r()) {
       }
     } catch ($p) {
       if ($p instanceof Error) {
         var e = $p;
-        _this__u8e3s4.e2j(e);
+        _this__u8e3s4.x2q(e);
       } else {
         throw $p;
       }
     }
     finally {
-      eventLoop.l2k(true);
+      eventLoop.y2r(true);
     }
   }
 }
 function resume(_this__u8e3s4, delegate, undispatched) {
-  var state = _this__u8e3s4.m2i();
-  var exception = _this__u8e3s4.b2j(state);
+  var state = _this__u8e3s4.d2q();
+  var exception = _this__u8e3s4.u2q(state);
   var tmp;
   if (!(exception == null)) {
     // Inline function 'kotlin.Companion.failure' call
     tmp = _Result___init__impl__xyqfz8(createFailure(exception));
   } else {
     // Inline function 'kotlin.Companion.success' call
-    var value = _this__u8e3s4.t2i(state);
+    var value = _this__u8e3s4.k2q(state);
     tmp = _Result___init__impl__xyqfz8(value);
   }
   var result = tmp;
   if (undispatched) {
     // Inline function 'kotlinx.coroutines.internal.DispatchedContinuation.resumeUndispatchedWith' call
     var this_0 = delegate instanceof DispatchedContinuation ? delegate : THROW_CCE();
-    this_0.r2h_1;
+    this_0.d2p_1;
     // Inline function 'kotlinx.coroutines.withContinuationContext' call
-    this_0.t2h_1;
-    this_0.r2h_1.t8(result);
+    this_0.f2p_1;
+    this_0.d2p_1.y8(result);
   } else {
-    delegate.t8(result);
+    delegate.y8(result);
   }
 }
 function ScopeCoroutine(context, uCont) {
   AbstractCoroutine.call(this, context, true, true);
-  this.c2h_1 = uCont;
+  this.s2o_1 = uCont;
 }
-protoOf(ScopeCoroutine).h2g = function () {
+protoOf(ScopeCoroutine).f2l = function () {
   return true;
 };
-protoOf(ScopeCoroutine).d2f = function (state) {
-  resumeCancellableWith(intercepted(this.c2h_1), recoverResult(state, this.c2h_1));
+protoOf(ScopeCoroutine).z2j = function (state) {
+  resumeCancellableWith(intercepted(this.s2o_1), recoverResult(state, this.s2o_1));
 };
-protoOf(ScopeCoroutine).c2f = function (state) {
-  this.c2h_1.t8(recoverResult(state, this.c2h_1));
+protoOf(ScopeCoroutine).y2j = function (state) {
+  this.s2o_1.y8(recoverResult(state, this.s2o_1));
 };
 function ContextScope(context) {
-  this.g2o_1 = context;
+  this.r2w_1 = context;
 }
-protoOf(ContextScope).s2e = function () {
-  return this.g2o_1;
+protoOf(ContextScope).o2j = function () {
+  return this.r2w_1;
 };
 protoOf(ContextScope).toString = function () {
-  return 'CoroutineScope(coroutineContext=' + toString(this.g2o_1) + ')';
+  return 'CoroutineScope(coroutineContext=' + toString(this.r2w_1) + ')';
 };
 function Symbol(symbol) {
-  this.h2o_1 = symbol;
+  this.s2w_1 = symbol;
 }
 protoOf(Symbol).toString = function () {
-  return '<' + this.h2o_1 + '>';
+  return '<' + this.s2w_1 + '>';
 };
+function systemProp(propertyName, defaultValue, minValue, maxValue) {
+  minValue = minValue === VOID ? 1 : minValue;
+  maxValue = maxValue === VOID ? 2147483647 : maxValue;
+  return convertToInt(systemProp_0(propertyName, fromInt(defaultValue), fromInt(minValue), fromInt(maxValue)));
+}
+function systemProp_0(propertyName, defaultValue, minValue, maxValue) {
+  minValue = minValue === VOID ? new Long(1, 0) : minValue;
+  maxValue = maxValue === VOID ? new Long(-1, 2147483647) : maxValue;
+  var tmp0_elvis_lhs = systemProp_1(propertyName);
+  var tmp;
+  if (tmp0_elvis_lhs == null) {
+    return defaultValue;
+  } else {
+    tmp = tmp0_elvis_lhs;
+  }
+  var value = tmp;
+  var tmp1_elvis_lhs = toLongOrNull(value);
+  var tmp_0;
+  if (tmp1_elvis_lhs == null) {
+    // Inline function 'kotlin.error' call
+    var message = "System property '" + propertyName + "' has unrecognized value '" + value + "'";
+    throw IllegalStateException_init_$Create$(toString(message));
+  } else {
+    tmp_0 = tmp1_elvis_lhs;
+  }
+  var parsed = tmp_0;
+  if (!(compare(minValue, parsed) <= 0 ? compare(parsed, maxValue) <= 0 : false)) {
+    // Inline function 'kotlin.error' call
+    var message_0 = "System property '" + propertyName + "' should be in range " + minValue.toString() + '..' + maxValue.toString() + ", but is '" + parsed.toString() + "'";
+    throw IllegalStateException_init_$Create$(toString(message_0));
+  }
+  return parsed;
+}
 function startCoroutineCancellable(_this__u8e3s4, receiver, completion) {
   // Inline function 'kotlinx.coroutines.intrinsics.runSafely' call
   try {
@@ -3429,7 +4253,7 @@ function startCoroutineCancellable_0(_this__u8e3s4, fatalCompletion) {
 function dispatcherFailure(completion, e) {
   // Inline function 'kotlin.Companion.failure' call
   var tmp$ret$0 = _Result___init__impl__xyqfz8(createFailure(e));
-  completion.t8(tmp$ret$0);
+  completion.y8(tmp$ret$0);
   throw e;
 }
 function startUndispatchedOrReturn(_this__u8e3s4, receiver, block) {
@@ -3455,7 +4279,7 @@ function startUndispatchedOrReturn(_this__u8e3s4, receiver, block) {
       tmp$ret$0 = get_COROUTINE_SUSPENDED();
       break $l$block_0;
     }
-    var state = _this__u8e3s4.b2f(result);
+    var state = _this__u8e3s4.x2j(result);
     if (state === get_COMPLETING_WAITING_CHILDREN()) {
       tmp$ret$0 = get_COROUTINE_SUSPENDED();
       break $l$block_0;
@@ -3463,12 +4287,12 @@ function startUndispatchedOrReturn(_this__u8e3s4, receiver, block) {
     var tmp_1;
     if (state instanceof CompletedExceptionally) {
       var tmp_2;
-      state.y2e_1;
+      state.u2j_1;
       if (true) {
-        throw recoverStackTrace(state.y2e_1, _this__u8e3s4.c2h_1);
+        throw recoverStackTrace(state.u2j_1, _this__u8e3s4.s2o_1);
       } else {
         if (result instanceof CompletedExceptionally) {
-          throw recoverStackTrace(result.y2e_1, _this__u8e3s4.c2h_1);
+          throw recoverStackTrace(result.u2j_1, _this__u8e3s4.s2o_1);
         } else {
           tmp_2 = result;
         }
@@ -3487,7 +4311,7 @@ function startCoroutineUndispatched(_this__u8e3s4, receiver, completion) {
   var tmp;
   try {
     // Inline function 'kotlinx.coroutines.withCoroutineContext' call
-    actualCompletion.o8();
+    actualCompletion.t8();
     // Inline function 'kotlinx.coroutines.internal.probeCoroutineResumed' call
     // Inline function 'kotlin.coroutines.intrinsics.startCoroutineUninterceptedOrReturn' call
     tmp = startCoroutineUninterceptedOrReturnNonGeneratorVersion(_this__u8e3s4, receiver, actualCompletion);
@@ -3498,7 +4322,7 @@ function startCoroutineUndispatched(_this__u8e3s4, receiver, completion) {
       // Inline function 'kotlin.coroutines.resumeWithException' call
       // Inline function 'kotlin.Companion.failure' call
       var tmp$ret$6 = _Result___init__impl__xyqfz8(createFailure(e));
-      actualCompletion.t8(tmp$ret$6);
+      actualCompletion.y8(tmp$ret$6);
       return Unit_instance;
     } else {
       throw $p;
@@ -3509,7 +4333,582 @@ function startCoroutineUndispatched(_this__u8e3s4, receiver, completion) {
     // Inline function 'kotlin.coroutines.resume' call
     // Inline function 'kotlin.Companion.success' call
     var tmp$ret$8 = _Result___init__impl__xyqfz8(value);
-    actualCompletion.t8(tmp$ret$8);
+    actualCompletion.y8(tmp$ret$8);
+  }
+}
+function SelectInstance() {
+}
+function get_NO_OWNER() {
+  _init_properties_Mutex_kt__jod56b();
+  return NO_OWNER;
+}
+var NO_OWNER;
+var ON_LOCK_ALREADY_LOCKED_BY_OWNER;
+function Mutex(locked) {
+  locked = locked === VOID ? false : locked;
+  _init_properties_Mutex_kt__jod56b();
+  return new MutexImpl(locked);
+}
+function MutexImpl$CancellableContinuationWithOwner$tryResume$lambda(this$0, this$1) {
+  return function (_unused_var__etf5q3, _unused_var__etf5q3_0, _unused_var__etf5q3_1) {
+    // Inline function 'kotlinx.coroutines.assert' call
+    this$0.c2x_1.kotlinx$atomicfu$value = this$1.f2x_1;
+    this$0.h2x(this$1.f2x_1);
+    return Unit_instance;
+  };
+}
+function MutexImpl$CancellableContinuationWithOwner$resume$lambda(this$0, this$1) {
+  return function (it) {
+    this$0.h2x(this$1.f2x_1);
+    return Unit_instance;
+  };
+}
+function holdsLockImpl($this, owner) {
+  $l$loop: while (true) {
+    if (!$this.i2x())
+      return 0;
+    var curOwner = $this.c2x_1.kotlinx$atomicfu$value;
+    if (curOwner === get_NO_OWNER())
+      continue $l$loop;
+    return curOwner === owner ? 1 : 2;
+  }
+}
+function lockSuspend($this, owner, $completion) {
+  var cancellable = getOrCreateCancellableContinuation(intercepted($completion));
+  try {
+    var contWithOwner = new CancellableContinuationWithOwner($this, cancellable, owner);
+    $this.acquireCont(contWithOwner);
+  } catch ($p) {
+    if ($p instanceof Error) {
+      var e = $p;
+      cancellable.j2q();
+      throw e;
+    } else {
+      throw $p;
+    }
+  }
+  return cancellable.k2n();
+}
+function tryLockImpl($this, owner) {
+  $l$loop: while (true) {
+    if ($this.q2x()) {
+      // Inline function 'kotlinx.coroutines.assert' call
+      $this.c2x_1.kotlinx$atomicfu$value = owner;
+      return 0;
+    } else {
+      if (owner == null)
+        return 1;
+      switch (holdsLockImpl($this, owner)) {
+        case 1:
+          return 2;
+        case 2:
+          return 1;
+        case 0:
+          continue $l$loop;
+      }
+    }
+  }
+}
+function CancellableContinuationWithOwner($outer, cont, owner) {
+  this.g2x_1 = $outer;
+  this.e2x_1 = cont;
+  this.f2x_1 = owner;
+}
+protoOf(CancellableContinuationWithOwner).p2m = function (exception) {
+  return this.e2x_1.p2m(exception);
+};
+protoOf(CancellableContinuationWithOwner).q2m = function (token) {
+  this.e2x_1.q2m(token);
+};
+protoOf(CancellableContinuationWithOwner).u2o = function (cause) {
+  return this.e2x_1.u2o(cause);
+};
+protoOf(CancellableContinuationWithOwner).w2o = function (handler) {
+  this.e2x_1.w2o(handler);
+};
+protoOf(CancellableContinuationWithOwner).r2x = function (_this__u8e3s4, value) {
+  this.e2x_1.x2o(_this__u8e3s4, Unit_instance);
+};
+protoOf(CancellableContinuationWithOwner).x2o = function (_this__u8e3s4, value) {
+  return this.r2x(_this__u8e3s4, value instanceof Unit ? value : THROW_CCE());
+};
+protoOf(CancellableContinuationWithOwner).uf = function (result) {
+  this.e2x_1.y8(result);
+};
+protoOf(CancellableContinuationWithOwner).y8 = function (result) {
+  return this.uf(result);
+};
+protoOf(CancellableContinuationWithOwner).p2j = function () {
+  return this.e2x_1.p2j();
+};
+protoOf(CancellableContinuationWithOwner).j2k = function () {
+  return this.e2x_1.j2k();
+};
+protoOf(CancellableContinuationWithOwner).t8 = function () {
+  return this.e2x_1.t8();
+};
+protoOf(CancellableContinuationWithOwner).p2q = function (segment, index) {
+  this.e2x_1.p2q(segment, index);
+};
+protoOf(CancellableContinuationWithOwner).s2x = function (value, idempotent, onCancellation) {
+  // Inline function 'kotlinx.coroutines.assert' call
+  var token = this.e2x_1.t2o(value, idempotent, MutexImpl$CancellableContinuationWithOwner$tryResume$lambda(this.g2x_1, this));
+  if (!(token == null)) {
+    // Inline function 'kotlinx.coroutines.assert' call
+    this.g2x_1.c2x_1.kotlinx$atomicfu$value = this.f2x_1;
+  }
+  return token;
+};
+protoOf(CancellableContinuationWithOwner).t2o = function (value, idempotent, onCancellation) {
+  return this.s2x(value instanceof Unit ? value : THROW_CCE(), idempotent, onCancellation);
+};
+protoOf(CancellableContinuationWithOwner).t2x = function (value, onCancellation) {
+  // Inline function 'kotlinx.coroutines.assert' call
+  this.g2x_1.c2x_1.kotlinx$atomicfu$value = this.f2x_1;
+  this.e2x_1.n2q(Unit_instance, MutexImpl$CancellableContinuationWithOwner$resume$lambda(this.g2x_1, this));
+};
+protoOf(CancellableContinuationWithOwner).y2o = function (value, onCancellation) {
+  return this.t2x(value instanceof Unit ? value : THROW_CCE(), onCancellation);
+};
+function MutexImpl$onSelectCancellationUnlockConstructor$lambda$lambda(this$0, $owner) {
+  return function (_unused_var__etf5q3, _unused_var__etf5q3_0, _unused_var__etf5q3_1) {
+    this$0.h2x($owner);
+    return Unit_instance;
+  };
+}
+function MutexImpl$onSelectCancellationUnlockConstructor$lambda(this$0) {
+  return function (_unused_var__etf5q3, owner, _unused_var__etf5q3_0) {
+    return MutexImpl$onSelectCancellationUnlockConstructor$lambda$lambda(this$0, owner);
+  };
+}
+function MutexImpl(locked) {
+  SemaphoreAndMutexImpl.call(this, 1, locked ? 1 : 0);
+  this.c2x_1 = atomic$ref$1(locked ? null : get_NO_OWNER());
+  var tmp = this;
+  tmp.d2x_1 = MutexImpl$onSelectCancellationUnlockConstructor$lambda(this);
+}
+protoOf(MutexImpl).i2x = function () {
+  return this.u2x() === 0;
+};
+protoOf(MutexImpl).v2x = function (owner, $completion) {
+  if (this.w2x(owner))
+    return Unit_instance;
+  return lockSuspend(this, owner, $completion);
+};
+protoOf(MutexImpl).w2x = function (owner) {
+  var tmp;
+  switch (tryLockImpl(this, owner)) {
+    case 0:
+      tmp = true;
+      break;
+    case 1:
+      tmp = false;
+      break;
+    case 2:
+      // Inline function 'kotlin.error' call
+
+      var message = 'This mutex is already locked by the specified owner: ' + toString_0(owner);
+      throw IllegalStateException_init_$Create$(toString(message));
+    default:
+      // Inline function 'kotlin.error' call
+
+      var message_0 = 'unexpected';
+      throw IllegalStateException_init_$Create$(toString(message_0));
+  }
+  return tmp;
+};
+protoOf(MutexImpl).h2x = function (owner) {
+  $l$loop_0: while (true) {
+    // Inline function 'kotlin.check' call
+    if (!this.i2x()) {
+      var message = 'This mutex is not locked';
+      throw IllegalStateException_init_$Create$(toString(message));
+    }
+    var curOwner = this.c2x_1.kotlinx$atomicfu$value;
+    if (curOwner === get_NO_OWNER())
+      continue $l$loop_0;
+    // Inline function 'kotlin.check' call
+    if (!(curOwner === owner || owner == null)) {
+      var message_0 = 'This mutex is locked by ' + toString_0(curOwner) + ', but ' + toString_0(owner) + ' is expected';
+      throw IllegalStateException_init_$Create$(toString(message_0));
+    }
+    if (!this.c2x_1.atomicfu$compareAndSet(curOwner, get_NO_OWNER()))
+      continue $l$loop_0;
+    this.x2x();
+    return Unit_instance;
+  }
+};
+protoOf(MutexImpl).toString = function () {
+  return 'Mutex@' + get_hexAddress(this) + '[isLocked=' + this.i2x() + ',owner=' + toString_0(this.c2x_1.kotlinx$atomicfu$value) + ']';
+};
+var properties_initialized_Mutex_kt_yv4p3j;
+function _init_properties_Mutex_kt__jod56b() {
+  if (!properties_initialized_Mutex_kt_yv4p3j) {
+    properties_initialized_Mutex_kt_yv4p3j = true;
+    NO_OWNER = new Symbol('NO_OWNER');
+    ON_LOCK_ALREADY_LOCKED_BY_OWNER = new Symbol('ALREADY_LOCKED_BY_OWNER');
+  }
+}
+function get_MAX_SPIN_CYCLES() {
+  _init_properties_Semaphore_kt__t514r6();
+  return MAX_SPIN_CYCLES;
+}
+var MAX_SPIN_CYCLES;
+function get_PERMIT() {
+  _init_properties_Semaphore_kt__t514r6();
+  return PERMIT;
+}
+var PERMIT;
+function get_TAKEN() {
+  _init_properties_Semaphore_kt__t514r6();
+  return TAKEN;
+}
+var TAKEN;
+function get_BROKEN() {
+  _init_properties_Semaphore_kt__t514r6();
+  return BROKEN;
+}
+var BROKEN;
+function get_CANCELLED() {
+  _init_properties_Semaphore_kt__t514r6();
+  return CANCELLED;
+}
+var CANCELLED;
+function get_SEGMENT_SIZE() {
+  _init_properties_Semaphore_kt__t514r6();
+  return SEGMENT_SIZE;
+}
+var SEGMENT_SIZE;
+function decPermits($this) {
+  $l$loop: while (true) {
+    var p = $this.o2x_1.atomicfu$getAndDecrement();
+    if (p > $this.j2x_1)
+      continue $l$loop;
+    return p;
+  }
+}
+function coerceAvailablePermitsAtMaximum($this) {
+  $l$loop_0: while (true) {
+    var cur = $this.o2x_1.kotlinx$atomicfu$value;
+    if (cur <= $this.j2x_1)
+      break $l$loop_0;
+    if ($this.o2x_1.atomicfu$compareAndSet(cur, $this.j2x_1))
+      break $l$loop_0;
+  }
+}
+function addAcquireToQueue($this, waiter) {
+  var curTail = $this.m2x_1.kotlinx$atomicfu$value;
+  var enqIdx = $this.n2x_1.atomicfu$getAndIncrement$long();
+  var createNewSegment = createSegment$ref();
+  var tmp0 = $this.m2x_1;
+  // Inline function 'kotlin.Long.div' call
+  var other = get_SEGMENT_SIZE();
+  var tmp2 = divide(enqIdx, fromInt(other));
+  var tmp$ret$1;
+  $l$block_2: {
+    // Inline function 'kotlinx.coroutines.internal.findSegmentAndMoveForward' call
+    while (true) {
+      var s = findSegmentInternal(curTail, tmp2, createNewSegment);
+      var tmp;
+      if (_SegmentOrClosed___get_isClosed__impl__qmxmlo(s)) {
+        tmp = true;
+      } else {
+        var tmp2_0 = _SegmentOrClosed___get_segment__impl__jvcr9l(s);
+        var tmp$ret$2;
+        $l$block_1: {
+          // Inline function 'kotlinx.coroutines.internal.moveForward' call
+          var tmp$ret$3;
+          // Inline function 'kotlinx.atomicfu.loop' call
+          while (true) {
+            var cur = tmp0.kotlinx$atomicfu$value;
+            if (compare(cur.p2p_1, tmp2_0.p2p_1) >= 0) {
+              tmp$ret$2 = true;
+              break $l$block_1;
+            }
+            if (!tmp2_0.j2w()) {
+              tmp$ret$2 = false;
+              break $l$block_1;
+            }
+            if (tmp0.atomicfu$compareAndSet(cur, tmp2_0)) {
+              if (cur.k2w()) {
+                cur.q3();
+              }
+              tmp$ret$2 = true;
+              break $l$block_1;
+            }
+            if (tmp2_0.k2w()) {
+              tmp2_0.q3();
+            }
+          }
+          tmp$ret$2 = tmp$ret$3;
+        }
+        tmp = tmp$ret$2;
+      }
+      if (tmp) {
+        tmp$ret$1 = s;
+        break $l$block_2;
+      }
+    }
+  }
+  var segment = _SegmentOrClosed___get_segment__impl__jvcr9l(tmp$ret$1);
+  // Inline function 'kotlin.Long.rem' call
+  var other_0 = get_SEGMENT_SIZE();
+  var tmp$ret$5 = modulo(enqIdx, fromInt(other_0));
+  var i = convertToInt(tmp$ret$5);
+  // Inline function 'kotlinx.coroutines.sync.SemaphoreSegment.cas' call
+  if (segment.c2y_1.atomicfu$get(i).atomicfu$compareAndSet(null, waiter)) {
+    waiter.p2q(segment, i);
+    return true;
+  }
+  var tmp4 = get_PERMIT();
+  // Inline function 'kotlinx.coroutines.sync.SemaphoreSegment.cas' call
+  var value = get_TAKEN();
+  if (segment.c2y_1.atomicfu$get(i).atomicfu$compareAndSet(tmp4, value)) {
+    if (isInterface(waiter, CancellableContinuation)) {
+      if (!isInterface(waiter, CancellableContinuation))
+        THROW_CCE();
+      waiter.y2o(Unit_instance, $this.p2x_1);
+    } else {
+      if (isInterface(waiter, SelectInstance)) {
+        waiter.u2w(Unit_instance);
+      } else {
+        // Inline function 'kotlin.error' call
+        var message = 'unexpected: ' + toString(waiter);
+        throw IllegalStateException_init_$Create$(toString(message));
+      }
+    }
+    return true;
+  }
+  // Inline function 'kotlinx.coroutines.assert' call
+  return false;
+}
+function tryResumeNextFromQueue($this) {
+  var curHead = $this.k2x_1.kotlinx$atomicfu$value;
+  var deqIdx = $this.l2x_1.atomicfu$getAndIncrement$long();
+  // Inline function 'kotlin.Long.div' call
+  var other = get_SEGMENT_SIZE();
+  var id = divide(deqIdx, fromInt(other));
+  var createNewSegment = createSegment$ref();
+  var tmp0 = $this.k2x_1;
+  var tmp$ret$1;
+  $l$block_2: {
+    // Inline function 'kotlinx.coroutines.internal.findSegmentAndMoveForward' call
+    while (true) {
+      var s = findSegmentInternal(curHead, id, createNewSegment);
+      var tmp;
+      if (_SegmentOrClosed___get_isClosed__impl__qmxmlo(s)) {
+        tmp = true;
+      } else {
+        var tmp2 = _SegmentOrClosed___get_segment__impl__jvcr9l(s);
+        var tmp$ret$2;
+        $l$block_1: {
+          // Inline function 'kotlinx.coroutines.internal.moveForward' call
+          var tmp$ret$3;
+          // Inline function 'kotlinx.atomicfu.loop' call
+          while (true) {
+            var cur = tmp0.kotlinx$atomicfu$value;
+            if (compare(cur.p2p_1, tmp2.p2p_1) >= 0) {
+              tmp$ret$2 = true;
+              break $l$block_1;
+            }
+            if (!tmp2.j2w()) {
+              tmp$ret$2 = false;
+              break $l$block_1;
+            }
+            if (tmp0.atomicfu$compareAndSet(cur, tmp2)) {
+              if (cur.k2w()) {
+                cur.q3();
+              }
+              tmp$ret$2 = true;
+              break $l$block_1;
+            }
+            if (tmp2.k2w()) {
+              tmp2.q3();
+            }
+          }
+          tmp$ret$2 = tmp$ret$3;
+        }
+        tmp = tmp$ret$2;
+      }
+      if (tmp) {
+        tmp$ret$1 = s;
+        break $l$block_2;
+      }
+    }
+  }
+  var segment = _SegmentOrClosed___get_segment__impl__jvcr9l(tmp$ret$1);
+  segment.p2w();
+  if (compare(segment.p2p_1, id) > 0)
+    return false;
+  // Inline function 'kotlin.Long.rem' call
+  var other_0 = get_SEGMENT_SIZE();
+  var tmp$ret$5 = modulo(deqIdx, fromInt(other_0));
+  var i = convertToInt(tmp$ret$5);
+  // Inline function 'kotlinx.coroutines.sync.SemaphoreSegment.getAndSet' call
+  var value = get_PERMIT();
+  var cellState = segment.c2y_1.atomicfu$get(i).atomicfu$getAndSet(value);
+  if (cellState === null) {
+    // Inline function 'kotlin.repeat' call
+    var times = get_MAX_SPIN_CYCLES();
+    var inductionVariable = 0;
+    if (inductionVariable < times)
+      do {
+        var index = inductionVariable;
+        inductionVariable = inductionVariable + 1 | 0;
+        // Inline function 'kotlinx.coroutines.sync.SemaphoreSegment.get' call
+        if (segment.c2y_1.atomicfu$get(i).kotlinx$atomicfu$value === get_TAKEN())
+          return true;
+      }
+       while (inductionVariable < times);
+    var tmp4 = get_PERMIT();
+    // Inline function 'kotlinx.coroutines.sync.SemaphoreSegment.cas' call
+    var value_0 = get_BROKEN();
+    return !segment.c2y_1.atomicfu$get(i).atomicfu$compareAndSet(tmp4, value_0);
+  } else if (cellState === get_CANCELLED())
+    return false;
+  else
+    return tryResumeAcquire($this, cellState);
+}
+function tryResumeAcquire($this, $receiver) {
+  var tmp;
+  if (isInterface($receiver, CancellableContinuation)) {
+    if (!isInterface($receiver, CancellableContinuation))
+      THROW_CCE();
+    var token = $receiver.t2o(Unit_instance, null, $this.p2x_1);
+    var tmp_0;
+    if (!(token == null)) {
+      $receiver.q2m(token);
+      tmp_0 = true;
+    } else {
+      tmp_0 = false;
+    }
+    tmp = tmp_0;
+  } else {
+    if (isInterface($receiver, SelectInstance)) {
+      tmp = $receiver.t2w($this, Unit_instance);
+    } else {
+      // Inline function 'kotlin.error' call
+      var message = 'unexpected: ' + toString($receiver);
+      throw IllegalStateException_init_$Create$(toString(message));
+    }
+  }
+  return tmp;
+}
+function SemaphoreAndMutexImpl$onCancellationRelease$lambda(this$0) {
+  return function (_unused_var__etf5q3, _unused_var__etf5q3_0, _unused_var__etf5q3_1) {
+    this$0.x2x();
+    return Unit_instance;
+  };
+}
+function createSegment$ref() {
+  return constructCallableReference(function (p0, p1) {
+    return createSegment(p0, p1);
+  }, 2, 0, 54, 'createSegment');
+}
+function SemaphoreAndMutexImpl(permits, acquiredPermits) {
+  this.j2x_1 = permits;
+  this.l2x_1 = atomic$long$1(new Long(0, 0));
+  this.n2x_1 = atomic$long$1(new Long(0, 0));
+  // Inline function 'kotlin.require' call
+  if (!(this.j2x_1 > 0)) {
+    var message = 'Semaphore should have at least 1 permit, but had ' + this.j2x_1;
+    throw IllegalArgumentException_init_$Create$(toString(message));
+  }
+  // Inline function 'kotlin.require' call
+  if (!(0 <= acquiredPermits ? acquiredPermits <= this.j2x_1 : false)) {
+    var message_0 = 'The number of acquired permits should be in 0..' + this.j2x_1;
+    throw IllegalArgumentException_init_$Create$(toString(message_0));
+  }
+  var s = new SemaphoreSegment(new Long(0, 0), null, 2);
+  this.k2x_1 = atomic$ref$1(s);
+  this.m2x_1 = atomic$ref$1(s);
+  this.o2x_1 = atomic$int$1(this.j2x_1 - acquiredPermits | 0);
+  var tmp = this;
+  tmp.p2x_1 = SemaphoreAndMutexImpl$onCancellationRelease$lambda(this);
+}
+protoOf(SemaphoreAndMutexImpl).u2x = function () {
+  // Inline function 'kotlin.math.max' call
+  var a = this.o2x_1.kotlinx$atomicfu$value;
+  return Math.max(a, 0);
+};
+protoOf(SemaphoreAndMutexImpl).q2x = function () {
+  $l$loop: while (true) {
+    var p = this.o2x_1.kotlinx$atomicfu$value;
+    if (p > this.j2x_1) {
+      coerceAvailablePermitsAtMaximum(this);
+      continue $l$loop;
+    }
+    if (p <= 0)
+      return false;
+    if (this.o2x_1.atomicfu$compareAndSet(p, p - 1 | 0))
+      return true;
+  }
+};
+protoOf(SemaphoreAndMutexImpl).acquireCont = function (waiter) {
+  var tmp$ret$0;
+  $l$block_0: {
+    // Inline function 'kotlinx.coroutines.sync.SemaphoreAndMutexImpl.acquire' call
+    while (true) {
+      var p = decPermits(this);
+      if (p > 0) {
+        waiter.y2o(Unit_instance, this.p2x_1);
+        tmp$ret$0 = Unit_instance;
+        break $l$block_0;
+      }
+      if (addAcquireToQueue(this, isInterface(waiter, Waiter) ? waiter : THROW_CCE())) {
+        tmp$ret$0 = Unit_instance;
+        break $l$block_0;
+      }
+    }
+    tmp$ret$0 = Unit_instance;
+  }
+  return tmp$ret$0;
+};
+protoOf(SemaphoreAndMutexImpl).x2x = function () {
+  while (true) {
+    var p = this.o2x_1.atomicfu$getAndIncrement();
+    if (p >= this.j2x_1) {
+      coerceAvailablePermitsAtMaximum(this);
+      // Inline function 'kotlin.error' call
+      var message = 'The number of released permits cannot be greater than ' + this.j2x_1;
+      throw IllegalStateException_init_$Create$(toString(message));
+    }
+    if (p >= 0)
+      return Unit_instance;
+    if (tryResumeNextFromQueue(this))
+      return Unit_instance;
+  }
+};
+function SemaphoreSegment(id, prev, pointers) {
+  Segment.call(this, id, prev, pointers);
+  this.c2y_1 = atomicfu$AtomicRefArray$ofNulls(get_SEGMENT_SIZE());
+}
+protoOf(SemaphoreSegment).e2w = function () {
+  return get_SEGMENT_SIZE();
+};
+protoOf(SemaphoreSegment).r2p = function (index, cause, context) {
+  // Inline function 'kotlinx.coroutines.sync.SemaphoreSegment.set' call
+  var value = get_CANCELLED();
+  this.c2y_1.atomicfu$get(index).kotlinx$atomicfu$value = value;
+  this.l2w();
+};
+protoOf(SemaphoreSegment).toString = function () {
+  return 'SemaphoreSegment[id=' + this.p2p_1.toString() + ', hashCode=' + hashCode(this) + ']';
+};
+function createSegment(id, prev) {
+  _init_properties_Semaphore_kt__t514r6();
+  return new SemaphoreSegment(id, prev, 0);
+}
+var properties_initialized_Semaphore_kt_uqcwok;
+function _init_properties_Semaphore_kt__t514r6() {
+  if (!properties_initialized_Semaphore_kt_uqcwok) {
+    properties_initialized_Semaphore_kt_uqcwok = true;
+    MAX_SPIN_CYCLES = systemProp('kotlinx.coroutines.semaphore.maxSpinCycles', 100);
+    PERMIT = new Symbol('PERMIT');
+    TAKEN = new Symbol('TAKEN');
+    BROKEN = new Symbol('BROKEN');
+    CANCELLED = new Symbol('CANCELLED');
+    SEGMENT_SIZE = systemProp('kotlinx.coroutines.semaphore.segmentSize', 16);
   }
 }
 function createDefaultDispatcher() {
@@ -3552,7 +4951,7 @@ function get_DEBUG() {
 }
 var DEBUG;
 function get_classSimpleName(_this__u8e3s4) {
-  var tmp0_elvis_lhs = getKClassFromExpression(_this__u8e3s4).x9();
+  var tmp0_elvis_lhs = getKClassFromExpression(_this__u8e3s4).ca();
   return tmp0_elvis_lhs == null ? 'Unknown' : tmp0_elvis_lhs;
 }
 function get_hexAddress(_this__u8e3s4) {
@@ -3570,8 +4969,8 @@ function NodeDispatcher() {
   NodeDispatcher_instance = this;
   SetTimeoutBasedDispatcher.call(this);
 }
-protoOf(NodeDispatcher).k2o = function () {
-  process.nextTick(this.r2o_1.p2o_1);
+protoOf(NodeDispatcher).f2y = function () {
+  process.nextTick(this.m2y_1.k2y_1);
 };
 var NodeDispatcher_instance;
 function NodeDispatcher_getInstance() {
@@ -3581,31 +4980,34 @@ function NodeDispatcher_getInstance() {
 }
 function ScheduledMessageQueue$processQueue$lambda(this$0) {
   return function () {
-    this$0.v2o();
+    this$0.q2y();
     return Unit_instance;
   };
 }
 function ScheduledMessageQueue(dispatcher) {
   MessageQueue.call(this);
-  this.o2o_1 = dispatcher;
+  this.j2y_1 = dispatcher;
   var tmp = this;
-  tmp.p2o_1 = ScheduledMessageQueue$processQueue$lambda(this);
+  tmp.k2y_1 = ScheduledMessageQueue$processQueue$lambda(this);
 }
-protoOf(ScheduledMessageQueue).w2o = function () {
-  this.o2o_1.k2o();
+protoOf(ScheduledMessageQueue).r2y = function () {
+  this.j2y_1.f2y();
 };
-protoOf(ScheduledMessageQueue).x2o = function () {
-  setTimeout(this.p2o_1, 0);
+protoOf(ScheduledMessageQueue).s2y = function () {
+  setTimeout(this.k2y_1, 0);
 };
-protoOf(ScheduledMessageQueue).y2o = function (timeout) {
-  setTimeout(this.p2o_1, timeout);
+protoOf(ScheduledMessageQueue).t2y = function (timeout) {
+  setTimeout(this.k2y_1, timeout);
 };
+function w3cSetTimeout(handler, timeout) {
+  return setTimeout(handler, timeout);
+}
 function WindowMessageQueue$lambda(this$0) {
   return function (event) {
     var tmp;
-    if (event.source == this$0.l2p_1 && event.data == this$0.m2p_1) {
+    if (event.source == this$0.g2z_1 && event.data == this$0.h2z_1) {
       event.stopPropagation();
-      this$0.v2o();
+      this$0.q2y();
       tmp = Unit_instance;
     }
     return Unit_instance;
@@ -3613,23 +5015,35 @@ function WindowMessageQueue$lambda(this$0) {
 }
 function WindowMessageQueue$schedule$lambda(this$0) {
   return function (it) {
-    this$0.v2o();
+    this$0.q2y();
     return Unit_instance;
   };
 }
 function WindowMessageQueue(window_0) {
   MessageQueue.call(this);
-  this.l2p_1 = window_0;
-  this.m2p_1 = 'dispatchCoroutine';
-  this.l2p_1.addEventListener('message', WindowMessageQueue$lambda(this), true);
+  this.g2z_1 = window_0;
+  this.h2z_1 = 'dispatchCoroutine';
+  this.g2z_1.addEventListener('message', WindowMessageQueue$lambda(this), true);
 }
-protoOf(WindowMessageQueue).w2o = function () {
+protoOf(WindowMessageQueue).r2y = function () {
   var tmp = Promise.resolve(Unit_instance);
   tmp.then(WindowMessageQueue$schedule$lambda(this));
 };
-protoOf(WindowMessageQueue).x2o = function () {
-  this.l2p_1.postMessage(this.m2p_1, '*');
+protoOf(WindowMessageQueue).s2y = function () {
+  this.g2z_1.postMessage(this.h2z_1, '*');
 };
+function w3cSetTimeout_0(window_0, handler, timeout) {
+  return setTimeout_0(window_0, handler, timeout);
+}
+function w3cClearTimeout(window_0, handle) {
+  return window_0.clearTimeout(handle);
+}
+function w3cClearTimeout_0(handle) {
+  return clearTimeout(handle);
+}
+function setTimeout_0(window_0, handler, timeout) {
+  return window_0.setTimeout(handler, timeout);
+}
 function asCoroutineDispatcher(_this__u8e3s4) {
   // Inline function 'kotlin.js.asDynamic' call
   var tmp0_elvis_lhs = _this__u8e3s4.coroutineDispatcher;
@@ -3654,7 +5068,7 @@ function createEventLoop() {
 function UnconfinedEventLoop() {
   EventLoop.call(this);
 }
-protoOf(UnconfinedEventLoop).z2j = function (context, block) {
+protoOf(UnconfinedEventLoop).g2r = function (context, block) {
   unsupported();
 };
 function unsupported() {
@@ -3664,8 +5078,8 @@ function SetTimeoutDispatcher() {
   SetTimeoutDispatcher_instance = this;
   SetTimeoutBasedDispatcher.call(this);
 }
-protoOf(SetTimeoutDispatcher).k2o = function () {
-  this.r2o_1.y2o(0);
+protoOf(SetTimeoutDispatcher).f2y = function () {
+  this.m2y_1.t2y(0);
 };
 var SetTimeoutDispatcher_instance;
 function SetTimeoutDispatcher_getInstance() {
@@ -3673,107 +5087,118 @@ function SetTimeoutDispatcher_getInstance() {
     new SetTimeoutDispatcher();
   return SetTimeoutDispatcher_instance;
 }
+function SetTimeoutBasedDispatcher$scheduleResumeAfterDelay$lambda($continuation, this$0) {
+  return function () {
+    // Inline function 'kotlin.with' call
+    $continuation.x2o(this$0, Unit_instance);
+    return Unit_instance;
+  };
+}
 function SetTimeoutBasedDispatcher() {
   CoroutineDispatcher.call(this);
-  this.r2o_1 = new ScheduledMessageQueue(this);
+  this.m2y_1 = new ScheduledMessageQueue(this);
 }
-protoOf(SetTimeoutBasedDispatcher).z2j = function (context, block) {
-  this.r2o_1.h2p(block);
+protoOf(SetTimeoutBasedDispatcher).g2r = function (context, block) {
+  this.m2y_1.c2z(block);
+};
+protoOf(SetTimeoutBasedDispatcher).o2r = function (timeMillis, continuation) {
+  var handle = w3cSetTimeout(SetTimeoutBasedDispatcher$scheduleResumeAfterDelay$lambda(continuation, this), delayToInt(timeMillis));
+  invokeOnCancellation(continuation, new ClearTimeout(handle));
 };
 function MessageQueue() {
-  this.s2o_1 = ArrayDeque_init_$Create$();
-  this.t2o_1 = 16;
-  this.u2o_1 = false;
+  this.n2y_1 = ArrayDeque_init_$Create$();
+  this.o2y_1 = 16;
+  this.p2y_1 = false;
 }
-protoOf(MessageQueue).z2o = function (element) {
-  return this.s2o_1.h(element);
+protoOf(MessageQueue).u2y = function (element) {
+  return this.n2y_1.h(element);
 };
 protoOf(MessageQueue).h = function (element) {
-  return this.z2o((!(element == null) ? isInterface(element, Runnable) : false) ? element : THROW_CCE());
+  return this.u2y((!(element == null) ? isInterface(element, Runnable) : false) ? element : THROW_CCE());
 };
-protoOf(MessageQueue).a2p = function (index, element) {
-  this.s2o_1.d2(index, element);
+protoOf(MessageQueue).v2y = function (index, element) {
+  this.n2y_1.e2(index, element);
 };
-protoOf(MessageQueue).d2 = function (index, element) {
-  return this.a2p(index, (!(element == null) ? isInterface(element, Runnable) : false) ? element : THROW_CCE());
+protoOf(MessageQueue).e2 = function (index, element) {
+  return this.v2y(index, (!(element == null) ? isInterface(element, Runnable) : false) ? element : THROW_CCE());
 };
-protoOf(MessageQueue).b2p = function (index, elements) {
-  return this.s2o_1.a2(index, elements);
+protoOf(MessageQueue).w2y = function (index, elements) {
+  return this.n2y_1.b2(index, elements);
 };
-protoOf(MessageQueue).a2 = function (index, elements) {
-  return this.b2p(index, elements);
+protoOf(MessageQueue).b2 = function (index, elements) {
+  return this.w2y(index, elements);
 };
-protoOf(MessageQueue).c2p = function (elements) {
-  return this.s2o_1.q(elements);
+protoOf(MessageQueue).x2y = function (elements) {
+  return this.n2y_1.q(elements);
 };
 protoOf(MessageQueue).q = function (elements) {
-  return this.c2p(elements);
+  return this.x2y(elements);
 };
-protoOf(MessageQueue).b2 = function () {
-  this.s2o_1.b2();
+protoOf(MessageQueue).c2 = function () {
+  this.n2y_1.c2();
 };
 protoOf(MessageQueue).s = function (index) {
-  return this.s2o_1.s(index);
+  return this.n2y_1.s(index);
 };
-protoOf(MessageQueue).d2p = function (element) {
-  return this.s2o_1.z1(element);
+protoOf(MessageQueue).y2y = function (element) {
+  return this.n2y_1.a2(element);
 };
-protoOf(MessageQueue).z1 = function (element) {
+protoOf(MessageQueue).a2 = function (element) {
   if (!(!(element == null) ? isInterface(element, Runnable) : false))
     return false;
-  return this.d2p((!(element == null) ? isInterface(element, Runnable) : false) ? element : THROW_CCE());
+  return this.y2y((!(element == null) ? isInterface(element, Runnable) : false) ? element : THROW_CCE());
 };
-protoOf(MessageQueue).e2 = function (index) {
-  return this.s2o_1.e2(index);
+protoOf(MessageQueue).f2 = function (index) {
+  return this.n2y_1.f2(index);
 };
-protoOf(MessageQueue).e2p = function (index, element) {
-  return this.s2o_1.c2(index, element);
+protoOf(MessageQueue).z2y = function (index, element) {
+  return this.n2y_1.d2(index, element);
 };
-protoOf(MessageQueue).c2 = function (index, element) {
-  return this.e2p(index, (!(element == null) ? isInterface(element, Runnable) : false) ? element : THROW_CCE());
+protoOf(MessageQueue).d2 = function (index, element) {
+  return this.z2y(index, (!(element == null) ? isInterface(element, Runnable) : false) ? element : THROW_CCE());
 };
-protoOf(MessageQueue).t1 = function (fromIndex, toIndex) {
-  return this.s2o_1.t1(fromIndex, toIndex);
+protoOf(MessageQueue).u1 = function (fromIndex, toIndex) {
+  return this.n2y_1.u1(fromIndex, toIndex);
 };
-protoOf(MessageQueue).f2p = function (element) {
-  return this.s2o_1.t(element);
+protoOf(MessageQueue).a2z = function (element) {
+  return this.n2y_1.t(element);
 };
 protoOf(MessageQueue).t = function (element) {
   if (!(!(element == null) ? isInterface(element, Runnable) : false))
     return false;
-  return this.f2p((!(element == null) ? isInterface(element, Runnable) : false) ? element : THROW_CCE());
+  return this.a2z((!(element == null) ? isInterface(element, Runnable) : false) ? element : THROW_CCE());
 };
 protoOf(MessageQueue).m = function (index) {
-  return this.s2o_1.m(index);
+  return this.n2y_1.m(index);
 };
-protoOf(MessageQueue).g2p = function (element) {
-  return this.s2o_1.u(element);
+protoOf(MessageQueue).b2z = function (element) {
+  return this.n2y_1.u(element);
 };
 protoOf(MessageQueue).u = function (element) {
   if (!(!(element == null) ? isInterface(element, Runnable) : false))
     return -1;
-  return this.g2p((!(element == null) ? isInterface(element, Runnable) : false) ? element : THROW_CCE());
+  return this.b2z((!(element == null) ? isInterface(element, Runnable) : false) ? element : THROW_CCE());
 };
 protoOf(MessageQueue).r = function () {
-  return this.s2o_1.r();
+  return this.n2y_1.r();
 };
 protoOf(MessageQueue).i = function () {
-  return this.s2o_1.i();
+  return this.n2y_1.i();
 };
 protoOf(MessageQueue).l = function () {
-  return this.s2o_1.be_1;
+  return this.n2y_1.ge_1;
 };
-protoOf(MessageQueue).h2p = function (element) {
-  this.z2o(element);
-  if (!this.u2o_1) {
-    this.u2o_1 = true;
-    this.w2o();
+protoOf(MessageQueue).c2z = function (element) {
+  this.u2y(element);
+  if (!this.p2y_1) {
+    this.p2y_1 = true;
+    this.r2y();
   }
 };
-protoOf(MessageQueue).v2o = function () {
+protoOf(MessageQueue).q2y = function () {
   try {
     // Inline function 'kotlin.repeat' call
-    var times = this.t2o_1;
+    var times = this.o2y_1;
     var inductionVariable = 0;
     if (inductionVariable < times)
       do {
@@ -3787,54 +5212,91 @@ protoOf(MessageQueue).v2o = function () {
           tmp = tmp0_elvis_lhs;
         }
         var element = tmp;
-        element.d2j();
+        element.w2q();
       }
        while (inductionVariable < times);
   }finally {
     if (this.r()) {
-      this.u2o_1 = false;
+      this.p2y_1 = false;
     } else {
-      this.x2o();
+      this.s2y();
     }
   }
 };
+function WindowClearTimeout($outer, handle) {
+  this.p2z_1 = $outer;
+  ClearTimeout.call(this, handle);
+}
+protoOf(WindowClearTimeout).h2m = function () {
+  w3cClearTimeout(this.p2z_1.r2z_1, this.t2z_1);
+};
+function WindowDispatcher$scheduleResumeAfterDelay$lambda($continuation, this$0) {
+  return function () {
+    // Inline function 'kotlin.with' call
+    $continuation.x2o(this$0, Unit_instance);
+    return Unit_instance;
+  };
+}
 function WindowDispatcher(window_0) {
   CoroutineDispatcher.call(this);
-  this.u2p_1 = window_0;
-  this.v2p_1 = new WindowMessageQueue(this.u2p_1);
+  this.r2z_1 = window_0;
+  this.s2z_1 = new WindowMessageQueue(this.r2z_1);
 }
-protoOf(WindowDispatcher).z2j = function (context, block) {
-  return this.v2p_1.h2p(block);
+protoOf(WindowDispatcher).g2r = function (context, block) {
+  return this.s2z_1.c2z(block);
+};
+protoOf(WindowDispatcher).o2r = function (timeMillis, continuation) {
+  var handle = w3cSetTimeout_0(this.r2z_1, WindowDispatcher$scheduleResumeAfterDelay$lambda(continuation, this), delayToInt(timeMillis));
+  invokeOnCancellation(continuation, new WindowClearTimeout(this, handle));
+};
+function delayToInt(timeMillis) {
+  return convertToInt(coerceIn(timeMillis, new Long(0, 0), new Long(2147483647, 0)));
+}
+function ClearTimeout(handle) {
+  this.t2z_1 = handle;
+}
+protoOf(ClearTimeout).h2m = function () {
+  w3cClearTimeout_0(this.t2z_1);
+};
+protoOf(ClearTimeout).i2m = function (cause) {
+  this.h2m();
+};
+protoOf(ClearTimeout).toString = function () {
+  return 'ClearTimeout[' + this.t2z_1 + ']';
 };
 function newCoroutineContext(_this__u8e3s4, context) {
-  var combined = _this__u8e3s4.s2e().eg(context);
-  return !(combined === Dispatchers_getInstance().f2n_1) && combined.v8(Key_instance) == null ? combined.eg(Dispatchers_getInstance().f2n_1) : combined;
+  var combined = _this__u8e3s4.o2j().jg(context);
+  return !(combined === Dispatchers_getInstance().j2r_1) && combined.a9(Key_instance) == null ? combined.jg(Dispatchers_getInstance().j2r_1) : combined;
 }
 function newCoroutineContext_0(_this__u8e3s4, addedContext) {
-  return _this__u8e3s4.eg(addedContext);
+  return _this__u8e3s4.jg(addedContext);
 }
 function UndispatchedCoroutine(context, uCont) {
   ScopeCoroutine.call(this, context, uCont);
 }
-protoOf(UndispatchedCoroutine).c2f = function (state) {
-  return this.c2h_1.t8(recoverResult(state, this.c2h_1));
+protoOf(UndispatchedCoroutine).y2j = function (state) {
+  return this.s2o_1.y8(recoverResult(state, this.s2o_1));
 };
 function toDebugString(_this__u8e3s4) {
   return toString(_this__u8e3s4);
+}
+function get_DefaultDelay() {
+  var tmp = Dispatchers_getInstance().j2r_1;
+  return isInterface(tmp, Delay) ? tmp : THROW_CCE();
 }
 function get_coroutineName(_this__u8e3s4) {
   return null;
 }
 function Dispatchers() {
   Dispatchers_instance = this;
-  this.f2n_1 = createDefaultDispatcher();
-  this.g2n_1 = Unconfined_getInstance();
-  this.h2n_1 = new JsMainDispatcher(this.f2n_1, false);
-  this.i2n_1 = null;
+  this.j2r_1 = createDefaultDispatcher();
+  this.k2r_1 = Unconfined_getInstance();
+  this.l2r_1 = new JsMainDispatcher(this.j2r_1, false);
+  this.m2r_1 = null;
 }
-protoOf(Dispatchers).j2n = function () {
-  var tmp0_elvis_lhs = this.i2n_1;
-  return tmp0_elvis_lhs == null ? this.h2n_1 : tmp0_elvis_lhs;
+protoOf(Dispatchers).n2r = function () {
+  var tmp0_elvis_lhs = this.m2r_1;
+  return tmp0_elvis_lhs == null ? this.l2r_1 : tmp0_elvis_lhs;
 };
 var Dispatchers_instance;
 function Dispatchers_getInstance() {
@@ -3844,30 +5306,30 @@ function Dispatchers_getInstance() {
 }
 function JsMainDispatcher(delegate, invokeImmediately) {
   MainCoroutineDispatcher.call(this);
-  this.b2q_1 = delegate;
-  this.c2q_1 = invokeImmediately;
-  this.d2q_1 = this.c2q_1 ? this : new JsMainDispatcher(this.b2q_1, true);
+  this.z2z_1 = delegate;
+  this.a30_1 = invokeImmediately;
+  this.b30_1 = this.a30_1 ? this : new JsMainDispatcher(this.z2z_1, true);
 }
-protoOf(JsMainDispatcher).d2n = function () {
-  return this.d2q_1;
+protoOf(JsMainDispatcher).h2v = function () {
+  return this.b30_1;
 };
-protoOf(JsMainDispatcher).y2j = function (context) {
-  return !this.c2q_1;
+protoOf(JsMainDispatcher).f2r = function (context) {
+  return !this.a30_1;
 };
-protoOf(JsMainDispatcher).z2j = function (context, block) {
-  return this.b2q_1.z2j(context, block);
+protoOf(JsMainDispatcher).g2r = function (context, block) {
+  return this.z2z_1.g2r(context, block);
 };
 protoOf(JsMainDispatcher).toString = function () {
-  var tmp0_elvis_lhs = this.e2n();
-  return tmp0_elvis_lhs == null ? this.b2q_1.toString() : tmp0_elvis_lhs;
+  var tmp0_elvis_lhs = this.i2v();
+  return tmp0_elvis_lhs == null ? this.z2z_1.toString() : tmp0_elvis_lhs;
 };
 function JobCancellationException(message, cause, job) {
   CancellationException_init_$Init$(message, cause, this);
   captureStack(this, JobCancellationException);
-  this.e2q_1 = job;
+  this.c30_1 = job;
 }
 protoOf(JobCancellationException).toString = function () {
-  return protoOf(CancellationException).toString.call(this) + '; job=' + toString(this.e2q_1);
+  return protoOf(CancellationException).toString.call(this) + '; job=' + toString(this.c30_1);
 };
 protoOf(JobCancellationException).equals = function (other) {
   var tmp;
@@ -3883,7 +5345,7 @@ protoOf(JobCancellationException).equals = function (other) {
       tmp_2 = false;
     }
     if (tmp_2) {
-      tmp_1 = equals(other.e2q_1, this.e2q_1);
+      tmp_1 = equals(other.c30_1, this.c30_1);
     } else {
       tmp_1 = false;
     }
@@ -3897,7 +5359,7 @@ protoOf(JobCancellationException).equals = function (other) {
   return tmp;
 };
 protoOf(JobCancellationException).hashCode = function () {
-  var tmp = imul(imul(getStringHashCode(ensureNotNull(this.message)), 31) + hashCode(this.e2q_1) | 0, 31);
+  var tmp = imul(imul(getStringHashCode(ensureNotNull(this.message)), 31) + hashCode(this.c30_1) | 0, 31);
   var tmp0_safe_receiver = this.cause;
   var tmp0_elvis_lhs = tmp0_safe_receiver == null ? null : hashCode(tmp0_safe_receiver);
   return tmp + (tmp0_elvis_lhs == null ? 0 : tmp0_elvis_lhs) | 0;
@@ -3934,41 +5396,41 @@ function _init_properties_CoroutineExceptionHandlerImpl_kt__37d7wf() {
   }
 }
 function LockFreeLinkedListNode() {
-  this.r2j_1 = this;
-  this.s2j_1 = this;
-  this.t2j_1 = false;
+  this.w2m_1 = this;
+  this.x2m_1 = this;
+  this.y2m_1 = false;
 }
-protoOf(LockFreeLinkedListNode).u2j = function (node, permissionsBitmask) {
-  var prev = this.s2j_1;
+protoOf(LockFreeLinkedListNode).z2m = function (node, permissionsBitmask) {
+  var prev = this.x2m_1;
   var tmp;
   if (prev instanceof ListClosed) {
-    tmp = ((prev.i2q_1 & permissionsBitmask) === 0 && prev.u2j(node, permissionsBitmask));
+    tmp = ((prev.g30_1 & permissionsBitmask) === 0 && prev.z2m(node, permissionsBitmask));
   } else {
-    node.r2j_1 = this;
-    node.s2j_1 = prev;
-    prev.r2j_1 = node;
-    this.s2j_1 = node;
+    node.w2m_1 = this;
+    node.x2m_1 = prev;
+    prev.w2m_1 = node;
+    this.x2m_1 = node;
     tmp = true;
   }
   return tmp;
 };
-protoOf(LockFreeLinkedListNode).z2k = function (forbiddenElementsBit) {
-  this.u2j(new ListClosed(forbiddenElementsBit), forbiddenElementsBit);
+protoOf(LockFreeLinkedListNode).m2s = function (forbiddenElementsBit) {
+  this.z2m(new ListClosed(forbiddenElementsBit), forbiddenElementsBit);
 };
-protoOf(LockFreeLinkedListNode).v2j = function () {
-  if (this.t2j_1)
+protoOf(LockFreeLinkedListNode).a2n = function () {
+  if (this.y2m_1)
     return false;
-  var prev = this.s2j_1;
-  var next = this.r2j_1;
-  prev.r2j_1 = next;
-  next.s2j_1 = prev;
-  this.t2j_1 = true;
+  var prev = this.x2m_1;
+  var next = this.w2m_1;
+  prev.w2m_1 = next;
+  next.x2m_1 = prev;
+  this.y2m_1 = true;
   return true;
 };
-protoOf(LockFreeLinkedListNode).w2j = function (node) {
-  if (!(this.r2j_1 === this))
+protoOf(LockFreeLinkedListNode).b2n = function (node) {
+  if (!(this.w2m_1 === this))
     return false;
-  this.u2j(node, -2147483648);
+  this.z2m(node, -2147483648);
   return true;
 };
 function LockFreeLinkedListHead() {
@@ -3976,7 +5438,7 @@ function LockFreeLinkedListHead() {
 }
 function ListClosed(forbiddenElementsBitmask) {
   LockFreeLinkedListNode.call(this);
-  this.i2q_1 = forbiddenElementsBitmask;
+  this.g30_1 = forbiddenElementsBitmask;
 }
 function recoverStackTrace(exception, continuation) {
   return exception;
@@ -3986,29 +5448,34 @@ function unwrap(exception) {
 }
 function SynchronizedObject() {
 }
+function systemProp_1(propertyName) {
+  return null;
+}
 function threadContextElements(context) {
   return 0;
 }
 function CommonThreadLocal() {
-  this.p2k_1 = null;
+  this.c2s_1 = null;
 }
-protoOf(CommonThreadLocal).q2k = function () {
-  return this.p2k_1;
+protoOf(CommonThreadLocal).d2s = function () {
+  return this.c2s_1;
 };
-protoOf(CommonThreadLocal).r2k = function (value) {
-  this.p2k_1 = value;
+protoOf(CommonThreadLocal).e2s = function (value) {
+  this.c2s_1 = value;
 };
 function commonThreadLocal(name) {
   return new CommonThreadLocal();
 }
 //region block: post-declaration
-protoOf(JobSupport).eg = plus;
-protoOf(JobSupport).v8 = get_0;
-protoOf(JobSupport).dg = fold;
-protoOf(JobSupport).cg = minusKey_0;
-protoOf(CancellableContinuationImpl).e2h = cancel$default;
-protoOf(CoroutineDispatcher).v8 = get;
-protoOf(CoroutineDispatcher).cg = minusKey;
+protoOf(JobSupport).w2k = cancel$default;
+protoOf(JobSupport).jg = plus;
+protoOf(JobSupport).a9 = get_0;
+protoOf(JobSupport).ig = fold;
+protoOf(JobSupport).hg = minusKey_0;
+protoOf(CancellableContinuationImpl).v2o = cancel$default_0;
+protoOf(CoroutineDispatcher).a9 = get;
+protoOf(CoroutineDispatcher).hg = minusKey;
+protoOf(CancellableContinuationWithOwner).v2o = cancel$default_0;
 //endregion
 //region block: init
 Active_instance = new Active();
@@ -4024,15 +5491,20 @@ export {
   CoroutineStart_UNDISPATCHED_getInstance as CoroutineStart_UNDISPATCHED_getInstance36t7e2kqqnuqp,
   Key_instance_1 as Key_instance27cl4xxdoduaj,
   Key_instance_2 as Key_instancepi2bbb0csu5f,
+  awaitAll as awaitAllfig2t8ybkmg8,
   coroutineScope as coroutineScope2qhrb6lhutwsn,
+  delay as delayp0o4nsccwai,
   withContext as withContext3b6r4oljqqy1b,
   MutableStateFlow as MutableStateFlow34bfoyvwu8czu,
+  Mutex as Mutex16li1l0asjv17,
   CancellableContinuationImpl as CancellableContinuationImpl1cx201opicavg,
   CoroutineDispatcher as CoroutineDispatcherizb7p9bijexj,
   CoroutineScope_0 as CoroutineScopelux7s7zphw7e,
   CoroutineScope as CoroutineScopefcb5f5dwqcas,
-  Job as Job13y4jkazwjho0,
+  Job_0 as Job13y4jkazwjho0,
+  MainScope as MainScope1gi1r4abhrtmm,
   SupervisorJob as SupervisorJobythnfxkr3jxc,
+  async as asyncz02dsa2nb2zt,
   cancel as cancel1xim2hrvjmwpn,
   get_job as get_job2zvlvce9o9a29,
   launch as launch1c91vkjzdi9sd,
