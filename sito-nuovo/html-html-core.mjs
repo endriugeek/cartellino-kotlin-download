@@ -43,10 +43,10 @@ import {
 //endregion
 //region block: pre-declaration
 function onClick(listener) {
-  this.k4u(new MouseEventListener('click', listener));
+  this.z4w(new MouseEventListener('click', listener));
 }
 function addEventListener(eventName, listener) {
-  this.k4u(new SyntheticEventListener(eventName, listener));
+  this.z4w(new SyntheticEventListener(eventName, listener));
 }
 initMetadataForInterface(EventsListenerScope, 'EventsListenerScope');
 initMetadataForClass(AttrsScopeBuilder, 'AttrsScopeBuilder', AttrsScopeBuilder, VOID, [EventsListenerScope]);
@@ -56,7 +56,21 @@ initMetadataForClass(MouseEventListener, 'MouseEventListener', VOID, SyntheticEv
 initMetadataForInterface(StyleHolder, 'StyleHolder');
 initMetadataForClass(StyleScopeBuilder, 'StyleScopeBuilder', StyleScopeBuilder, VOID, [StyleHolder]);
 initMetadataForClass(DomElementWrapper, 'DomElementWrapper', VOID, DomNodeWrapper);
-initMetadataForClass(ElementScopeBase, 'ElementScopeBase');
+function DisposableRefEffect(effect, $composer, $changed) {
+  var $composer_0 = $composer;
+  $composer_0.o2s(-720765972);
+  sourceInformation($composer_0, 'C(DisposableRefEffect)58@2620L33:ElementScope.kt#97hrze');
+  if (isTraceInProgress()) {
+    traceEventStart(-720765972, $changed, -1, 'org.jetbrains.compose.web.dom.ElementScope.DisposableRefEffect (ElementScope.kt:57)');
+  }
+  this.g4y(null, effect, $composer_0, 6 | 112 & $changed << 3 | 896 & $changed << 3);
+  if (isTraceInProgress()) {
+    traceEventEnd();
+  }
+  $composer_0.p2s();
+}
+initMetadataForInterface(ElementScope, 'ElementScope');
+initMetadataForClass(ElementScopeBase, 'ElementScopeBase', VOID, VOID, [ElementScope]);
 initMetadataForClass(ElementScopeImpl, 'ElementScopeImpl', ElementScopeImpl, ElementScopeBase);
 initMetadataForCompanion(Companion);
 initMetadataForClass(ElementBuilderImplementation, 'ElementBuilderImplementation');
@@ -65,38 +79,38 @@ initMetadataForClass(SyntheticMouseEvent, 'SyntheticMouseEvent', VOID, Synthetic
 //endregion
 function AttrsScopeBuilder(eventsListenerScopeBuilder) {
   eventsListenerScopeBuilder = eventsListenerScopeBuilder === VOID ? new EventsListenerScopeBuilder() : eventsListenerScopeBuilder;
-  this.b4u_1 = eventsListenerScopeBuilder;
+  this.q4w_1 = eventsListenerScopeBuilder;
   var tmp = this;
   // Inline function 'kotlin.collections.mutableMapOf' call
-  tmp.c4u_1 = LinkedHashMap_init_$Create$();
-  this.d4u_1 = new StyleScopeBuilder();
+  tmp.r4w_1 = LinkedHashMap_init_$Create$();
+  this.s4w_1 = new StyleScopeBuilder();
   var tmp_0 = this;
   // Inline function 'kotlin.collections.mutableListOf' call
-  tmp_0.e4u_1 = ArrayList_init_$Create$();
-  this.f4u_1 = null;
+  tmp_0.t4w_1 = ArrayList_init_$Create$();
+  this.u4w_1 = null;
   var tmp_1 = this;
   // Inline function 'kotlin.collections.mutableListOf' call
-  tmp_1.g4u_1 = ArrayList_init_$Create$();
+  tmp_1.v4w_1 = ArrayList_init_$Create$();
 }
-protoOf(AttrsScopeBuilder).h4u = function (effect) {
-  this.f4u_1 = effect;
+protoOf(AttrsScopeBuilder).w4w = function (effect) {
+  this.u4w_1 = effect;
 };
-protoOf(AttrsScopeBuilder).i4u = function (attr, value) {
+protoOf(AttrsScopeBuilder).x4w = function (attr, value) {
   // Inline function 'kotlin.collections.set' call
-  this.c4u_1.f2(attr, value);
+  this.r4w_1.f2(attr, value);
   return this;
 };
-protoOf(AttrsScopeBuilder).j4u = function () {
-  return this.c4u_1;
+protoOf(AttrsScopeBuilder).y4w = function () {
+  return this.r4w_1;
 };
-protoOf(AttrsScopeBuilder).k4u = function (listener) {
-  this.b4u_1.k4u(listener);
+protoOf(AttrsScopeBuilder).z4w = function (listener) {
+  this.q4w_1.z4w(listener);
 };
-protoOf(AttrsScopeBuilder).m4u = function (listener) {
-  this.b4u_1.m4u(listener);
+protoOf(AttrsScopeBuilder).b4x = function (listener) {
+  this.q4w_1.b4x(listener);
 };
-protoOf(AttrsScopeBuilder).n4u = function (eventName, listener) {
-  this.b4u_1.n4u(eventName, listener);
+protoOf(AttrsScopeBuilder).c4x = function (eventName, listener) {
+  this.q4w_1.c4x(eventName, listener);
 };
 var org_jetbrains_compose_web_attributes_EventsListenerScopeBuilder$stable;
 function EventsListenerScope() {
@@ -104,13 +118,13 @@ function EventsListenerScope() {
 function EventsListenerScopeBuilder() {
   var tmp = this;
   // Inline function 'kotlin.collections.mutableListOf' call
-  tmp.l4u_1 = ArrayList_init_$Create$();
+  tmp.a4x_1 = ArrayList_init_$Create$();
 }
-protoOf(EventsListenerScopeBuilder).k4u = function (listener) {
-  this.l4u_1.h(listener);
+protoOf(EventsListenerScopeBuilder).z4w = function (listener) {
+  this.a4x_1.h(listener);
 };
-protoOf(EventsListenerScopeBuilder).o4u = function () {
-  return this.l4u_1;
+protoOf(EventsListenerScopeBuilder).d4x = function () {
+  return this.a4x_1;
 };
 var org_jetbrains_compose_web_attributes_InputType_Button$stable;
 var org_jetbrains_compose_web_attributes_InputType_Checkbox$stable;
@@ -192,32 +206,32 @@ var org_jetbrains_compose_web_attributes_InputEventListener$stable;
 var org_jetbrains_compose_web_attributes_ChangeEventListener$stable;
 var org_jetbrains_compose_web_attributes_SelectEventListener$stable;
 function SyntheticEventListener(event, listener) {
-  this.p4u_1 = event;
-  this.q4u_1 = listener;
-  this.r4u_1 = this.p4u_1;
+  this.e4x_1 = event;
+  this.f4x_1 = listener;
+  this.g4x_1 = this.e4x_1;
 }
 protoOf(SyntheticEventListener).r1i = function () {
-  return this.r4u_1;
+  return this.g4x_1;
 };
-protoOf(SyntheticEventListener).s4u = function (event) {
+protoOf(SyntheticEventListener).h4x = function (event) {
   // Inline function 'kotlin.js.unsafeCast' call
   // Inline function 'kotlin.js.asDynamic' call
   var tmp$ret$0 = new SyntheticEvent(event);
-  this.q4u_1(tmp$ret$0);
+  this.f4x_1(tmp$ret$0);
 };
 protoOf(SyntheticEventListener).handleEvent = function (event) {
-  return this.s4u(event);
+  return this.h4x(event);
 };
 function MouseEventListener(event, listener) {
   SyntheticEventListener.call(this, event, listener);
 }
-protoOf(MouseEventListener).s4u = function (event) {
+protoOf(MouseEventListener).h4x = function (event) {
   // Inline function 'kotlin.js.unsafeCast' call
   // Inline function 'kotlin.js.asDynamic' call
-  this.q4u_1(new SyntheticMouseEvent(event));
+  this.f4x_1(new SyntheticMouseEvent(event));
 };
 protoOf(MouseEventListener).handleEvent = function (event) {
-  return this.s4u(event);
+  return this.h4x(event);
 };
 var org_jetbrains_compose_web_attributes_builders_InputAttrsScope$stable;
 var androidx_compose_web_attributes_SelectAttrsScope$stable;
@@ -258,21 +272,21 @@ var org_jetbrains_compose_web_css_StylePropertyDeclaration$stable;
 function StyleScopeBuilder() {
   var tmp = this;
   // Inline function 'kotlin.collections.mutableListOf' call
-  tmp.w4u_1 = ArrayList_init_$Create$();
+  tmp.l4x_1 = ArrayList_init_$Create$();
   var tmp_0 = this;
   // Inline function 'kotlin.collections.mutableListOf' call
-  tmp_0.x4u_1 = ArrayList_init_$Create$();
+  tmp_0.m4x_1 = ArrayList_init_$Create$();
 }
-protoOf(StyleScopeBuilder).y4u = function () {
-  return this.w4u_1;
+protoOf(StyleScopeBuilder).n4x = function () {
+  return this.l4x_1;
 };
-protoOf(StyleScopeBuilder).z4u = function () {
-  return this.x4u_1;
+protoOf(StyleScopeBuilder).o4x = function () {
+  return this.m4x_1;
 };
 protoOf(StyleScopeBuilder).equals = function (other) {
   var tmp;
   if (!(other == null) ? isInterface(other, StyleHolder) : false) {
-    tmp = (nativeEquals(this.y4u(), other.y4u()) && nativeEquals(this.z4u(), other.z4u()));
+    tmp = (nativeEquals(this.n4x(), other.n4x()) && nativeEquals(this.o4x(), other.o4x()));
   } else {
     tmp = false;
   }
@@ -303,7 +317,7 @@ function nativeEquals(_this__u8e3s4, properties) {
       var _unary__edvuaz = index;
       index = _unary__edvuaz + 1 | 0;
       var otherProp = properties.m(_unary__edvuaz);
-      if (!(element.a4v_1 === otherProp.a4v_1 && element.c4v_1 === otherProp.c4v_1 && toString(element.b4v_1) === toString(otherProp.b4v_1))) {
+      if (!(element.p4x_1 === otherProp.p4x_1 && element.r4x_1 === otherProp.r4x_1 && toString(element.q4x_1) === toString(otherProp.q4x_1))) {
         tmp$ret$0 = false;
         break $l$block_0;
       }
@@ -321,48 +335,48 @@ var org_jetbrains_compose_web_css_Transition$stable;
 var org_jetbrains_compose_web_css_Transitions$stable;
 function TagElement(tagName, applyAttrs, content, $composer, $changed) {
   var $composer_0 = $composer;
-  $composer_0 = $composer_0.j2s(-543869357);
+  $composer_0 = $composer_0.s2s(-543869357);
   sourceInformation($composer_0, 'C(TagElement)P(2):Base.kt#97hrze');
   var $dirty = $changed;
   if (($changed & 6) === 0)
-    $dirty = $dirty | ($composer_0.x2s(tagName) ? 4 : 2);
+    $dirty = $dirty | ($composer_0.g2t(tagName) ? 4 : 2);
   if (($changed & 48) === 0)
-    $dirty = $dirty | ($composer_0.b2t(applyAttrs) ? 32 : 16);
+    $dirty = $dirty | ($composer_0.k2t(applyAttrs) ? 32 : 16);
   if (($changed & 384) === 0)
-    $dirty = $dirty | ($composer_0.b2t(content) ? 256 : 128);
-  if ($composer_0.d2t(!(($dirty & 147) === 146), $dirty & 1)) {
+    $dirty = $dirty | ($composer_0.k2t(content) ? 256 : 128);
+  if ($composer_0.m2t(!(($dirty & 147) === 146), $dirty & 1)) {
     if (isTraceInProgress()) {
       traceEventStart(-543869357, $dirty, -1, 'org.jetbrains.compose.web.dom.TagElement (Base.kt:164)');
     }
-    $composer_0.h2s(1327563980, tagName);
+    $composer_0.q2s(1327563980, tagName);
     sourceInformation($composer_0, '166@5319L156');
-    TagElement_0(Companion_getInstance_0().e4v(tagName), applyAttrs, content, $composer_0, 112 & $dirty | 896 & $dirty);
-    $composer_0.i2s();
+    TagElement_0(Companion_getInstance_0().t4x(tagName), applyAttrs, content, $composer_0, 112 & $dirty | 896 & $dirty);
+    $composer_0.r2s();
     if (isTraceInProgress()) {
       traceEventEnd();
     }
   } else {
-    $composer_0.p2s();
+    $composer_0.y2s();
   }
-  var tmp0_safe_receiver = $composer_0.k2s();
+  var tmp0_safe_receiver = $composer_0.t2s();
   if (tmp0_safe_receiver == null)
     null;
   else {
-    tmp0_safe_receiver.t3l(TagElement$lambda(tagName, applyAttrs, content, $changed));
+    tmp0_safe_receiver.c3m(TagElement$lambda(tagName, applyAttrs, content, $changed));
   }
 }
 function TagElement_0(elementBuilder, applyAttrs, content, $composer, $changed) {
   var $composer_0 = $composer;
-  $composer_0 = $composer_0.j2s(-410614847);
+  $composer_0 = $composer_0.s2s(-410614847);
   sourceInformation($composer_0, 'C(TagElement)P(2)111@3506L42,114@3642L1030:Base.kt#97hrze');
   var $dirty = $changed;
   if (($changed & 6) === 0)
-    $dirty = $dirty | ((($changed & 8) === 0 ? $composer_0.x2s(elementBuilder) : $composer_0.b2t(elementBuilder)) ? 4 : 2);
+    $dirty = $dirty | ((($changed & 8) === 0 ? $composer_0.g2t(elementBuilder) : $composer_0.k2t(elementBuilder)) ? 4 : 2);
   if (($changed & 48) === 0)
-    $dirty = $dirty | ($composer_0.b2t(applyAttrs) ? 32 : 16);
+    $dirty = $dirty | ($composer_0.k2t(applyAttrs) ? 32 : 16);
   if (($changed & 384) === 0)
-    $dirty = $dirty | ($composer_0.b2t(content) ? 256 : 128);
-  if ($composer_0.d2t(!(($dirty & 147) === 146), $dirty & 1)) {
+    $dirty = $dirty | ($composer_0.k2t(content) ? 256 : 128);
+  if ($composer_0.m2t(!(($dirty & 147) === 146), $dirty & 1)) {
     if (isTraceInProgress()) {
       traceEventStart(-410614847, $dirty, -1, 'org.jetbrains.compose.web.dom.TagElement (Base.kt:110)');
     }
@@ -370,11 +384,11 @@ function TagElement_0(elementBuilder, applyAttrs, content, $composer, $changed) 
     // Inline function 'androidx.compose.runtime.cache' call
     var this_0 = $composer_0;
     // Inline function 'kotlin.let' call
-    var it = this_0.v2s();
+    var it = this_0.e2t();
     var tmp;
-    if (false || it === Companion_getInstance().z2r_1) {
+    if (false || it === Companion_getInstance().i2s_1) {
       var value = new ElementScopeImpl();
-      this_0.w2s(value);
+      this_0.f2t(value);
       tmp = value;
     } else {
       tmp = it;
@@ -386,12 +400,12 @@ function TagElement_0(elementBuilder, applyAttrs, content, $composer, $changed) 
     // Inline function 'org.jetbrains.compose.web.dom.ComposeDomNode' call
     var $composer_1 = $composer_0;
     sourceInformationMarkerStart($composer_1, 1356037561, 'CC(ComposeDomNode)P(3,2)32@1123L41,35@1232L20:Base.kt#97hrze');
-    $composer_1.q2s();
-    if ($composer_1.b2s()) {
+    $composer_1.z2s();
+    if ($composer_1.k2s()) {
       var tmp_0 = $composer_1;
-      tmp_0.r2s(TagElement$lambda_0(elementBuilder, scope));
+      tmp_0.a2t(TagElement$lambda_0(elementBuilder, scope));
     } else {
-      $composer_1.s2s();
+      $composer_1.b2t();
     }
     var tmp0 = _SkippableUpdater___init__impl__4ft0t9($composer_1);
     var $composer_2 = $composer_1;
@@ -401,51 +415,51 @@ function TagElement_0(elementBuilder, applyAttrs, content, $composer, $changed) 
       null;
     else
       applyAttrs(attrsScope);
-    refEffect = attrsScope.f4u_1;
-    $composer_2.f2s(-1389436843);
+    refEffect = attrsScope.u4w_1;
+    $composer_2.o2s(-1389436843);
     sourceInformation($composer_2, '*127@4091L32,128@4168L42,129@4254L30,132@4405L39,134@4511L35');
     // Inline function 'androidx.compose.runtime.SkippableUpdater.update' call
-    _SkippableUpdater___get_composer__impl__6t7yne(tmp0).d2s(509942095);
+    _SkippableUpdater___get_composer__impl__6t7yne(tmp0).m2s(509942095);
     var $this$update = _Updater___init__impl__rbfxm8(_SkippableUpdater___get_composer__impl__6t7yne(tmp0));
     sourceInformationMarkerStart($composer_2, 1723456829, 'CC(remember):Base.kt#9igjgp');
     // Inline function 'androidx.compose.runtime.cache' call
     // Inline function 'kotlin.let' call
-    var it_0 = $composer_2.v2s();
+    var it_0 = $composer_2.e2t();
     var tmp_1;
-    if (false || it_0 === Companion_getInstance().z2r_1) {
+    if (false || it_0 === Companion_getInstance().i2s_1) {
       var value_0 = DomElementWrapper$updateClasses$ref();
-      $composer_2.w2s(value_0);
+      $composer_2.f2t(value_0);
       tmp_1 = value_0;
     } else {
       tmp_1 = it_0;
     }
     var tmp0_group_0 = tmp_1;
     sourceInformationMarkerEnd($composer_2);
-    Updater__set_impl_v7kwss($this$update, attrsScope.g4u_1, tmp0_group_0);
+    Updater__set_impl_v7kwss($this$update, attrsScope.v4w_1, tmp0_group_0);
     sourceInformationMarkerStart($composer_2, 1723459303, 'CC(remember):Base.kt#9igjgp');
     // Inline function 'androidx.compose.runtime.cache' call
     // Inline function 'kotlin.let' call
-    var it_1 = $composer_2.v2s();
+    var it_1 = $composer_2.e2t();
     var tmp_2;
-    if (false || it_1 === Companion_getInstance().z2r_1) {
+    if (false || it_1 === Companion_getInstance().i2s_1) {
       var value_1 = DomElementWrapper$updateStyleDeclarations$ref();
-      $composer_2.w2s(value_1);
+      $composer_2.f2t(value_1);
       tmp_2 = value_1;
     } else {
       tmp_2 = it_1;
     }
     var tmp1_group = tmp_2;
     sourceInformationMarkerEnd($composer_2);
-    Updater__set_impl_v7kwss($this$update, attrsScope.d4u_1, tmp1_group);
-    var tmp_3 = attrsScope.j4u();
+    Updater__set_impl_v7kwss($this$update, attrsScope.s4w_1, tmp1_group);
+    var tmp_3 = attrsScope.y4w();
     sourceInformationMarkerStart($composer_2, 1723462043, 'CC(remember):Base.kt#9igjgp');
     // Inline function 'androidx.compose.runtime.cache' call
     // Inline function 'kotlin.let' call
-    var it_2 = $composer_2.v2s();
+    var it_2 = $composer_2.e2t();
     var tmp_4;
-    if (false || it_2 === Companion_getInstance().z2r_1) {
+    if (false || it_2 === Companion_getInstance().i2s_1) {
       var value_2 = DomElementWrapper$updateAttrs$ref();
-      $composer_2.w2s(value_2);
+      $composer_2.f2t(value_2);
       tmp_4 = value_2;
     } else {
       tmp_4 = it_2;
@@ -453,15 +467,15 @@ function TagElement_0(elementBuilder, applyAttrs, content, $composer, $changed) 
     var tmp2_group = tmp_4;
     sourceInformationMarkerEnd($composer_2);
     Updater__set_impl_v7kwss($this$update, tmp_3, tmp2_group);
-    var tmp_5 = attrsScope.b4u_1.o4u();
+    var tmp_5 = attrsScope.q4w_1.d4x();
     sourceInformationMarkerStart($composer_2, 1723466884, 'CC(remember):Base.kt#9igjgp');
     // Inline function 'androidx.compose.runtime.cache' call
     // Inline function 'kotlin.let' call
-    var it_3 = $composer_2.v2s();
+    var it_3 = $composer_2.e2t();
     var tmp_6;
-    if (false || it_3 === Companion_getInstance().z2r_1) {
+    if (false || it_3 === Companion_getInstance().i2s_1) {
       var value_3 = DomElementWrapper$updateEventListeners$ref();
-      $composer_2.w2s(value_3);
+      $composer_2.f2t(value_3);
       tmp_6 = value_3;
     } else {
       tmp_6 = it_3;
@@ -472,56 +486,56 @@ function TagElement_0(elementBuilder, applyAttrs, content, $composer, $changed) 
     sourceInformationMarkerStart($composer_2, 1723470272, 'CC(remember):Base.kt#9igjgp');
     // Inline function 'androidx.compose.runtime.cache' call
     // Inline function 'kotlin.let' call
-    var it_4 = $composer_2.v2s();
+    var it_4 = $composer_2.e2t();
     var tmp_7;
-    if (false || it_4 === Companion_getInstance().z2r_1) {
+    if (false || it_4 === Companion_getInstance().i2s_1) {
       var value_4 = DomElementWrapper$updateProperties$ref();
-      $composer_2.w2s(value_4);
+      $composer_2.f2t(value_4);
       tmp_7 = value_4;
     } else {
       tmp_7 = it_4;
     }
     var tmp4_group = tmp_7;
     sourceInformationMarkerEnd($composer_2);
-    Updater__set_impl_v7kwss($this$update, attrsScope.e4u_1, tmp4_group);
-    _SkippableUpdater___get_composer__impl__6t7yne(tmp0).e2s();
-    $composer_2.g2s();
+    Updater__set_impl_v7kwss($this$update, attrsScope.t4w_1, tmp4_group);
+    _SkippableUpdater___get_composer__impl__6t7yne(tmp0).n2s();
+    $composer_2.p2s();
     sourceInformationMarkerEnd($composer_2);
-    $composer_1.d2s(2058660585);
+    $composer_1.m2s(2058660585);
     var $changed_0 = 8 & 0 >> 3 | 14 & 0 >> 3 | 112 & 0 >> 6;
     var $composer_3 = $composer_1;
     sourceInformationMarkerStart($composer_3, -247057115, 'C:Base.kt#97hrze');
     if (content == null) {
-      $composer_3.f2s(-247048468);
-      $composer_3.g2s();
+      $composer_3.o2s(-247048468);
+      $composer_3.p2s();
     } else {
-      $composer_3.f2s(-1670537291);
+      $composer_3.o2s(-1670537291);
       sourceInformation($composer_3, '139@4644L12');
       content(scope, $composer_3, 14 & $changed_0 | 112 & $dirty >> 3);
-      $composer_3.g2s();
+      $composer_3.p2s();
     }
     sourceInformationMarkerEnd($composer_3);
-    $composer_1.e2s();
-    $composer_1.t2s();
+    $composer_1.n2s();
+    $composer_1.c2t();
     sourceInformationMarkerEnd($composer_1);
     var tmp0_safe_receiver = refEffect;
     if (tmp0_safe_receiver == null) {
-      $composer_0.f2s(-558655727);
-      $composer_0.g2s();
+      $composer_0.o2s(-558655727);
+      $composer_0.p2s();
     } else {
-      $composer_0.f2s(-558655726);
+      $composer_0.o2s(-558655726);
       sourceInformation($composer_0, '*144@4736L58,144@4713L81');
       // Inline function 'kotlin.let' call
       sourceInformationMarkerStart($composer_0, 263239824, 'CC(remember):Base.kt#9igjgp');
       var tmp0_0 = $composer_0;
       // Inline function 'androidx.compose.runtime.cache' call
-      var invalid = !!($composer_0.x2s(tmp0_safe_receiver) | $composer_0.b2t(scope));
+      var invalid = !!($composer_0.g2t(tmp0_safe_receiver) | $composer_0.k2t(scope));
       // Inline function 'kotlin.let' call
-      var it_5 = tmp0_0.v2s();
+      var it_5 = tmp0_0.e2t();
       var tmp_8;
-      if (invalid || it_5 === Companion_getInstance().z2r_1) {
+      if (invalid || it_5 === Companion_getInstance().i2s_1) {
         var value_5 = TagElement$lambda_1(tmp0_safe_receiver, scope);
-        tmp0_0.w2s(value_5);
+        tmp0_0.f2t(value_5);
         tmp_8 = value_5;
       } else {
         tmp_8 = it_5;
@@ -529,56 +543,56 @@ function TagElement_0(elementBuilder, applyAttrs, content, $composer, $changed) 
       var tmp0_group_1 = tmp_8;
       sourceInformationMarkerEnd($composer_0);
       DisposableEffect(null, tmp0_group_1, $composer_0, 6);
-      $composer_0.g2s();
+      $composer_0.p2s();
     }
     if (isTraceInProgress()) {
       traceEventEnd();
     }
   } else {
-    $composer_0.p2s();
+    $composer_0.y2s();
   }
-  var tmp1_safe_receiver = $composer_0.k2s();
+  var tmp1_safe_receiver = $composer_0.t2s();
   if (tmp1_safe_receiver == null)
     null;
   else {
-    tmp1_safe_receiver.t3l(TagElement$lambda_2(elementBuilder, applyAttrs, content, $changed));
+    tmp1_safe_receiver.c3m(TagElement$lambda_2(elementBuilder, applyAttrs, content, $changed));
   }
 }
 function DomElementWrapper(node) {
   DomNodeWrapper.call(this, node);
-  this.g4v_1 = node;
-  this.h4v_1 = emptyList();
+  this.v4x_1 = node;
+  this.w4x_1 = emptyList();
 }
-protoOf(DomElementWrapper).h44 = function () {
-  return this.g4v_1;
+protoOf(DomElementWrapper).y44 = function () {
+  return this.v4x_1;
 };
-protoOf(DomElementWrapper).i4v = function (list) {
+protoOf(DomElementWrapper).x4x = function (list) {
   // Inline function 'kotlin.collections.forEach' call
-  var _iterator__ex2g4s = this.h4v_1.i();
+  var _iterator__ex2g4s = this.w4x_1.i();
   while (_iterator__ex2g4s.j()) {
     var element = _iterator__ex2g4s.k();
-    this.g4v_1.removeEventListener(element.r1i(), element);
+    this.v4x_1.removeEventListener(element.r1i(), element);
   }
-  this.h4v_1 = list;
+  this.w4x_1 = list;
   // Inline function 'kotlin.collections.forEach' call
-  var _iterator__ex2g4s_0 = this.h4v_1.i();
+  var _iterator__ex2g4s_0 = this.w4x_1.i();
   while (_iterator__ex2g4s_0.j()) {
     var element_0 = _iterator__ex2g4s_0.k();
-    this.g4v_1.addEventListener(element_0.r1i(), element_0);
+    this.v4x_1.addEventListener(element_0.r1i(), element_0);
   }
 };
-protoOf(DomElementWrapper).j4v = function (applicators) {
+protoOf(DomElementWrapper).y4x = function (applicators) {
   // Inline function 'kotlin.collections.forEach' call
   var _iterator__ex2g4s = applicators.i();
   while (_iterator__ex2g4s.j()) {
     var element = _iterator__ex2g4s.k();
     var applicator = element.pe();
     var item = element.qe();
-    applicator(this.g4v_1, item);
+    applicator(this.v4x_1, item);
   }
 };
-protoOf(DomElementWrapper).k4v = function (styleApplier) {
-  var tmp0_subject = this.g4v_1;
+protoOf(DomElementWrapper).z4x = function (styleApplier) {
+  var tmp0_subject = this.v4x_1;
   var tmp;
   if (tmp0_subject instanceof HTMLElement) {
     tmp = true;
@@ -586,12 +600,12 @@ protoOf(DomElementWrapper).k4v = function (styleApplier) {
     tmp = tmp0_subject instanceof SVGElement;
   }
   if (tmp) {
-    this.g4v_1.removeAttribute('style');
+    this.v4x_1.removeAttribute('style');
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
-    var style = this.g4v_1.style;
+    var style = this.v4x_1.style;
     // Inline function 'kotlin.collections.forEach' call
-    var _iterator__ex2g4s = styleApplier.y4u().i();
+    var _iterator__ex2g4s = styleApplier.n4x().i();
     while (_iterator__ex2g4s.j()) {
       var element = _iterator__ex2g4s.k();
       var name = element.pe();
@@ -600,7 +614,7 @@ protoOf(DomElementWrapper).k4v = function (styleApplier) {
       style.setProperty(name, toString(value), important ? 'important' : '');
     }
     // Inline function 'kotlin.collections.forEach' call
-    var _iterator__ex2g4s_0 = styleApplier.z4u().i();
+    var _iterator__ex2g4s_0 = styleApplier.o4x().i();
     while (_iterator__ex2g4s_0.j()) {
       var element_0 = _iterator__ex2g4s_0.k();
       var name_0 = element_0.pe();
@@ -609,9 +623,9 @@ protoOf(DomElementWrapper).k4v = function (styleApplier) {
     }
   }
 };
-protoOf(DomElementWrapper).l4v = function (attrs) {
+protoOf(DomElementWrapper).a4y = function (attrs) {
   // Inline function 'kotlin.collections.forEach' call
-  var indexedObject = this.g4v_1.getAttributeNames();
+  var indexedObject = this.v4x_1.getAttributeNames();
   var inductionVariable = 0;
   var last = indexedObject.length;
   while (inductionVariable < last) {
@@ -622,7 +636,7 @@ protoOf(DomElementWrapper).l4v = function (attrs) {
       case 'class':
         break;
       default:
-        this.g4v_1.removeAttribute(element);
+        this.v4x_1.removeAttribute(element);
         break;
     }
   }
@@ -631,14 +645,14 @@ protoOf(DomElementWrapper).l4v = function (attrs) {
   var _iterator__ex2g4s = attrs.w().i();
   while (_iterator__ex2g4s.j()) {
     var element_0 = _iterator__ex2g4s.k();
-    this.g4v_1.setAttribute(element_0.x(), element_0.y());
+    this.v4x_1.setAttribute(element_0.x(), element_0.y());
   }
 };
-protoOf(DomElementWrapper).m4v = function (classes) {
-  this.g4v_1.removeAttribute('class');
+protoOf(DomElementWrapper).b4y = function (classes) {
+  this.v4x_1.removeAttribute('class');
   // Inline function 'kotlin.collections.isNotEmpty' call
   if (!classes.r()) {
-    var tmp = this.g4v_1.classList;
+    var tmp = this.v4x_1.classList;
     // Inline function 'kotlin.collections.toTypedArray' call
     var tmp$ret$1 = copyToArray(classes);
     (function () {
@@ -655,44 +669,44 @@ function TagElement$lambda($tagName, $applyAttrs, $content, $$changed) {
 }
 function TagElement$lambda_0($elementBuilder, $scope) {
   return function () {
-    var node = $elementBuilder.b3r();
-    $scope.p4v(node);
+    var node = $elementBuilder.k3r();
+    $scope.e4y(node);
     return new DomElementWrapper(node);
   };
 }
 function DomElementWrapper$updateClasses$ref() {
   return constructCallableReference(function (p0, p1) {
-    p0.m4v(p1);
+    p0.b4y(p1);
     return Unit_instance;
-  }, 2, 0, 70, 'updateClasses');
+  }, 2, 0, 72, 'updateClasses');
 }
 function DomElementWrapper$updateStyleDeclarations$ref() {
   return constructCallableReference(function (p0, p1) {
-    p0.k4v(p1);
+    p0.z4x(p1);
     return Unit_instance;
-  }, 2, 0, 71, 'updateStyleDeclarations');
+  }, 2, 0, 73, 'updateStyleDeclarations');
 }
 function DomElementWrapper$updateAttrs$ref() {
   return constructCallableReference(function (p0, p1) {
-    p0.l4v(p1);
+    p0.a4y(p1);
     return Unit_instance;
-  }, 2, 0, 72, 'updateAttrs');
+  }, 2, 0, 74, 'updateAttrs');
 }
 function DomElementWrapper$updateEventListeners$ref() {
   return constructCallableReference(function (p0, p1) {
-    p0.i4v(p1);
+    p0.x4x(p1);
     return Unit_instance;
-  }, 2, 0, 73, 'updateEventListeners');
+  }, 2, 0, 75, 'updateEventListeners');
 }
 function DomElementWrapper$updateProperties$ref() {
   return constructCallableReference(function (p0, p1) {
-    p0.j4v(p1);
+    p0.y4x(p1);
     return Unit_instance;
-  }, 2, 0, 74, 'updateProperties');
+  }, 2, 0, 76, 'updateProperties');
 }
 function TagElement$lambda_1($effect, $scope) {
   return function ($this$DisposableEffect) {
-    return $effect($this$DisposableEffect, $scope.q4v());
+    return $effect($this$DisposableEffect, $scope.f4y());
   };
 }
 function TagElement$lambda_2($elementBuilder, $applyAttrs, $content, $$changed) {
@@ -703,14 +717,16 @@ function TagElement$lambda_2($elementBuilder, $applyAttrs, $content, $$changed) 
 }
 var org_jetbrains_compose_web_dom_ElementScopeBase$stable;
 var org_jetbrains_compose_web_dom_ElementScopeImpl$stable;
+function ElementScope() {
+}
 function ElementScopeImpl() {
   ElementScopeBase.call(this);
 }
-protoOf(ElementScopeImpl).p4v = function (_set____db54di) {
-  this.o4v_1 = _set____db54di;
+protoOf(ElementScopeImpl).e4y = function (_set____db54di) {
+  this.d4y_1 = _set____db54di;
 };
-protoOf(ElementScopeImpl).q4v = function () {
-  var tmp = this.o4v_1;
+protoOf(ElementScopeImpl).f4y = function () {
+  var tmp = this.d4y_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -719,28 +735,28 @@ protoOf(ElementScopeImpl).q4v = function () {
 };
 function ElementScopeBase$DisposableRefEffect$lambda($effect, this$0) {
   return function ($this$DisposableEffect) {
-    return $effect($this$DisposableEffect, this$0.q4v());
+    return $effect($this$DisposableEffect, this$0.f4y());
   };
 }
 function ElementScopeBase() {
-  this.r4v_1 = 0;
+  this.i4y_1 = 0;
 }
-protoOf(ElementScopeBase).s4v = function (key, effect, $composer, $changed) {
+protoOf(ElementScopeBase).g4y = function (key, effect, $composer, $changed) {
   var $composer_0 = $composer;
-  $composer_0.f2s(-838444997);
+  $composer_0.o2s(-838444997);
   sourceInformation($composer_0, 'C(DisposableRefEffect)P(1)95@4454L19,95@4432L41:ElementScope.kt#97hrze');
   if (isTraceInProgress()) {
     traceEventStart(-838444997, $changed, -1, 'org.jetbrains.compose.web.dom.ElementScopeBase.DisposableRefEffect (ElementScope.kt:94)');
   }
   sourceInformationMarkerStart($composer_0, 1708214574, 'CC(remember):ElementScope.kt#9igjgp');
   // Inline function 'androidx.compose.runtime.cache' call
-  var invalid = !!((($changed & 112 ^ 48) > 32 && $composer_0.x2s(effect) || ($changed & 48) === 32) | $composer_0.b2t(this));
+  var invalid = !!((($changed & 112 ^ 48) > 32 && $composer_0.g2t(effect) || ($changed & 48) === 32) | $composer_0.k2t(this));
   // Inline function 'kotlin.let' call
-  var it = $composer_0.v2s();
+  var it = $composer_0.e2t();
   var tmp;
-  if (invalid || it === Companion_getInstance().z2r_1) {
+  if (invalid || it === Companion_getInstance().i2s_1) {
     var value = ElementScopeBase$DisposableRefEffect$lambda(effect, this);
-    $composer_0.w2s(value);
+    $composer_0.f2t(value);
     tmp = value;
   } else {
     tmp = it;
@@ -751,7 +767,7 @@ protoOf(ElementScopeBase).s4v = function (key, effect, $composer, $changed) {
   if (isTraceInProgress()) {
     traceEventEnd();
   }
-  $composer_0.g2s();
+  $composer_0.p2s();
 };
 var Address;
 var Article;
@@ -890,14 +906,14 @@ function Companion() {
   Companion_instance = this;
   var tmp = this;
   // Inline function 'kotlin.collections.mutableMapOf' call
-  tmp.d4v_1 = LinkedHashMap_init_$Create$();
+  tmp.s4x_1 = LinkedHashMap_init_$Create$();
 }
-protoOf(Companion).e4v = function (tagName) {
+protoOf(Companion).t4x = function (tagName) {
   // Inline function 'kotlin.text.lowercase' call
   // Inline function 'kotlin.js.asDynamic' call
   var tagLowercase = tagName.toLowerCase();
   // Inline function 'kotlin.collections.getOrPut' call
-  var this_0 = this.d4v_1;
+  var this_0 = this.s4x_1;
   var value = this_0.w1(tagLowercase);
   var tmp;
   if (value == null) {
@@ -918,7 +934,7 @@ function Companion_getInstance_0() {
   return Companion_instance;
 }
 function _get_el__ndc0ck($this) {
-  var tmp0 = $this.u4v_1;
+  var tmp0 = $this.k4y_1;
   var tmp = KProperty1;
   // Inline function 'kotlin.getValue' call
   getPropertyCallableRef('el', 1, tmp, ElementBuilderImplementation$_get_el_$ref_ff87uu(), null);
@@ -926,20 +942,20 @@ function _get_el__ndc0ck($this) {
 }
 function ElementBuilderImplementation$el$delegate$lambda(this$0) {
   return function () {
-    return document.createElement(this$0.t4v_1);
+    return document.createElement(this$0.j4y_1);
   };
 }
 function ElementBuilderImplementation$_get_el_$ref_ff87uu() {
   return constructCallableReference(function (p0) {
     return _get_el__ndc0ck(p0);
-  }, 1, 0, 75);
+  }, 1, 0, 77);
 }
 function ElementBuilderImplementation(tagName) {
-  this.t4v_1 = tagName;
+  this.j4y_1 = tagName;
   var tmp = this;
-  tmp.u4v_1 = lazy(ElementBuilderImplementation$el$delegate$lambda(this));
+  tmp.k4y_1 = lazy(ElementBuilderImplementation$el$delegate$lambda(this));
 }
-protoOf(ElementBuilderImplementation).b3r = function () {
+protoOf(ElementBuilderImplementation).k3r = function () {
   var tmp = _get_el__ndc0ck(this).cloneNode();
   return tmp instanceof Element ? tmp : THROW_CCE();
 };
@@ -948,18 +964,18 @@ function Main_0(attrs, content, $composer, $changed, $default) {
   var attrs_0 = {_v: attrs};
   var content_0 = {_v: content};
   var $composer_0 = $composer;
-  $composer_0 = $composer_0.j2s(1720209199);
+  $composer_0 = $composer_0.s2s(1720209199);
   sourceInformation($composer_0, 'C(Main)823@25956L102:Elements.kt#97hrze');
   var $dirty = $changed;
   if (!(($default & 1) === 0))
     $dirty = $dirty | 6;
   else if (($changed & 6) === 0)
-    $dirty = $dirty | ($composer_0.b2t(attrs_0._v) ? 4 : 2);
+    $dirty = $dirty | ($composer_0.k2t(attrs_0._v) ? 4 : 2);
   if (!(($default & 2) === 0))
     $dirty = $dirty | 48;
   else if (($changed & 48) === 0)
-    $dirty = $dirty | ($composer_0.b2t(content_0._v) ? 32 : 16);
-  if ($composer_0.d2t(!(($dirty & 19) === 18), $dirty & 1)) {
+    $dirty = $dirty | ($composer_0.k2t(content_0._v) ? 32 : 16);
+  if ($composer_0.m2t(!(($dirty & 19) === 18), $dirty & 1)) {
     if (!(($default & 1) === 0)) {
       attrs_0._v = null;
     }
@@ -974,13 +990,13 @@ function Main_0(attrs, content, $composer, $changed, $default) {
       traceEventEnd();
     }
   } else {
-    $composer_0.p2s();
+    $composer_0.y2s();
   }
-  var tmp0_safe_receiver = $composer_0.k2s();
+  var tmp0_safe_receiver = $composer_0.t2s();
   if (tmp0_safe_receiver == null)
     null;
   else {
-    tmp0_safe_receiver.t3l(Main$lambda(attrs_0, content_0, $changed, $default));
+    tmp0_safe_receiver.c3m(Main$lambda(attrs_0, content_0, $changed, $default));
   }
 }
 function Header_0(attrs, content, $composer, $changed, $default) {
@@ -988,18 +1004,18 @@ function Header_0(attrs, content, $composer, $changed, $default) {
   var attrs_0 = {_v: attrs};
   var content_0 = {_v: content};
   var $composer_0 = $composer;
-  $composer_0 = $composer_0.j2s(-329916029);
+  $composer_0 = $composer_0.s2s(-329916029);
   sourceInformation($composer_0, 'C(Header)221@10968L104:Elements.kt#97hrze');
   var $dirty = $changed;
   if (!(($default & 1) === 0))
     $dirty = $dirty | 6;
   else if (($changed & 6) === 0)
-    $dirty = $dirty | ($composer_0.b2t(attrs_0._v) ? 4 : 2);
+    $dirty = $dirty | ($composer_0.k2t(attrs_0._v) ? 4 : 2);
   if (!(($default & 2) === 0))
     $dirty = $dirty | 48;
   else if (($changed & 48) === 0)
-    $dirty = $dirty | ($composer_0.b2t(content_0._v) ? 32 : 16);
-  if ($composer_0.d2t(!(($dirty & 19) === 18), $dirty & 1)) {
+    $dirty = $dirty | ($composer_0.k2t(content_0._v) ? 32 : 16);
+  if ($composer_0.m2t(!(($dirty & 19) === 18), $dirty & 1)) {
     if (!(($default & 1) === 0)) {
       attrs_0._v = null;
     }
@@ -1014,13 +1030,13 @@ function Header_0(attrs, content, $composer, $changed, $default) {
       traceEventEnd();
     }
   } else {
-    $composer_0.p2s();
+    $composer_0.y2s();
   }
-  var tmp0_safe_receiver = $composer_0.k2s();
+  var tmp0_safe_receiver = $composer_0.t2s();
   if (tmp0_safe_receiver == null)
     null;
   else {
-    tmp0_safe_receiver.t3l(Header$lambda(attrs_0, content_0, $changed, $default));
+    tmp0_safe_receiver.c3m(Header$lambda(attrs_0, content_0, $changed, $default));
   }
 }
 function H1_0(attrs, content, $composer, $changed, $default) {
@@ -1028,18 +1044,18 @@ function H1_0(attrs, content, $composer, $changed, $default) {
   var attrs_0 = {_v: attrs};
   var content_0 = {_v: content};
   var $composer_0 = $composer;
-  $composer_0 = $composer_0.j2s(1206885823);
+  $composer_0 = $composer_0.s2s(1206885823);
   sourceInformation($composer_0, 'C(H1)533@17670L70:Elements.kt#97hrze');
   var $dirty = $changed;
   if (!(($default & 1) === 0))
     $dirty = $dirty | 6;
   else if (($changed & 6) === 0)
-    $dirty = $dirty | ($composer_0.b2t(attrs_0._v) ? 4 : 2);
+    $dirty = $dirty | ($composer_0.k2t(attrs_0._v) ? 4 : 2);
   if (!(($default & 2) === 0))
     $dirty = $dirty | 48;
   else if (($changed & 48) === 0)
-    $dirty = $dirty | ($composer_0.b2t(content_0._v) ? 32 : 16);
-  if ($composer_0.d2t(!(($dirty & 19) === 18), $dirty & 1)) {
+    $dirty = $dirty | ($composer_0.k2t(content_0._v) ? 32 : 16);
+  if ($composer_0.m2t(!(($dirty & 19) === 18), $dirty & 1)) {
     if (!(($default & 1) === 0)) {
       attrs_0._v = null;
     }
@@ -1054,24 +1070,24 @@ function H1_0(attrs, content, $composer, $changed, $default) {
       traceEventEnd();
     }
   } else {
-    $composer_0.p2s();
+    $composer_0.y2s();
   }
-  var tmp0_safe_receiver = $composer_0.k2s();
+  var tmp0_safe_receiver = $composer_0.t2s();
   if (tmp0_safe_receiver == null)
     null;
   else {
-    tmp0_safe_receiver.t3l(H1$lambda(attrs_0, content_0, $changed, $default));
+    tmp0_safe_receiver.c3m(H1$lambda(attrs_0, content_0, $changed, $default));
   }
 }
 function Text_0(value, $composer, $changed) {
   _init_properties_Elements_kt__eyv5nt();
   var $composer_0 = $composer;
-  $composer_0 = $composer_0.j2s(-1813500779);
+  $composer_0 = $composer_0.s2s(-1813500779);
   sourceInformation($composer_0, 'C(Text)484@16497L47,483@16438L207:Elements.kt#97hrze');
   var $dirty = $changed;
   if (($changed & 6) === 0)
-    $dirty = $dirty | ($composer_0.x2s(value) ? 4 : 2);
-  if ($composer_0.d2t(!(($dirty & 3) === 2), $dirty & 1)) {
+    $dirty = $dirty | ($composer_0.g2t(value) ? 4 : 2);
+  if ($composer_0.m2t(!(($dirty & 3) === 2), $dirty & 1)) {
     if (isTraceInProgress()) {
       traceEventStart(-1813500779, $dirty, -1, 'org.jetbrains.compose.web.dom.Text (Elements.kt:482)');
     }
@@ -1079,11 +1095,11 @@ function Text_0(value, $composer, $changed) {
     // Inline function 'androidx.compose.runtime.cache' call
     var this_0 = $composer_0;
     // Inline function 'kotlin.let' call
-    var it = this_0.v2s();
+    var it = this_0.e2t();
     var tmp;
-    if (false || it === Companion_getInstance().z2r_1) {
+    if (false || it === Companion_getInstance().i2s_1) {
       var value_0 = Text$lambda;
-      this_0.w2s(value_0);
+      this_0.f2t(value_0);
       tmp = value_0;
     } else {
       tmp = it;
@@ -1092,30 +1108,30 @@ function Text_0(value, $composer, $changed) {
     sourceInformationMarkerEnd($composer_0);
     // Inline function 'androidx.compose.runtime.ComposeNode' call
     var $composer_1 = $composer_0;
-    var tmp_0 = $composer_1.a2s();
+    var tmp_0 = $composer_1.j2s();
     if (!(tmp_0 instanceof DomApplier)) {
       invalidApplier();
     }
-    $composer_1.q2s();
-    if ($composer_1.b2s()) {
-      $composer_1.r2s(tmp0_group);
+    $composer_1.z2s();
+    if ($composer_1.k2s()) {
+      $composer_1.a2t(tmp0_group);
     } else {
-      $composer_1.s2s();
+      $composer_1.b2t();
     }
     var $this$ComposeNode = _Updater___init__impl__rbfxm8($composer_1);
     Updater__set_impl_v7kwss($this$ComposeNode, value, Text$lambda_0);
-    $composer_1.t2s();
+    $composer_1.c2t();
     if (isTraceInProgress()) {
       traceEventEnd();
     }
   } else {
-    $composer_0.p2s();
+    $composer_0.y2s();
   }
-  var tmp1_safe_receiver = $composer_0.k2s();
+  var tmp1_safe_receiver = $composer_0.t2s();
   if (tmp1_safe_receiver == null)
     null;
   else {
-    tmp1_safe_receiver.t3l(Text$lambda_1(value, $changed));
+    tmp1_safe_receiver.c3m(Text$lambda_1(value, $changed));
   }
 }
 function Nav_0(attrs, content, $composer, $changed, $default) {
@@ -1123,18 +1139,18 @@ function Nav_0(attrs, content, $composer, $changed, $default) {
   var attrs_0 = {_v: attrs};
   var content_0 = {_v: content};
   var $composer_0 = $composer;
-  $composer_0 = $composer_0.j2s(-1921726723);
+  $composer_0 = $composer_0.s2s(-1921726723);
   sourceInformation($composer_0, 'C(Nav)788@25260L85:Elements.kt#97hrze');
   var $dirty = $changed;
   if (!(($default & 1) === 0))
     $dirty = $dirty | 6;
   else if (($changed & 6) === 0)
-    $dirty = $dirty | ($composer_0.b2t(attrs_0._v) ? 4 : 2);
+    $dirty = $dirty | ($composer_0.k2t(attrs_0._v) ? 4 : 2);
   if (!(($default & 2) === 0))
     $dirty = $dirty | 48;
   else if (($changed & 48) === 0)
-    $dirty = $dirty | ($composer_0.b2t(content_0._v) ? 32 : 16);
-  if ($composer_0.d2t(!(($dirty & 19) === 18), $dirty & 1)) {
+    $dirty = $dirty | ($composer_0.k2t(content_0._v) ? 32 : 16);
+  if ($composer_0.m2t(!(($dirty & 19) === 18), $dirty & 1)) {
     if (!(($default & 1) === 0)) {
       attrs_0._v = null;
     }
@@ -1149,53 +1165,13 @@ function Nav_0(attrs, content, $composer, $changed, $default) {
       traceEventEnd();
     }
   } else {
-    $composer_0.p2s();
+    $composer_0.y2s();
   }
-  var tmp0_safe_receiver = $composer_0.k2s();
+  var tmp0_safe_receiver = $composer_0.t2s();
   if (tmp0_safe_receiver == null)
     null;
   else {
-    tmp0_safe_receiver.t3l(Nav$lambda(attrs_0, content_0, $changed, $default));
-  }
-}
-function Div_0(attrs, content, $composer, $changed, $default) {
-  _init_properties_Elements_kt__eyv5nt();
-  var attrs_0 = {_v: attrs};
-  var content_0 = {_v: content};
-  var $composer_0 = $composer;
-  $composer_0 = $composer_0.j2s(-2046833685);
-  sourceInformation($composer_0, 'C(Div)496@16785L101:Elements.kt#97hrze');
-  var $dirty = $changed;
-  if (!(($default & 1) === 0))
-    $dirty = $dirty | 6;
-  else if (($changed & 6) === 0)
-    $dirty = $dirty | ($composer_0.b2t(attrs_0._v) ? 4 : 2);
-  if (!(($default & 2) === 0))
-    $dirty = $dirty | 48;
-  else if (($changed & 48) === 0)
-    $dirty = $dirty | ($composer_0.b2t(content_0._v) ? 32 : 16);
-  if ($composer_0.d2t(!(($dirty & 19) === 18), $dirty & 1)) {
-    if (!(($default & 1) === 0)) {
-      attrs_0._v = null;
-    }
-    if (!(($default & 2) === 0)) {
-      content_0._v = null;
-    }
-    if (isTraceInProgress()) {
-      traceEventStart(-2046833685, $dirty, -1, 'org.jetbrains.compose.web.dom.Div (Elements.kt:495)');
-    }
-    TagElement_0(get_Div(), attrs_0._v, content_0._v, $composer_0, 112 & $dirty << 3 | 896 & $dirty << 3);
-    if (isTraceInProgress()) {
-      traceEventEnd();
-    }
-  } else {
-    $composer_0.p2s();
-  }
-  var tmp0_safe_receiver = $composer_0.k2s();
-  if (tmp0_safe_receiver == null)
-    null;
-  else {
-    tmp0_safe_receiver.t3l(Div$lambda(attrs_0, content_0, $changed, $default));
+    tmp0_safe_receiver.c3m(Nav$lambda(attrs_0, content_0, $changed, $default));
   }
 }
 function Span_0(attrs, content, $composer, $changed, $default) {
@@ -1203,18 +1179,18 @@ function Span_0(attrs, content, $composer, $changed, $default) {
   var attrs_0 = {_v: attrs};
   var content_0 = {_v: content};
   var $composer_0 = $composer;
-  $composer_0 = $composer_0.j2s(1254704640);
+  $composer_0 = $composer_0.s2s(1254704640);
   sourceInformation($composer_0, 'C(Span)617@20546L72:Elements.kt#97hrze');
   var $dirty = $changed;
   if (!(($default & 1) === 0))
     $dirty = $dirty | 6;
   else if (($changed & 6) === 0)
-    $dirty = $dirty | ($composer_0.b2t(attrs_0._v) ? 4 : 2);
+    $dirty = $dirty | ($composer_0.k2t(attrs_0._v) ? 4 : 2);
   if (!(($default & 2) === 0))
     $dirty = $dirty | 48;
   else if (($changed & 48) === 0)
-    $dirty = $dirty | ($composer_0.b2t(content_0._v) ? 32 : 16);
-  if ($composer_0.d2t(!(($dirty & 19) === 18), $dirty & 1)) {
+    $dirty = $dirty | ($composer_0.k2t(content_0._v) ? 32 : 16);
+  if ($composer_0.m2t(!(($dirty & 19) === 18), $dirty & 1)) {
     if (!(($default & 1) === 0)) {
       attrs_0._v = null;
     }
@@ -1229,13 +1205,53 @@ function Span_0(attrs, content, $composer, $changed, $default) {
       traceEventEnd();
     }
   } else {
-    $composer_0.p2s();
+    $composer_0.y2s();
   }
-  var tmp0_safe_receiver = $composer_0.k2s();
+  var tmp0_safe_receiver = $composer_0.t2s();
   if (tmp0_safe_receiver == null)
     null;
   else {
-    tmp0_safe_receiver.t3l(Span$lambda(attrs_0, content_0, $changed, $default));
+    tmp0_safe_receiver.c3m(Span$lambda(attrs_0, content_0, $changed, $default));
+  }
+}
+function Div_0(attrs, content, $composer, $changed, $default) {
+  _init_properties_Elements_kt__eyv5nt();
+  var attrs_0 = {_v: attrs};
+  var content_0 = {_v: content};
+  var $composer_0 = $composer;
+  $composer_0 = $composer_0.s2s(-2046833685);
+  sourceInformation($composer_0, 'C(Div)496@16785L101:Elements.kt#97hrze');
+  var $dirty = $changed;
+  if (!(($default & 1) === 0))
+    $dirty = $dirty | 6;
+  else if (($changed & 6) === 0)
+    $dirty = $dirty | ($composer_0.k2t(attrs_0._v) ? 4 : 2);
+  if (!(($default & 2) === 0))
+    $dirty = $dirty | 48;
+  else if (($changed & 48) === 0)
+    $dirty = $dirty | ($composer_0.k2t(content_0._v) ? 32 : 16);
+  if ($composer_0.m2t(!(($dirty & 19) === 18), $dirty & 1)) {
+    if (!(($default & 1) === 0)) {
+      attrs_0._v = null;
+    }
+    if (!(($default & 2) === 0)) {
+      content_0._v = null;
+    }
+    if (isTraceInProgress()) {
+      traceEventStart(-2046833685, $dirty, -1, 'org.jetbrains.compose.web.dom.Div (Elements.kt:495)');
+    }
+    TagElement_0(get_Div(), attrs_0._v, content_0._v, $composer_0, 112 & $dirty << 3 | 896 & $dirty << 3);
+    if (isTraceInProgress()) {
+      traceEventEnd();
+    }
+  } else {
+    $composer_0.y2s();
+  }
+  var tmp0_safe_receiver = $composer_0.t2s();
+  if (tmp0_safe_receiver == null)
+    null;
+  else {
+    tmp0_safe_receiver.c3m(Div$lambda(attrs_0, content_0, $changed, $default));
   }
 }
 function P_0(attrs, content, $composer, $changed, $default) {
@@ -1243,18 +1259,18 @@ function P_0(attrs, content, $composer, $changed, $default) {
   var attrs_0 = {_v: attrs};
   var content_0 = {_v: content};
   var $composer_0 = $composer;
-  $composer_0 = $composer_0.j2s(-1218237686);
+  $composer_0 = $composer_0.s2s(-1218237686);
   sourceInformation($composer_0, 'C(P)569@18939L69:Elements.kt#97hrze');
   var $dirty = $changed;
   if (!(($default & 1) === 0))
     $dirty = $dirty | 6;
   else if (($changed & 6) === 0)
-    $dirty = $dirty | ($composer_0.b2t(attrs_0._v) ? 4 : 2);
+    $dirty = $dirty | ($composer_0.k2t(attrs_0._v) ? 4 : 2);
   if (!(($default & 2) === 0))
     $dirty = $dirty | 48;
   else if (($changed & 48) === 0)
-    $dirty = $dirty | ($composer_0.b2t(content_0._v) ? 32 : 16);
-  if ($composer_0.d2t(!(($dirty & 19) === 18), $dirty & 1)) {
+    $dirty = $dirty | ($composer_0.k2t(content_0._v) ? 32 : 16);
+  if ($composer_0.m2t(!(($dirty & 19) === 18), $dirty & 1)) {
     if (!(($default & 1) === 0)) {
       attrs_0._v = null;
     }
@@ -1269,13 +1285,13 @@ function P_0(attrs, content, $composer, $changed, $default) {
       traceEventEnd();
     }
   } else {
-    $composer_0.p2s();
+    $composer_0.y2s();
   }
-  var tmp0_safe_receiver = $composer_0.k2s();
+  var tmp0_safe_receiver = $composer_0.t2s();
   if (tmp0_safe_receiver == null)
     null;
   else {
-    tmp0_safe_receiver.t3l(P$lambda(attrs_0, content_0, $changed, $default));
+    tmp0_safe_receiver.c3m(P$lambda(attrs_0, content_0, $changed, $default));
   }
 }
 function Button_0(attrs, content, $composer, $changed, $default) {
@@ -1283,18 +1299,18 @@ function Button_0(attrs, content, $composer, $changed, $default) {
   var attrs_0 = {_v: attrs};
   var content_0 = {_v: content};
   var $composer_0 = $composer;
-  $composer_0 = $composer_0.j2s(686179432);
+  $composer_0 = $composer_0.s2s(686179432);
   sourceInformation($composer_0, 'C(Button)527@17455L74:Elements.kt#97hrze');
   var $dirty = $changed;
   if (!(($default & 1) === 0))
     $dirty = $dirty | 6;
   else if (($changed & 6) === 0)
-    $dirty = $dirty | ($composer_0.b2t(attrs_0._v) ? 4 : 2);
+    $dirty = $dirty | ($composer_0.k2t(attrs_0._v) ? 4 : 2);
   if (!(($default & 2) === 0))
     $dirty = $dirty | 48;
   else if (($changed & 48) === 0)
-    $dirty = $dirty | ($composer_0.b2t(content_0._v) ? 32 : 16);
-  if ($composer_0.d2t(!(($dirty & 19) === 18), $dirty & 1)) {
+    $dirty = $dirty | ($composer_0.k2t(content_0._v) ? 32 : 16);
+  if ($composer_0.m2t(!(($dirty & 19) === 18), $dirty & 1)) {
     if (!(($default & 1) === 0)) {
       attrs_0._v = null;
     }
@@ -1309,13 +1325,13 @@ function Button_0(attrs, content, $composer, $changed, $default) {
       traceEventEnd();
     }
   } else {
-    $composer_0.p2s();
+    $composer_0.y2s();
   }
-  var tmp0_safe_receiver = $composer_0.k2s();
+  var tmp0_safe_receiver = $composer_0.t2s();
   if (tmp0_safe_receiver == null)
     null;
   else {
-    tmp0_safe_receiver.t3l(Button$lambda(attrs_0, content_0, $changed, $default));
+    tmp0_safe_receiver.c3m(Button$lambda(attrs_0, content_0, $changed, $default));
   }
 }
 function H2_0(attrs, content, $composer, $changed, $default) {
@@ -1323,18 +1339,18 @@ function H2_0(attrs, content, $composer, $changed, $default) {
   var attrs_0 = {_v: attrs};
   var content_0 = {_v: content};
   var $composer_0 = $composer;
-  $composer_0 = $composer_0.j2s(-1233735936);
+  $composer_0 = $composer_0.s2s(-1233735936);
   sourceInformation($composer_0, 'C(H2)539@17881L70:Elements.kt#97hrze');
   var $dirty = $changed;
   if (!(($default & 1) === 0))
     $dirty = $dirty | 6;
   else if (($changed & 6) === 0)
-    $dirty = $dirty | ($composer_0.b2t(attrs_0._v) ? 4 : 2);
+    $dirty = $dirty | ($composer_0.k2t(attrs_0._v) ? 4 : 2);
   if (!(($default & 2) === 0))
     $dirty = $dirty | 48;
   else if (($changed & 48) === 0)
-    $dirty = $dirty | ($composer_0.b2t(content_0._v) ? 32 : 16);
-  if ($composer_0.d2t(!(($dirty & 19) === 18), $dirty & 1)) {
+    $dirty = $dirty | ($composer_0.k2t(content_0._v) ? 32 : 16);
+  if ($composer_0.m2t(!(($dirty & 19) === 18), $dirty & 1)) {
     if (!(($default & 1) === 0)) {
       attrs_0._v = null;
     }
@@ -1349,13 +1365,13 @@ function H2_0(attrs, content, $composer, $changed, $default) {
       traceEventEnd();
     }
   } else {
-    $composer_0.p2s();
+    $composer_0.y2s();
   }
-  var tmp0_safe_receiver = $composer_0.k2s();
+  var tmp0_safe_receiver = $composer_0.t2s();
   if (tmp0_safe_receiver == null)
     null;
   else {
-    tmp0_safe_receiver.t3l(H2$lambda(attrs_0, content_0, $changed, $default));
+    tmp0_safe_receiver.c3m(H2$lambda(attrs_0, content_0, $changed, $default));
   }
 }
 function Section_0(attrs, content, $composer, $changed, $default) {
@@ -1363,18 +1379,18 @@ function Section_0(attrs, content, $composer, $changed, $default) {
   var attrs_0 = {_v: attrs};
   var content_0 = {_v: content};
   var $composer_0 = $composer;
-  $composer_0 = $composer_0.j2s(-2128013761);
+  $composer_0 = $composer_0.s2s(-2128013761);
   sourceInformation($composer_0, 'C(Section)725@23207L89:Elements.kt#97hrze');
   var $dirty = $changed;
   if (!(($default & 1) === 0))
     $dirty = $dirty | 6;
   else if (($changed & 6) === 0)
-    $dirty = $dirty | ($composer_0.b2t(attrs_0._v) ? 4 : 2);
+    $dirty = $dirty | ($composer_0.k2t(attrs_0._v) ? 4 : 2);
   if (!(($default & 2) === 0))
     $dirty = $dirty | 48;
   else if (($changed & 48) === 0)
-    $dirty = $dirty | ($composer_0.b2t(content_0._v) ? 32 : 16);
-  if ($composer_0.d2t(!(($dirty & 19) === 18), $dirty & 1)) {
+    $dirty = $dirty | ($composer_0.k2t(content_0._v) ? 32 : 16);
+  if ($composer_0.m2t(!(($dirty & 19) === 18), $dirty & 1)) {
     if (!(($default & 1) === 0)) {
       attrs_0._v = null;
     }
@@ -1389,13 +1405,13 @@ function Section_0(attrs, content, $composer, $changed, $default) {
       traceEventEnd();
     }
   } else {
-    $composer_0.p2s();
+    $composer_0.y2s();
   }
-  var tmp0_safe_receiver = $composer_0.k2s();
+  var tmp0_safe_receiver = $composer_0.t2s();
   if (tmp0_safe_receiver == null)
     null;
   else {
-    tmp0_safe_receiver.t3l(Section$lambda(attrs_0, content_0, $changed, $default));
+    tmp0_safe_receiver.c3m(Section$lambda(attrs_0, content_0, $changed, $default));
   }
 }
 function Ul_0(attrs, content, $composer, $changed, $default) {
@@ -1403,18 +1419,18 @@ function Ul_0(attrs, content, $composer, $changed, $default) {
   var attrs_0 = {_v: attrs};
   var content_0 = {_v: content};
   var $composer_0 = $composer;
-  $composer_0 = $composer_0.j2s(-1078935283);
+  $composer_0 = $composer_0.s2s(-1078935283);
   sourceInformation($composer_0, 'C(Ul)627@20899L70:Elements.kt#97hrze');
   var $dirty = $changed;
   if (!(($default & 1) === 0))
     $dirty = $dirty | 6;
   else if (($changed & 6) === 0)
-    $dirty = $dirty | ($composer_0.b2t(attrs_0._v) ? 4 : 2);
+    $dirty = $dirty | ($composer_0.k2t(attrs_0._v) ? 4 : 2);
   if (!(($default & 2) === 0))
     $dirty = $dirty | 48;
   else if (($changed & 48) === 0)
-    $dirty = $dirty | ($composer_0.b2t(content_0._v) ? 32 : 16);
-  if ($composer_0.d2t(!(($dirty & 19) === 18), $dirty & 1)) {
+    $dirty = $dirty | ($composer_0.k2t(content_0._v) ? 32 : 16);
+  if ($composer_0.m2t(!(($dirty & 19) === 18), $dirty & 1)) {
     if (!(($default & 1) === 0)) {
       attrs_0._v = null;
     }
@@ -1429,13 +1445,13 @@ function Ul_0(attrs, content, $composer, $changed, $default) {
       traceEventEnd();
     }
   } else {
-    $composer_0.p2s();
+    $composer_0.y2s();
   }
-  var tmp0_safe_receiver = $composer_0.k2s();
+  var tmp0_safe_receiver = $composer_0.t2s();
   if (tmp0_safe_receiver == null)
     null;
   else {
-    tmp0_safe_receiver.t3l(Ul$lambda(attrs_0, content_0, $changed, $default));
+    tmp0_safe_receiver.c3m(Ul$lambda(attrs_0, content_0, $changed, $default));
   }
 }
 function Li_0(attrs, content, $composer, $changed, $default) {
@@ -1443,18 +1459,18 @@ function Li_0(attrs, content, $composer, $changed, $default) {
   var attrs_0 = {_v: attrs};
   var content_0 = {_v: content};
   var $composer_0 = $composer;
-  $composer_0 = $composer_0.j2s(-18366605);
+  $composer_0 = $composer_0.s2s(-18366605);
   sourceInformation($composer_0, 'C(Li)639@21307L70:Elements.kt#97hrze');
   var $dirty = $changed;
   if (!(($default & 1) === 0))
     $dirty = $dirty | 6;
   else if (($changed & 6) === 0)
-    $dirty = $dirty | ($composer_0.b2t(attrs_0._v) ? 4 : 2);
+    $dirty = $dirty | ($composer_0.k2t(attrs_0._v) ? 4 : 2);
   if (!(($default & 2) === 0))
     $dirty = $dirty | 48;
   else if (($changed & 48) === 0)
-    $dirty = $dirty | ($composer_0.b2t(content_0._v) ? 32 : 16);
-  if ($composer_0.d2t(!(($dirty & 19) === 18), $dirty & 1)) {
+    $dirty = $dirty | ($composer_0.k2t(content_0._v) ? 32 : 16);
+  if ($composer_0.m2t(!(($dirty & 19) === 18), $dirty & 1)) {
     if (!(($default & 1) === 0)) {
       attrs_0._v = null;
     }
@@ -1469,13 +1485,13 @@ function Li_0(attrs, content, $composer, $changed, $default) {
       traceEventEnd();
     }
   } else {
-    $composer_0.p2s();
+    $composer_0.y2s();
   }
-  var tmp0_safe_receiver = $composer_0.k2s();
+  var tmp0_safe_receiver = $composer_0.t2s();
   if (tmp0_safe_receiver == null)
     null;
   else {
-    tmp0_safe_receiver.t3l(Li$lambda(attrs_0, content_0, $changed, $default));
+    tmp0_safe_receiver.c3m(Li$lambda(attrs_0, content_0, $changed, $default));
   }
 }
 function H3_0(attrs, content, $composer, $changed, $default) {
@@ -1483,18 +1499,18 @@ function H3_0(attrs, content, $composer, $changed, $default) {
   var attrs_0 = {_v: attrs};
   var content_0 = {_v: content};
   var $composer_0 = $composer;
-  $composer_0 = $composer_0.j2s(620609601);
+  $composer_0 = $composer_0.s2s(620609601);
   sourceInformation($composer_0, 'C(H3)545@18092L70:Elements.kt#97hrze');
   var $dirty = $changed;
   if (!(($default & 1) === 0))
     $dirty = $dirty | 6;
   else if (($changed & 6) === 0)
-    $dirty = $dirty | ($composer_0.b2t(attrs_0._v) ? 4 : 2);
+    $dirty = $dirty | ($composer_0.k2t(attrs_0._v) ? 4 : 2);
   if (!(($default & 2) === 0))
     $dirty = $dirty | 48;
   else if (($changed & 48) === 0)
-    $dirty = $dirty | ($composer_0.b2t(content_0._v) ? 32 : 16);
-  if ($composer_0.d2t(!(($dirty & 19) === 18), $dirty & 1)) {
+    $dirty = $dirty | ($composer_0.k2t(content_0._v) ? 32 : 16);
+  if ($composer_0.m2t(!(($dirty & 19) === 18), $dirty & 1)) {
     if (!(($default & 1) === 0)) {
       attrs_0._v = null;
     }
@@ -1509,13 +1525,13 @@ function H3_0(attrs, content, $composer, $changed, $default) {
       traceEventEnd();
     }
   } else {
-    $composer_0.p2s();
+    $composer_0.y2s();
   }
-  var tmp0_safe_receiver = $composer_0.k2s();
+  var tmp0_safe_receiver = $composer_0.t2s();
   if (tmp0_safe_receiver == null)
     null;
   else {
-    tmp0_safe_receiver.t3l(H3$lambda(attrs_0, content_0, $changed, $default));
+    tmp0_safe_receiver.c3m(H3$lambda(attrs_0, content_0, $changed, $default));
   }
 }
 function I_0(attrs, content, $composer, $changed, $default) {
@@ -1523,18 +1539,18 @@ function I_0(attrs, content, $composer, $changed, $default) {
   var attrs_0 = {_v: attrs};
   var content_0 = {_v: content};
   var $composer_0 = $composer;
-  $composer_0 = $composer_0.j2s(-1313754557);
+  $composer_0 = $composer_0.s2s(-1313754557);
   sourceInformation($composer_0, 'C(I)581@19331L69:Elements.kt#97hrze');
   var $dirty = $changed;
   if (!(($default & 1) === 0))
     $dirty = $dirty | 6;
   else if (($changed & 6) === 0)
-    $dirty = $dirty | ($composer_0.b2t(attrs_0._v) ? 4 : 2);
+    $dirty = $dirty | ($composer_0.k2t(attrs_0._v) ? 4 : 2);
   if (!(($default & 2) === 0))
     $dirty = $dirty | 48;
   else if (($changed & 48) === 0)
-    $dirty = $dirty | ($composer_0.b2t(content_0._v) ? 32 : 16);
-  if ($composer_0.d2t(!(($dirty & 19) === 18), $dirty & 1)) {
+    $dirty = $dirty | ($composer_0.k2t(content_0._v) ? 32 : 16);
+  if ($composer_0.m2t(!(($dirty & 19) === 18), $dirty & 1)) {
     if (!(($default & 1) === 0)) {
       attrs_0._v = null;
     }
@@ -1549,13 +1565,13 @@ function I_0(attrs, content, $composer, $changed, $default) {
       traceEventEnd();
     }
   } else {
-    $composer_0.p2s();
+    $composer_0.y2s();
   }
-  var tmp0_safe_receiver = $composer_0.k2s();
+  var tmp0_safe_receiver = $composer_0.t2s();
   if (tmp0_safe_receiver == null)
     null;
   else {
-    tmp0_safe_receiver.t3l(I$lambda(attrs_0, content_0, $changed, $default));
+    tmp0_safe_receiver.c3m(I$lambda(attrs_0, content_0, $changed, $default));
   }
 }
 function B_0(attrs, content, $composer, $changed, $default) {
@@ -1563,18 +1579,18 @@ function B_0(attrs, content, $composer, $changed, $default) {
   var attrs_0 = {_v: attrs};
   var content_0 = {_v: content};
   var $composer_0 = $composer;
-  $composer_0 = $composer_0.j2s(-1409271428);
+  $composer_0 = $composer_0.s2s(-1409271428);
   sourceInformation($composer_0, 'C(B)587@19526L69:Elements.kt#97hrze');
   var $dirty = $changed;
   if (!(($default & 1) === 0))
     $dirty = $dirty | 6;
   else if (($changed & 6) === 0)
-    $dirty = $dirty | ($composer_0.b2t(attrs_0._v) ? 4 : 2);
+    $dirty = $dirty | ($composer_0.k2t(attrs_0._v) ? 4 : 2);
   if (!(($default & 2) === 0))
     $dirty = $dirty | 48;
   else if (($changed & 48) === 0)
-    $dirty = $dirty | ($composer_0.b2t(content_0._v) ? 32 : 16);
-  if ($composer_0.d2t(!(($dirty & 19) === 18), $dirty & 1)) {
+    $dirty = $dirty | ($composer_0.k2t(content_0._v) ? 32 : 16);
+  if ($composer_0.m2t(!(($dirty & 19) === 18), $dirty & 1)) {
     if (!(($default & 1) === 0)) {
       attrs_0._v = null;
     }
@@ -1589,13 +1605,13 @@ function B_0(attrs, content, $composer, $changed, $default) {
       traceEventEnd();
     }
   } else {
-    $composer_0.p2s();
+    $composer_0.y2s();
   }
-  var tmp0_safe_receiver = $composer_0.k2s();
+  var tmp0_safe_receiver = $composer_0.t2s();
   if (tmp0_safe_receiver == null)
     null;
   else {
-    tmp0_safe_receiver.t3l(B$lambda(attrs_0, content_0, $changed, $default));
+    tmp0_safe_receiver.c3m(B$lambda(attrs_0, content_0, $changed, $default));
   }
 }
 function Main$lambda($attrs, $content, $$changed, $$default) {
@@ -1622,7 +1638,7 @@ function Text$lambda() {
 }
 function Text$lambda_0($this$set, value) {
   _init_properties_Elements_kt__eyv5nt();
-  var tmp = $this$set.h44();
+  var tmp = $this$set.y44();
   (tmp instanceof Text ? tmp : THROW_CCE()).data = value;
   return Unit_instance;
 }
@@ -1638,15 +1654,15 @@ function Nav$lambda($attrs, $content, $$changed, $$default) {
     return Unit_instance;
   };
 }
-function Div$lambda($attrs, $content, $$changed, $$default) {
-  return function ($composer, $force) {
-    Div_0($attrs._v, $content._v, $composer, updateChangedFlags($$changed | 1), $$default);
-    return Unit_instance;
-  };
-}
 function Span$lambda($attrs, $content, $$changed, $$default) {
   return function ($composer, $force) {
     Span_0($attrs._v, $content._v, $composer, updateChangedFlags($$changed | 1), $$default);
+    return Unit_instance;
+  };
+}
+function Div$lambda($attrs, $content, $$changed, $$default) {
+  return function ($composer, $force) {
+    Div_0($attrs._v, $content._v, $composer, updateChangedFlags($$changed | 1), $$default);
     return Unit_instance;
   };
 }
@@ -1788,20 +1804,20 @@ var org_jetbrains_compose_web_events_SyntheticChangeEvent$stable;
 var org_jetbrains_compose_web_events_SyntheticClipboardEvent$stable;
 var androidx_compose_web_events_SyntheticEvent$stable;
 function SyntheticEvent(nativeEvent) {
-  this.v4v_1 = nativeEvent;
+  this.l4y_1 = nativeEvent;
   var tmp = this;
   // Inline function 'kotlin.js.unsafeCast' call
   // Inline function 'kotlin.js.asDynamic' call
-  tmp.w4v_1 = this.v4v_1.target;
-  this.x4v_1 = this.v4v_1.bubbles;
-  this.y4v_1 = this.v4v_1.cancelable;
-  this.z4v_1 = this.v4v_1.composed;
-  this.a4w_1 = this.v4v_1.currentTarget;
-  this.b4w_1 = this.v4v_1.eventPhase;
-  this.c4w_1 = this.v4v_1.defaultPrevented;
-  this.d4w_1 = this.v4v_1.timeStamp;
-  this.e4w_1 = this.v4v_1.type;
-  this.f4w_1 = this.v4v_1.isTrusted;
+  tmp.m4y_1 = this.l4y_1.target;
+  this.n4y_1 = this.l4y_1.bubbles;
+  this.o4y_1 = this.l4y_1.cancelable;
+  this.p4y_1 = this.l4y_1.composed;
+  this.q4y_1 = this.l4y_1.currentTarget;
+  this.r4y_1 = this.l4y_1.eventPhase;
+  this.s4y_1 = this.l4y_1.defaultPrevented;
+  this.t4y_1 = this.l4y_1.timeStamp;
+  this.u4y_1 = this.l4y_1.type;
+  this.v4y_1 = this.l4y_1.isTrusted;
 }
 var org_jetbrains_compose_web_events_SyntheticFocusEvent$stable;
 var org_jetbrains_compose_web_events_SyntheticInputEvent$stable;
@@ -1810,42 +1826,43 @@ var androidx_compose_web_events_SyntheticWheelEvent$stable;
 var androidx_compose_web_events_SyntheticDragEvent$stable;
 function SyntheticMouseEvent(nativeEvent) {
   SyntheticEvent.call(this, nativeEvent);
-  this.r4w_1 = nativeEvent;
-  this.s4w_1 = nativeEvent.altKey;
-  this.t4w_1 = nativeEvent.button;
-  this.u4w_1 = nativeEvent.buttons;
-  this.v4w_1 = nativeEvent.clientX;
-  this.w4w_1 = nativeEvent.clientY;
-  this.x4w_1 = nativeEvent.ctrlKey;
-  this.y4w_1 = nativeEvent.metaKey;
+  this.h4z_1 = nativeEvent;
+  this.i4z_1 = nativeEvent.altKey;
+  this.j4z_1 = nativeEvent.button;
+  this.k4z_1 = nativeEvent.buttons;
+  this.l4z_1 = nativeEvent.clientX;
+  this.m4z_1 = nativeEvent.clientY;
+  this.n4z_1 = nativeEvent.ctrlKey;
+  this.o4z_1 = nativeEvent.metaKey;
   var tmp = this;
   // Inline function 'kotlin.js.asDynamic' call
   var tmp_0 = nativeEvent.movementX;
   var tmp0_elvis_lhs = (!(tmp_0 == null) ? typeof tmp_0 === 'number' : false) ? tmp_0 : null;
-  tmp.z4w_1 = tmp0_elvis_lhs == null ? 0 : tmp0_elvis_lhs;
+  tmp.p4z_1 = tmp0_elvis_lhs == null ? 0 : tmp0_elvis_lhs;
   var tmp_1 = this;
   // Inline function 'kotlin.js.asDynamic' call
   var tmp_2 = nativeEvent.movementY;
   var tmp0_elvis_lhs_0 = (!(tmp_2 == null) ? typeof tmp_2 === 'number' : false) ? tmp_2 : null;
-  tmp_1.a4x_1 = tmp0_elvis_lhs_0 == null ? 0 : tmp0_elvis_lhs_0;
-  this.b4x_1 = nativeEvent.offsetX;
-  this.c4x_1 = nativeEvent.offsetY;
-  this.d4x_1 = nativeEvent.pageX;
-  this.e4x_1 = nativeEvent.pageY;
-  this.f4x_1 = nativeEvent.region;
-  this.g4x_1 = nativeEvent.relatedTarget;
-  this.h4x_1 = nativeEvent.screenX;
-  this.i4x_1 = nativeEvent.screenY;
-  this.j4x_1 = nativeEvent.shiftKey;
-  this.k4x_1 = nativeEvent.x;
-  this.l4x_1 = nativeEvent.y;
+  tmp_1.q4z_1 = tmp0_elvis_lhs_0 == null ? 0 : tmp0_elvis_lhs_0;
+  this.r4z_1 = nativeEvent.offsetX;
+  this.s4z_1 = nativeEvent.offsetY;
+  this.t4z_1 = nativeEvent.pageX;
+  this.u4z_1 = nativeEvent.pageY;
+  this.v4z_1 = nativeEvent.region;
+  this.w4z_1 = nativeEvent.relatedTarget;
+  this.x4z_1 = nativeEvent.screenX;
+  this.y4z_1 = nativeEvent.screenY;
+  this.z4z_1 = nativeEvent.shiftKey;
+  this.a50_1 = nativeEvent.x;
+  this.b50_1 = nativeEvent.y;
 }
 var org_jetbrains_compose_web_events_SyntheticSelectEvent$stable;
 var org_jetbrains_compose_web_events_SyntheticSubmitEvent$stable;
 var org_jetbrains_compose_web_events_SyntheticTouchEvent$stable;
 //region block: post-declaration
-protoOf(EventsListenerScopeBuilder).m4u = onClick;
-protoOf(EventsListenerScopeBuilder).n4u = addEventListener;
+protoOf(EventsListenerScopeBuilder).b4x = onClick;
+protoOf(EventsListenerScopeBuilder).c4x = addEventListener;
+protoOf(ElementScopeBase).h4y = DisposableRefEffect;
 //endregion
 //region block: init
 org_jetbrains_compose_web_attributes_EventsListenerScopeBuilder$stable = 0;

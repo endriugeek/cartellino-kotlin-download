@@ -664,6 +664,17 @@ function indexOf_4(_this__u8e3s4, element) {
      while (inductionVariable <= last);
   return -1;
 }
+function sum(_this__u8e3s4) {
+  var sum = 0;
+  var inductionVariable = 0;
+  var last = _this__u8e3s4.length;
+  while (inductionVariable < last) {
+    var element = _this__u8e3s4[inductionVariable];
+    inductionVariable = inductionVariable + 1 | 0;
+    sum = sum + element | 0;
+  }
+  return sum;
+}
 function getOrNull(_this__u8e3s4, index) {
   return (0 <= index ? index <= (_this__u8e3s4.length - 1 | 0) : false) ? _this__u8e3s4[index] : null;
 }
@@ -863,7 +874,7 @@ function last(_this__u8e3s4) {
     throw NoSuchElementException_init_$Create$_0('List is empty.');
   return _this__u8e3s4.m(get_lastIndex_2(_this__u8e3s4));
 }
-function sum(_this__u8e3s4) {
+function sum_0(_this__u8e3s4) {
   var sum = 0;
   var _iterator__ex2g4s = _this__u8e3s4.i();
   while (_iterator__ex2g4s.j()) {
@@ -1041,6 +1052,9 @@ function first_0(_this__u8e3s4) {
     return iterator.k();
   }
 }
+function withIndex_0(_this__u8e3s4) {
+  return new IndexingIterable(withIndex$lambda_0(_this__u8e3s4));
+}
 function toCollection_0(_this__u8e3s4, destination) {
   var _iterator__ex2g4s = _this__u8e3s4.i();
   while (_iterator__ex2g4s.j()) {
@@ -1118,8 +1132,10 @@ function dropLast(_this__u8e3s4, n) {
   }
   return take(_this__u8e3s4, coerceAtLeast(_this__u8e3s4.l() - n | 0, 0));
 }
-function withIndex_0(_this__u8e3s4) {
-  return new IndexingIterable(withIndex$lambda_0(_this__u8e3s4));
+function withIndex$lambda_0($this_withIndex) {
+  return function () {
+    return $this_withIndex.i();
+  };
 }
 function asSequence$$inlined$Sequence$1($this_asSequence) {
   this.v_1 = $this_asSequence;
@@ -1127,11 +1143,6 @@ function asSequence$$inlined$Sequence$1($this_asSequence) {
 protoOf(asSequence$$inlined$Sequence$1).i = function () {
   return this.v_1.i();
 };
-function withIndex$lambda_0($this_withIndex) {
-  return function () {
-    return $this_withIndex.i();
-  };
-}
 function toList_1(_this__u8e3s4) {
   if (_this__u8e3s4.l() === 0)
     return emptyList();
@@ -2607,6 +2618,10 @@ function doubleToInt(a) {
     tmp = a | 0;
   }
   return tmp;
+}
+function numberToDouble(a) {
+  // Inline function 'kotlin.js.unsafeCast' call
+  return Number(a);
 }
 function toShort(a) {
   // Inline function 'kotlin.js.unsafeCast' call
@@ -7303,6 +7318,14 @@ function regionMatches(_this__u8e3s4, thisOffset, other, otherOffset, length, ig
   ignoreCase = ignoreCase === VOID ? false : ignoreCase;
   return regionMatchesImpl(_this__u8e3s4, thisOffset, other, otherOffset, length, ignoreCase);
 }
+function replace_0(_this__u8e3s4, oldChar, newChar, ignoreCase) {
+  ignoreCase = ignoreCase === VOID ? false : ignoreCase;
+  var tmp2 = new RegExp(Companion_getInstance_4().nb(toString(oldChar)), ignoreCase ? 'gui' : 'gu');
+  // Inline function 'kotlin.text.nativeReplace' call
+  var replacement = toString(newChar);
+  // Inline function 'kotlin.js.asDynamic' call
+  return _this__u8e3s4.replace(tmp2, replacement);
+}
 var REPLACEMENT_BYTE_SEQUENCE;
 function decodeUtf8(bytes, startIndex, endIndex, throwOnMalformed) {
   _init_properties_utf8Encoding_kt__9thjs4();
@@ -9169,6 +9192,18 @@ function binarySearch(_this__u8e3s4, element, fromIndex, toIndex) {
 }
 function listOfNotNull(elements) {
   return filterNotNull(elements);
+}
+function arrayListOf(elements) {
+  var tmp;
+  if (elements.length === 0) {
+    tmp = ArrayList_init_$Create$();
+  } else {
+    // Inline function 'kotlin.collections.asArrayList' call
+    // Inline function 'kotlin.js.unsafeCast' call
+    // Inline function 'kotlin.js.asDynamic' call
+    tmp = new ArrayList(elements);
+  }
+  return tmp;
 }
 function EmptyList() {
   EmptyList_instance = this;
@@ -14883,6 +14918,7 @@ export {
   KtSet as KtSetjrjc7fhfd6b9,
   addAll as addAll1k27qatfgp3k5,
   arrayCopy as arrayCopytctsywo3h7gj,
+  arrayListOf as arrayListOf1fz8nib0ncbow,
   asReversed as asReversed2y2qzr7vrqd5,
   asReversed_0 as asReversed308kw52j6ls1u,
   binarySearch as binarySearch1nmlzx9onl5pm,
@@ -14951,7 +14987,8 @@ export {
   sortWith_0 as sortWith4fnm6b3vw03s,
   sortedWith as sortedWith2csnbbb21k0lg,
   sorted as sorted354mfsiv4s7x5,
-  sum as sum1ib1hqt64m6qf,
+  sum_0 as sum1ib1hqt64m6qf,
+  sum as sum2dx8v93g9zr2l,
   takeLast as takeLasttm5u17ojwaaq,
   take as take3onnpy6q7ctcz,
   toBooleanArray as toBooleanArray2u3qw7fjwsmuh,
@@ -15053,6 +15090,7 @@ export {
   longArray as longArray288a0fctlmjmj,
   numberRangeToNumber as numberRangeToNumber25vse2rgp6rs8,
   numberToChar as numberToChar93r9buh19yek,
+  numberToDouble as numberToDouble210hrknaofnhf,
   numberToInt as numberToInt1ygmcfwhs2fkq,
   objectCreate as objectCreate1ve4bgxiu4x98,
   protoOf as protoOf180f3jzyo7rfj,
@@ -15099,6 +15137,7 @@ export {
   repeat as repeat2w4c6j8zoq09o,
   replaceFirst as replaceFirst16v6kjg1scqx4,
   replace as replace3le3ie7l9k8aq,
+  replace_0 as replaceqbix900hl8kl,
   single_2 as single29ec4rh52687r,
   split_0 as split3d3yeauc4rm2n,
   split as split2bvyvnrlcifjv,

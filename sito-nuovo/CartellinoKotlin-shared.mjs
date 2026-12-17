@@ -111,6 +111,7 @@ import {
   createFailure8paxfkfa5dc7 as createFailure,
   _Result___get_isSuccess__impl__sndoy8mo1btlyt1vs as _Result___get_isSuccess__impl__sndoy8,
   plus2lr02ok6jhhxu as plus_0,
+  sum2dx8v93g9zr2l as sum_0,
   Companion_instance13way2il9a8jt as Companion_instance_0,
   initMetadataForCompanion1wyw17z38v6ac as initMetadataForCompanion,
   isCharSequence1ju9jr1w86plq as isCharSequence,
@@ -247,6 +248,7 @@ initMetadataForClass(sam$kotlin_Comparator$0_7, 'sam$kotlin_Comparator$0', VOID,
 initMetadataForObject(Bands, 'Bands');
 initMetadataForClass(ShiftBand, 'ShiftBand', VOID, Enum);
 initMetadataForClass(ManualHoliday, 'ManualHoliday');
+initMetadataForClass(WeeklyAverage, 'WeeklyAverage');
 initMetadataForCompanion(Companion);
 initMetadataForClass(Contract, 'Contract', VOID, Enum);
 initMetadataForClass(DayEntry, 'DayEntry');
@@ -5821,6 +5823,13 @@ function justifiedParts(entry, paidDayMinutes, holiday) {
   }
   return parts;
 }
+function unjustifiedMinutes(entry, paidDayMinutes) {
+  paidDayMinutes = paidDayMinutes === VOID ? 360 : paidDayMinutes;
+  _init_properties_Conti_kt__p41y11();
+  // Inline function 'kotlin.math.max' call
+  var b = missingMinutes(entry, paidDayMinutes) - takenMinutes(entry) | 0;
+  return Math.max(0, b);
+}
 function sam$kotlin_Comparator$0_6(function_0) {
   this.i1z_1 = function_0;
 }
@@ -7017,6 +7026,244 @@ function _init_properties_Lettura_kt__adbnaf() {
     FIELD_KEYS = mapOf([to(HourField_PERMESSO_getInstance(), 'permessoMinutes'), to(HourField_ASSEMBLEA_getInstance(), 'assembleaMinutes'), to(HourField_BANCA_ORE_getInstance(), 'bancaOreMinutes'), to(HourField_EX_FESTIVITA_getInstance(), 'exFestivitaMinutes'), to(HourField_CONGEDO_getInstance(), 'congedoMinutes'), to(HourField_LEGGE104_getInstance(), 'legge104Minutes'), to(HourField_ALLATTAMENTO_getInstance(), 'allattamentoMinutes'), to(HourField_NON_RETRIBUITO_getInstance(), 'nonRetribuitoMinutes'), to(HourField_ALTRO_getInstance(), 'altroMinutes')]);
   }
 }
+function get_AVERAGE_NEUTRAL() {
+  _init_properties_Media_kt__3u1i1a();
+  return AVERAGE_NEUTRAL;
+}
+var AVERAGE_NEUTRAL;
+function WeeklyAverage(average, worked, days, from, span, ferie, malattia, infortunio, gravidanza) {
+  this.q1z_1 = average;
+  this.r1z_1 = worked;
+  this.s1z_1 = days;
+  this.t1z_1 = from;
+  this.u1z_1 = span;
+  this.v1z_1 = ferie;
+  this.w1z_1 = malattia;
+  this.x1z_1 = infortunio;
+  this.y1z_1 = gravidanza;
+}
+protoOf(WeeklyAverage).toString = function () {
+  return 'WeeklyAverage(average=' + this.q1z_1 + ', worked=' + this.r1z_1 + ', days=' + this.s1z_1 + ', from=' + this.t1z_1 + ', span=' + this.u1z_1 + ', ferie=' + this.v1z_1 + ', malattia=' + this.w1z_1 + ', infortunio=' + this.x1z_1 + ', gravidanza=' + this.y1z_1 + ')';
+};
+protoOf(WeeklyAverage).hashCode = function () {
+  var result = this.q1z_1;
+  result = imul(result, 31) + this.r1z_1 | 0;
+  result = imul(result, 31) + this.s1z_1 | 0;
+  result = imul(result, 31) + getStringHashCode(this.t1z_1) | 0;
+  result = imul(result, 31) + this.u1z_1 | 0;
+  result = imul(result, 31) + this.v1z_1 | 0;
+  result = imul(result, 31) + this.w1z_1 | 0;
+  result = imul(result, 31) + this.x1z_1 | 0;
+  result = imul(result, 31) + this.y1z_1 | 0;
+  return result;
+};
+protoOf(WeeklyAverage).equals = function (other) {
+  if (this === other)
+    return true;
+  if (!(other instanceof WeeklyAverage))
+    return false;
+  if (!(this.q1z_1 === other.q1z_1))
+    return false;
+  if (!(this.r1z_1 === other.r1z_1))
+    return false;
+  if (!(this.s1z_1 === other.s1z_1))
+    return false;
+  if (!(this.t1z_1 === other.t1z_1))
+    return false;
+  if (!(this.u1z_1 === other.u1z_1))
+    return false;
+  if (!(this.v1z_1 === other.v1z_1))
+    return false;
+  if (!(this.w1z_1 === other.w1z_1))
+    return false;
+  if (!(this.x1z_1 === other.x1z_1))
+    return false;
+  if (!(this.y1z_1 === other.y1z_1))
+    return false;
+  return true;
+};
+function rollingStart(date) {
+  _init_properties_Media_kt__3u1i1a();
+  // Inline function 'kotlin.collections.map' call
+  var this_0 = split(date, ['-']);
+  // Inline function 'kotlin.collections.mapTo' call
+  var destination = ArrayList_init_$Create$_0(collectionSizeOrDefault(this_0, 10));
+  var _iterator__ex2g4s = this_0.i();
+  while (_iterator__ex2g4s.j()) {
+    var item = _iterator__ex2g4s.k();
+    var tmp$ret$2 = toInt(item);
+    destination.h(tmp$ret$2);
+  }
+  // Inline function 'kotlin.collections.component1' call
+  var y = destination.m(0);
+  // Inline function 'kotlin.collections.component2' call
+  var m = destination.m(1);
+  // Inline function 'kotlin.collections.component3' call
+  var d = destination.m(2);
+  var lastOfMonth = plus_2(plus_2(LocalDate_init_$Create$(y - 1 | 0, 1, 1), DatePeriod_init_$Create$(VOID, m)), DatePeriod_init_$Create$(VOID, VOID, -1)).k1b_1;
+  // Inline function 'kotlin.comparisons.minOf' call
+  var day = Math.min(d, lastOfMonth);
+  return plus_2(plus_2(LocalDate_init_$Create$(y - 1 | 0, 1, 1), DatePeriod_init_$Create$(VOID, m - 1 | 0)), DatePeriod_init_$Create$(VOID, VOID, (day - 1 | 0) + 1 | 0)).toString();
+}
+function weeklyAverage(entries, from, until, contract, monthContracts, pending) {
+  contract = contract === VOID ? Contract_PARTTIME_getInstance() : contract;
+  monthContracts = monthContracts === VOID ? emptyMap() : monthContracts;
+  pending = pending === VOID ? null : pending;
+  _init_properties_Media_kt__3u1i1a();
+  var first = '';
+  var _iterator__ex2g4s = entries.x1().i();
+  while (_iterator__ex2g4s.j()) {
+    var date = _iterator__ex2g4s.k();
+    var tmp;
+    // Inline function 'kotlin.text.isEmpty' call
+    var this_0 = first;
+    if (charSequenceLength(this_0) === 0) {
+      tmp = true;
+    } else {
+      tmp = compareTo(date, first) < 0;
+    }
+    if (tmp)
+      first = date;
+  }
+  var tmp_0;
+  var tmp_1;
+  // Inline function 'kotlin.text.isNotEmpty' call
+  var this_1 = first;
+  if (charSequenceLength(this_1) > 0) {
+    tmp_1 = compareTo(first, from) > 0;
+  } else {
+    tmp_1 = false;
+  }
+  if (tmp_1) {
+    tmp_0 = first;
+  } else {
+    tmp_0 = from;
+  }
+  var start = tmp_0;
+  var out = new Int32Array(4);
+  var tmp_2;
+  // Inline function 'kotlin.text.isEmpty' call
+  var this_2 = first;
+  if (charSequenceLength(this_2) === 0) {
+    tmp_2 = true;
+  } else {
+    tmp_2 = compareTo(start, until) > 0;
+  }
+  if (tmp_2)
+    return new WeeklyAverage(0, 0, 0, start, 0, 0, 0, 0, 0);
+  var worked = 0;
+  var span = 0;
+  var startDay = jsDay(start);
+  var untilDay = jsDay(until);
+  if (!(untilDay == null)) {
+    var monday = ensureNotNull(jsDay(mondayOf(start)));
+    while (compare(monday, untilDay) <= 0) {
+      var inWeek = 0;
+      var week = new Int32Array(4);
+      var other = false;
+      var inductionVariable = 0;
+      if (inductionVariable < 7)
+        $l$loop_0: do {
+          var i = inductionVariable;
+          inductionVariable = inductionVariable + 1 | 0;
+          // Inline function 'kotlin.Long.plus' call
+          var this_3 = monday;
+          var ms = add(this_3, fromInt(i));
+          if (!(startDay == null) && compare(ms, startDay) < 0 || compare(ms, untilDay) > 0)
+            continue $l$loop_0;
+          var date_0 = dayKey(ms);
+          var entry = entries.w1(date_0);
+          if (!(entry == null) && !entry.u1p_1.equals(DayKind_LIBERO_getInstance()) && !get_AVERAGE_NEUTRAL().t(entry.u1p_1))
+            other = true;
+          if (date_0 === pending)
+            continue $l$loop_0;
+          inWeek = inWeek + 1 | 0;
+          if (!(entry == null) && get_AVERAGE_NEUTRAL().t(entry.u1p_1)) {
+            var _index_0__fvwizt = get_AVERAGE_NEUTRAL().u(entry.u1p_1);
+            week[_index_0__fvwizt] = week[_index_0__fvwizt] + 1 | 0;
+          }
+          if (equals(entry == null ? null : entry.u1p_1, DayKind_LAVORO_getInstance())) {
+            var paid = contractRules(contractForMonth(contract, substring_0(date_0, 0, 7), monthContracts)).c1v_1;
+            worked = worked + (netWorkedMinutes(entry, paid) + overtimeMinutes(entry.i1q_1) | 0) | 0;
+          }
+        }
+         while (inductionVariable < 7);
+      span = span + inWeek | 0;
+      var away = sum_0(week);
+      var inductionVariable_0 = 0;
+      if (inductionVariable_0 < 4)
+        do {
+          var k = inductionVariable_0;
+          inductionVariable_0 = inductionVariable_0 + 1 | 0;
+          out[k] = out[k] + week[k] | 0;
+        }
+         while (inductionVariable_0 < 4);
+      if (!other && away > 0) {
+        var most = 0;
+        var inductionVariable_1 = 1;
+        if (inductionVariable_1 < 4)
+          do {
+            var k_0 = inductionVariable_1;
+            inductionVariable_1 = inductionVariable_1 + 1 | 0;
+            if (week[k_0] > week[most])
+              most = k_0;
+          }
+           while (inductionVariable_1 < 4);
+        var _index_0__fvwizt_0 = most;
+        out[_index_0__fvwizt_0] = out[_index_0__fvwizt_0] + (inWeek - away | 0) | 0;
+      }
+      // Inline function 'kotlin.Long.plus' call
+      var this_4 = monday;
+      monday = add(this_4, fromInt(7));
+    }
+  }
+  // Inline function 'kotlin.math.max' call
+  var b = span - sum_0(out) | 0;
+  var days = Math.max(0, b);
+  var average = days > 0 ? jsRound(worked * 7 / days) : 0;
+  return new WeeklyAverage(average, worked, days, start, span, out[0], out[1], out[2], out[3]);
+}
+function jsDay(date) {
+  _init_properties_Media_kt__3u1i1a();
+  var tmp0_elvis_lhs = Regex_init_$Create$('^(\\d{4})-(\\d{2})-(\\d{2})$').xb(date);
+  var tmp;
+  if (tmp0_elvis_lhs == null) {
+    return null;
+  } else {
+    tmp = tmp0_elvis_lhs;
+  }
+  var m = tmp;
+  // Inline function 'kotlin.collections.map' call
+  var this_0 = m.xc().lh();
+  // Inline function 'kotlin.collections.mapTo' call
+  var destination = ArrayList_init_$Create$_0(collectionSizeOrDefault(this_0, 10));
+  var _iterator__ex2g4s = this_0.i();
+  while (_iterator__ex2g4s.j()) {
+    var item = _iterator__ex2g4s.k();
+    var tmp$ret$2 = toInt(item);
+    destination.h(tmp$ret$2);
+  }
+  // Inline function 'kotlin.collections.component1' call
+  var y = destination.m(0);
+  // Inline function 'kotlin.collections.component2' call
+  var mo = destination.m(1);
+  // Inline function 'kotlin.collections.component3' call
+  var d = destination.m(2);
+  if (!(1 <= mo ? mo <= 12 : false) || !(1 <= d ? d <= 31 : false))
+    return null;
+  return plus_2(LocalDate_init_$Create$(y, mo, 1), DatePeriod_init_$Create$(VOID, VOID, d - 1 | 0)).x1m();
+}
+function dayKey(epochDay) {
+  _init_properties_Media_kt__3u1i1a();
+  return Companion_getInstance_0().v1m(epochDay).toString();
+}
+var properties_initialized_Media_kt_6w1ilo;
+function _init_properties_Media_kt__3u1i1a() {
+  if (!properties_initialized_Media_kt_6w1ilo) {
+    properties_initialized_Media_kt_6w1ilo = true;
+    AVERAGE_NEUTRAL = listOf([DayKind_FERIE_getInstance(), DayKind_MALATTIA_getInstance(), DayKind_INFORTUNIO_getInstance(), DayKind_GRAVIDANZA_getInstance()]);
+  }
+}
 function get_KIND_META() {
   _init_properties_Modello_kt__jbo152();
   return KIND_META;
@@ -7119,7 +7366,7 @@ function DayEntry(date, kind, startMinutes, durationMinutes, permessoMinutes, as
   this.n1q_1 = gapMinutes;
   this.o1q_1 = child;
 }
-protoOf(DayEntry).q1z = function (date, kind, startMinutes, durationMinutes, permessoMinutes, assembleaMinutes, bancaOreMinutes, exFestivitaMinutes, congedoMinutes, legge104Minutes, allattamentoMinutes, nonRetribuitoMinutes, altroMinutes, breakMinutes, nightMinutes, overtime, customName, altroName, note, gapAt, gapMinutes, child) {
+protoOf(DayEntry).z1z = function (date, kind, startMinutes, durationMinutes, permessoMinutes, assembleaMinutes, bancaOreMinutes, exFestivitaMinutes, congedoMinutes, legge104Minutes, allattamentoMinutes, nonRetribuitoMinutes, altroMinutes, breakMinutes, nightMinutes, overtime, customName, altroName, note, gapAt, gapMinutes, child) {
   return new DayEntry(date, kind, startMinutes, durationMinutes, permessoMinutes, assembleaMinutes, bancaOreMinutes, exFestivitaMinutes, congedoMinutes, legge104Minutes, allattamentoMinutes, nonRetribuitoMinutes, altroMinutes, breakMinutes, nightMinutes, overtime, customName, altroName, note, gapAt, gapMinutes, child);
 };
 protoOf(DayEntry).f1z = function (date, kind, startMinutes, durationMinutes, permessoMinutes, assembleaMinutes, bancaOreMinutes, exFestivitaMinutes, congedoMinutes, legge104Minutes, allattamentoMinutes, nonRetribuitoMinutes, altroMinutes, breakMinutes, nightMinutes, overtime, customName, altroName, note, gapAt, gapMinutes, child, $super) {
@@ -7145,7 +7392,7 @@ protoOf(DayEntry).f1z = function (date, kind, startMinutes, durationMinutes, per
   gapAt = gapAt === VOID ? this.m1q_1 : gapAt;
   gapMinutes = gapMinutes === VOID ? this.n1q_1 : gapMinutes;
   child = child === VOID ? this.o1q_1 : child;
-  return $super === VOID ? this.q1z(date, kind, startMinutes, durationMinutes, permessoMinutes, assembleaMinutes, bancaOreMinutes, exFestivitaMinutes, congedoMinutes, legge104Minutes, allattamentoMinutes, nonRetribuitoMinutes, altroMinutes, breakMinutes, nightMinutes, overtime, customName, altroName, note, gapAt, gapMinutes, child) : $super.q1z.call(this, date, kind, startMinutes, durationMinutes, permessoMinutes, assembleaMinutes, bancaOreMinutes, exFestivitaMinutes, congedoMinutes, legge104Minutes, allattamentoMinutes, nonRetribuitoMinutes, altroMinutes, breakMinutes, nightMinutes, overtime, customName, altroName, note, gapAt, gapMinutes, child);
+  return $super === VOID ? this.z1z(date, kind, startMinutes, durationMinutes, permessoMinutes, assembleaMinutes, bancaOreMinutes, exFestivitaMinutes, congedoMinutes, legge104Minutes, allattamentoMinutes, nonRetribuitoMinutes, altroMinutes, breakMinutes, nightMinutes, overtime, customName, altroName, note, gapAt, gapMinutes, child) : $super.z1z.call(this, date, kind, startMinutes, durationMinutes, permessoMinutes, assembleaMinutes, bancaOreMinutes, exFestivitaMinutes, congedoMinutes, legge104Minutes, allattamentoMinutes, nonRetribuitoMinutes, altroMinutes, breakMinutes, nightMinutes, overtime, customName, altroName, note, gapAt, gapMinutes, child);
 };
 protoOf(DayEntry).toString = function () {
   return 'DayEntry(date=' + this.t1p_1 + ', kind=' + this.u1p_1.toString() + ', startMinutes=' + this.v1p_1 + ', durationMinutes=' + this.w1p_1 + ', permessoMinutes=' + this.x1p_1 + ', assembleaMinutes=' + this.y1p_1 + ', bancaOreMinutes=' + this.z1p_1 + ', exFestivitaMinutes=' + this.a1q_1 + ', congedoMinutes=' + this.b1q_1 + ', legge104Minutes=' + this.c1q_1 + ', allattamentoMinutes=' + this.d1q_1 + ', nonRetribuitoMinutes=' + this.e1q_1 + ', altroMinutes=' + this.f1q_1 + ', breakMinutes=' + this.g1q_1 + ', nightMinutes=' + this.h1q_1 + ', overtime=' + toString_1(this.i1q_1) + ', customName=' + this.j1q_1 + ', altroName=' + this.k1q_1 + ', note=' + this.l1q_1 + ', gapAt=' + this.m1q_1 + ', gapMinutes=' + this.n1q_1 + ', child=' + this.o1q_1 + ')';
@@ -7319,17 +7566,17 @@ function DayKind(name, ordinal, id) {
   this.x1u_1 = id;
 }
 function KindMeta(label, short, hint) {
-  this.r1z_1 = label;
-  this.s1z_1 = short;
-  this.t1z_1 = hint;
+  this.a20_1 = label;
+  this.b20_1 = short;
+  this.c20_1 = hint;
 }
 protoOf(KindMeta).toString = function () {
-  return 'KindMeta(label=' + this.r1z_1 + ', short=' + this.s1z_1 + ', hint=' + this.t1z_1 + ')';
+  return 'KindMeta(label=' + this.a20_1 + ', short=' + this.b20_1 + ', hint=' + this.c20_1 + ')';
 };
 protoOf(KindMeta).hashCode = function () {
-  var result = getStringHashCode(this.r1z_1);
-  result = imul(result, 31) + getStringHashCode(this.s1z_1) | 0;
-  result = imul(result, 31) + getStringHashCode(this.t1z_1) | 0;
+  var result = getStringHashCode(this.a20_1);
+  result = imul(result, 31) + getStringHashCode(this.b20_1) | 0;
+  result = imul(result, 31) + getStringHashCode(this.c20_1) | 0;
   return result;
 };
 protoOf(KindMeta).equals = function (other) {
@@ -7337,11 +7584,11 @@ protoOf(KindMeta).equals = function (other) {
     return true;
   if (!(other instanceof KindMeta))
     return false;
-  if (!(this.r1z_1 === other.r1z_1))
+  if (!(this.a20_1 === other.a20_1))
     return false;
-  if (!(this.s1z_1 === other.s1z_1))
+  if (!(this.b20_1 === other.b20_1))
     return false;
-  if (!(this.t1z_1 === other.t1z_1))
+  if (!(this.c20_1 === other.c20_1))
     return false;
   return true;
 };
@@ -7670,13 +7917,13 @@ function dayTitle(entry) {
 function dayTitle_0(kind, customName) {
   _init_properties_Modello_kt__jbo152();
   if (!kind.equals(DayKind_NOME_getInstance()))
-    return getValue(get_KIND_META(), kind).r1z_1;
+    return getValue(get_KIND_META(), kind).a20_1;
   // Inline function 'kotlin.text.ifEmpty' call
   var this_0 = cleanCustomName(customName);
   var tmp;
   // Inline function 'kotlin.text.isEmpty' call
   if (charSequenceLength(this_0) === 0) {
-    tmp = getValue(get_KIND_META(), DayKind_NOME_getInstance()).r1z_1;
+    tmp = getValue(get_KIND_META(), DayKind_NOME_getInstance()).a20_1;
   } else {
     tmp = this_0;
   }
@@ -7786,7 +8033,7 @@ var BalanceKey_ASSEMBLEA_instance;
 var BalanceKey_BANCA_ORE_instance;
 function BalanceKey(name, ordinal, id) {
   Enum.call(this, name, ordinal);
-  this.w1z_1 = id;
+  this.f20_1 = id;
 }
 function Quota(ferieTenths, permessoMinutes, bancaOreMinutes, exFestivitaMinutes, assembleaMinutes, mode, modeOwn, carryFerieTenths, carryPermessoMinutes, carryExFestivitaMinutes) {
   ferieTenths = ferieTenths === VOID ? null : ferieTenths;
@@ -7932,31 +8179,31 @@ function optionalMinutes(value, signed) {
   return clamp(jsRound(n), signed ? -100000 : 0, 100000);
 }
 function ResolvedQuota(auto, months, ferieTenths, ferieMatured, permessoMinutes, permessoMatured, exFestivitaMinutes, exFestivitaMatured, bancaOreMinutes, assembleaMinutes) {
-  this.x1z_1 = auto;
-  this.y1z_1 = months;
-  this.z1z_1 = ferieTenths;
-  this.a20_1 = ferieMatured;
-  this.b20_1 = permessoMinutes;
-  this.c20_1 = permessoMatured;
-  this.d20_1 = exFestivitaMinutes;
-  this.e20_1 = exFestivitaMatured;
-  this.f20_1 = bancaOreMinutes;
-  this.g20_1 = assembleaMinutes;
+  this.g20_1 = auto;
+  this.h20_1 = months;
+  this.i20_1 = ferieTenths;
+  this.j20_1 = ferieMatured;
+  this.k20_1 = permessoMinutes;
+  this.l20_1 = permessoMatured;
+  this.m20_1 = exFestivitaMinutes;
+  this.n20_1 = exFestivitaMatured;
+  this.o20_1 = bancaOreMinutes;
+  this.p20_1 = assembleaMinutes;
 }
 protoOf(ResolvedQuota).toString = function () {
-  return 'ResolvedQuota(auto=' + this.x1z_1 + ', months=' + this.y1z_1 + ', ferieTenths=' + this.z1z_1 + ', ferieMatured=' + this.a20_1 + ', permessoMinutes=' + this.b20_1 + ', permessoMatured=' + this.c20_1 + ', exFestivitaMinutes=' + this.d20_1 + ', exFestivitaMatured=' + this.e20_1 + ', bancaOreMinutes=' + this.f20_1 + ', assembleaMinutes=' + this.g20_1 + ')';
+  return 'ResolvedQuota(auto=' + this.g20_1 + ', months=' + this.h20_1 + ', ferieTenths=' + this.i20_1 + ', ferieMatured=' + this.j20_1 + ', permessoMinutes=' + this.k20_1 + ', permessoMatured=' + this.l20_1 + ', exFestivitaMinutes=' + this.m20_1 + ', exFestivitaMatured=' + this.n20_1 + ', bancaOreMinutes=' + this.o20_1 + ', assembleaMinutes=' + this.p20_1 + ')';
 };
 protoOf(ResolvedQuota).hashCode = function () {
-  var result = getBooleanHashCode(this.x1z_1);
-  result = imul(result, 31) + this.y1z_1 | 0;
-  result = imul(result, 31) + (this.z1z_1 == null ? 0 : this.z1z_1) | 0;
-  result = imul(result, 31) + (this.a20_1 == null ? 0 : this.a20_1) | 0;
-  result = imul(result, 31) + (this.b20_1 == null ? 0 : this.b20_1) | 0;
-  result = imul(result, 31) + (this.c20_1 == null ? 0 : this.c20_1) | 0;
-  result = imul(result, 31) + (this.d20_1 == null ? 0 : this.d20_1) | 0;
-  result = imul(result, 31) + (this.e20_1 == null ? 0 : this.e20_1) | 0;
-  result = imul(result, 31) + (this.f20_1 == null ? 0 : this.f20_1) | 0;
-  result = imul(result, 31) + (this.g20_1 == null ? 0 : this.g20_1) | 0;
+  var result = getBooleanHashCode(this.g20_1);
+  result = imul(result, 31) + this.h20_1 | 0;
+  result = imul(result, 31) + (this.i20_1 == null ? 0 : this.i20_1) | 0;
+  result = imul(result, 31) + (this.j20_1 == null ? 0 : this.j20_1) | 0;
+  result = imul(result, 31) + (this.k20_1 == null ? 0 : this.k20_1) | 0;
+  result = imul(result, 31) + (this.l20_1 == null ? 0 : this.l20_1) | 0;
+  result = imul(result, 31) + (this.m20_1 == null ? 0 : this.m20_1) | 0;
+  result = imul(result, 31) + (this.n20_1 == null ? 0 : this.n20_1) | 0;
+  result = imul(result, 31) + (this.o20_1 == null ? 0 : this.o20_1) | 0;
+  result = imul(result, 31) + (this.p20_1 == null ? 0 : this.p20_1) | 0;
   return result;
 };
 protoOf(ResolvedQuota).equals = function (other) {
@@ -7964,25 +8211,25 @@ protoOf(ResolvedQuota).equals = function (other) {
     return true;
   if (!(other instanceof ResolvedQuota))
     return false;
-  if (!(this.x1z_1 === other.x1z_1))
+  if (!(this.g20_1 === other.g20_1))
     return false;
-  if (!(this.y1z_1 === other.y1z_1))
+  if (!(this.h20_1 === other.h20_1))
     return false;
-  if (!(this.z1z_1 == other.z1z_1))
+  if (!(this.i20_1 == other.i20_1))
     return false;
-  if (!(this.a20_1 == other.a20_1))
+  if (!(this.j20_1 == other.j20_1))
     return false;
-  if (!(this.b20_1 == other.b20_1))
+  if (!(this.k20_1 == other.k20_1))
     return false;
-  if (!(this.c20_1 == other.c20_1))
+  if (!(this.l20_1 == other.l20_1))
     return false;
-  if (!(this.d20_1 == other.d20_1))
+  if (!(this.m20_1 == other.m20_1))
     return false;
-  if (!(this.e20_1 == other.e20_1))
+  if (!(this.n20_1 == other.n20_1))
     return false;
-  if (!(this.f20_1 == other.f20_1))
+  if (!(this.o20_1 == other.o20_1))
     return false;
-  if (!(this.g20_1 == other.g20_1))
+  if (!(this.p20_1 == other.p20_1))
     return false;
   return true;
 };
@@ -7994,30 +8241,30 @@ function resolveQuota(quota, year, contract, todayYear, todayMonth, monthContrac
     return new ResolvedQuota(false, 0, quota.t1v_1, null, quota.u1v_1, null, quota.w1v_1, null, quota.v1v_1, quota.x1v_1);
   var count = accruedMonths(year, todayYear, todayMonth);
   var a = accrue(year, count, contract, monthContracts, carry(quota));
-  return new ResolvedQuota(true, count, a.h20_1, a.h20_1, a.i20_1, a.i20_1, a.j20_1, a.j20_1, quota.v1v_1, 600);
+  return new ResolvedQuota(true, count, a.q20_1, a.q20_1, a.r20_1, a.r20_1, a.s20_1, a.s20_1, quota.v1v_1, 600);
 }
 function BalanceNumber(label, key, tenths, matured, used, left, total, yearUsed) {
-  this.k20_1 = label;
-  this.l20_1 = key;
-  this.m20_1 = tenths;
-  this.n20_1 = matured;
-  this.o20_1 = used;
-  this.p20_1 = left;
-  this.q20_1 = total;
-  this.r20_1 = yearUsed;
+  this.t20_1 = label;
+  this.u20_1 = key;
+  this.v20_1 = tenths;
+  this.w20_1 = matured;
+  this.x20_1 = used;
+  this.y20_1 = left;
+  this.z20_1 = total;
+  this.a21_1 = yearUsed;
 }
 protoOf(BalanceNumber).toString = function () {
-  return 'BalanceNumber(label=' + this.k20_1 + ', key=' + this.l20_1.toString() + ', tenths=' + this.m20_1 + ', matured=' + this.n20_1 + ', used=' + this.o20_1 + ', left=' + this.p20_1 + ', total=' + this.q20_1 + ', yearUsed=' + this.r20_1 + ')';
+  return 'BalanceNumber(label=' + this.t20_1 + ', key=' + this.u20_1.toString() + ', tenths=' + this.v20_1 + ', matured=' + this.w20_1 + ', used=' + this.x20_1 + ', left=' + this.y20_1 + ', total=' + this.z20_1 + ', yearUsed=' + this.a21_1 + ')';
 };
 protoOf(BalanceNumber).hashCode = function () {
-  var result = getStringHashCode(this.k20_1);
-  result = imul(result, 31) + this.l20_1.hashCode() | 0;
-  result = imul(result, 31) + getBooleanHashCode(this.m20_1) | 0;
-  result = imul(result, 31) + (this.n20_1 == null ? 0 : this.n20_1) | 0;
-  result = imul(result, 31) + this.o20_1 | 0;
-  result = imul(result, 31) + (this.p20_1 == null ? 0 : this.p20_1) | 0;
-  result = imul(result, 31) + (this.q20_1 == null ? 0 : this.q20_1) | 0;
-  result = imul(result, 31) + this.r20_1 | 0;
+  var result = getStringHashCode(this.t20_1);
+  result = imul(result, 31) + this.u20_1.hashCode() | 0;
+  result = imul(result, 31) + getBooleanHashCode(this.v20_1) | 0;
+  result = imul(result, 31) + (this.w20_1 == null ? 0 : this.w20_1) | 0;
+  result = imul(result, 31) + this.x20_1 | 0;
+  result = imul(result, 31) + (this.y20_1 == null ? 0 : this.y20_1) | 0;
+  result = imul(result, 31) + (this.z20_1 == null ? 0 : this.z20_1) | 0;
+  result = imul(result, 31) + this.a21_1 | 0;
   return result;
 };
 protoOf(BalanceNumber).equals = function (other) {
@@ -8025,21 +8272,21 @@ protoOf(BalanceNumber).equals = function (other) {
     return true;
   if (!(other instanceof BalanceNumber))
     return false;
-  if (!(this.k20_1 === other.k20_1))
+  if (!(this.t20_1 === other.t20_1))
     return false;
-  if (!this.l20_1.equals(other.l20_1))
+  if (!this.u20_1.equals(other.u20_1))
     return false;
-  if (!(this.m20_1 === other.m20_1))
+  if (!(this.v20_1 === other.v20_1))
     return false;
-  if (!(this.n20_1 == other.n20_1))
+  if (!(this.w20_1 == other.w20_1))
     return false;
-  if (!(this.o20_1 === other.o20_1))
+  if (!(this.x20_1 === other.x20_1))
     return false;
-  if (!(this.p20_1 == other.p20_1))
+  if (!(this.y20_1 == other.y20_1))
     return false;
-  if (!(this.q20_1 == other.q20_1))
+  if (!(this.z20_1 == other.z20_1))
     return false;
-  if (!(this.r20_1 === other.r20_1))
+  if (!(this.a21_1 === other.a21_1))
     return false;
   return true;
 };
@@ -8051,7 +8298,7 @@ function monthBalanceNumbers(year, monthIndex, usedLedger, yearLedger, contract,
   var whole = auto ? annualAccrual(year, contract, monthContracts) : null;
   var carry_0 = carry(quota);
   var tmp = BalanceKey_FERIE_getInstance();
-  var tmp1_elvis_lhs = matured == null ? null : matured.h20_1;
+  var tmp1_elvis_lhs = matured == null ? null : matured.q20_1;
   var tmp_0;
   if (tmp1_elvis_lhs == null) {
     // Inline function 'kotlin.takeIf' call
@@ -8072,12 +8319,12 @@ function monthBalanceNumbers(year, monthIndex, usedLedger, yearLedger, contract,
     tmp_3 = null;
   } else {
     // Inline function 'kotlin.let' call
-    tmp_3 = whole.h20_1 + carry_0.h20_1 | 0;
+    tmp_3 = whole.q20_1 + carry_0.q20_1 | 0;
   }
   var tmp3_elvis_lhs = tmp_3;
   var tmp_4 = monthBalanceNumbers$row('Ferie', tmp, true, tmp_2, tmp3_elvis_lhs == null ? quota.t1v_1 : tmp3_elvis_lhs, usedLedger.r1y_1, yearLedger.r1y_1);
   var tmp_5 = BalanceKey_PERMESSO_getInstance();
-  var tmp5_elvis_lhs = matured == null ? null : matured.i20_1;
+  var tmp5_elvis_lhs = matured == null ? null : matured.r20_1;
   var tmp_6;
   if (tmp5_elvis_lhs == null) {
     // Inline function 'kotlin.takeIf' call
@@ -8098,12 +8345,12 @@ function monthBalanceNumbers(year, monthIndex, usedLedger, yearLedger, contract,
     tmp_9 = null;
   } else {
     // Inline function 'kotlin.let' call
-    tmp_9 = whole.i20_1 + carry_0.i20_1 | 0;
+    tmp_9 = whole.r20_1 + carry_0.r20_1 | 0;
   }
   var tmp7_elvis_lhs = tmp_9;
   var tmp_10 = monthBalanceNumbers$row('Permesso', tmp_5, false, tmp_8, tmp7_elvis_lhs == null ? quota.u1v_1 : tmp7_elvis_lhs, usedLedger.z1x_1 + usedLedger.a1y_1 | 0, yearLedger.z1x_1 + yearLedger.a1y_1 | 0);
   var tmp_11 = BalanceKey_EX_FESTIVITA_getInstance();
-  var tmp9_elvis_lhs = matured == null ? null : matured.j20_1;
+  var tmp9_elvis_lhs = matured == null ? null : matured.s20_1;
   var tmp_12;
   if (tmp9_elvis_lhs == null) {
     // Inline function 'kotlin.takeIf' call
@@ -8124,7 +8371,7 @@ function monthBalanceNumbers(year, monthIndex, usedLedger, yearLedger, contract,
     tmp_15 = null;
   } else {
     // Inline function 'kotlin.let' call
-    tmp_15 = whole.j20_1 + carry_0.j20_1 | 0;
+    tmp_15 = whole.s20_1 + carry_0.s20_1 | 0;
   }
   var tmp11_elvis_lhs = tmp_15;
   return listOf([tmp_4, tmp_10, monthBalanceNumbers$row('Ex fest.', tmp_11, false, tmp_14, tmp11_elvis_lhs == null ? quota.w1v_1 : tmp11_elvis_lhs, usedLedger.d1y_1, yearLedger.d1y_1), monthBalanceNumbers$row('Sindacale', BalanceKey_ASSEMBLEA_getInstance(), false, auto ? 600 : quota.x1v_1, auto ? 600 : quota.x1v_1, usedLedger.b1y_1, yearLedger.b1y_1), monthBalanceNumbers$row('Banca ore', BalanceKey_BANCA_ORE_getInstance(), false, quota.v1v_1, quota.v1v_1, usedLedger.c1y_1, yearLedger.c1y_1)]);
@@ -8139,17 +8386,17 @@ function accruedMonths(year, todayYear, todayMonth) {
   return year > todayYear ? 0 : year < todayYear ? 12 : todayMonth;
 }
 function Accrual(ferieTenths, permessoMinutes, exFestivitaMinutes) {
-  this.h20_1 = ferieTenths;
-  this.i20_1 = permessoMinutes;
-  this.j20_1 = exFestivitaMinutes;
+  this.q20_1 = ferieTenths;
+  this.r20_1 = permessoMinutes;
+  this.s20_1 = exFestivitaMinutes;
 }
 protoOf(Accrual).toString = function () {
-  return 'Accrual(ferieTenths=' + this.h20_1 + ', permessoMinutes=' + this.i20_1 + ', exFestivitaMinutes=' + this.j20_1 + ')';
+  return 'Accrual(ferieTenths=' + this.q20_1 + ', permessoMinutes=' + this.r20_1 + ', exFestivitaMinutes=' + this.s20_1 + ')';
 };
 protoOf(Accrual).hashCode = function () {
-  var result = this.h20_1;
-  result = imul(result, 31) + this.i20_1 | 0;
-  result = imul(result, 31) + this.j20_1 | 0;
+  var result = this.q20_1;
+  result = imul(result, 31) + this.r20_1 | 0;
+  result = imul(result, 31) + this.s20_1 | 0;
   return result;
 };
 protoOf(Accrual).equals = function (other) {
@@ -8157,28 +8404,28 @@ protoOf(Accrual).equals = function (other) {
     return true;
   if (!(other instanceof Accrual))
     return false;
-  if (!(this.h20_1 === other.h20_1))
+  if (!(this.q20_1 === other.q20_1))
     return false;
-  if (!(this.i20_1 === other.i20_1))
+  if (!(this.r20_1 === other.r20_1))
     return false;
-  if (!(this.j20_1 === other.j20_1))
+  if (!(this.s20_1 === other.s20_1))
     return false;
   return true;
 };
 function accrue(year, count, contract, monthContracts, start) {
   _init_properties_Monte_kt__a96rnv();
-  var f = start.h20_1;
-  var p = start.i20_1;
-  var e = start.j20_1;
+  var f = start.q20_1;
+  var p = start.r20_1;
+  var e = start.s20_1;
   var inductionVariable = 0;
   if (inductionVariable < count)
     do {
       var index = inductionVariable;
       inductionVariable = inductionVariable + 1 | 0;
       var rate = monthlyAccrual(contractForMonth(contract, monthKey(year, index), monthContracts));
-      f = f + rate.h20_1 | 0;
-      p = p + rate.i20_1 | 0;
-      e = e + rate.j20_1 | 0;
+      f = f + rate.q20_1 | 0;
+      p = p + rate.r20_1 | 0;
+      e = e + rate.s20_1 | 0;
     }
      while (inductionVariable < count);
   return new Accrual(f, p, e);
@@ -8213,25 +8460,25 @@ function BalanceRow(label, matured, used, left, total, later, bar) {
   total = total === VOID ? null : total;
   later = later === VOID ? null : later;
   bar = bar === VOID ? null : bar;
-  this.s20_1 = label;
-  this.t20_1 = matured;
-  this.u20_1 = used;
-  this.v20_1 = left;
-  this.w20_1 = total;
-  this.x20_1 = later;
-  this.y20_1 = bar;
+  this.b21_1 = label;
+  this.c21_1 = matured;
+  this.d21_1 = used;
+  this.e21_1 = left;
+  this.f21_1 = total;
+  this.g21_1 = later;
+  this.h21_1 = bar;
 }
 protoOf(BalanceRow).toString = function () {
-  return 'BalanceRow(label=' + this.s20_1 + ', matured=' + this.t20_1 + ', used=' + this.u20_1 + ', left=' + this.v20_1 + ', total=' + this.w20_1 + ', later=' + this.x20_1 + ', bar=' + toString_2(this.y20_1) + ')';
+  return 'BalanceRow(label=' + this.b21_1 + ', matured=' + this.c21_1 + ', used=' + this.d21_1 + ', left=' + this.e21_1 + ', total=' + this.f21_1 + ', later=' + this.g21_1 + ', bar=' + toString_2(this.h21_1) + ')';
 };
 protoOf(BalanceRow).hashCode = function () {
-  var result = getStringHashCode(this.s20_1);
-  result = imul(result, 31) + getStringHashCode(this.t20_1) | 0;
-  result = imul(result, 31) + getStringHashCode(this.u20_1) | 0;
-  result = imul(result, 31) + getStringHashCode(this.v20_1) | 0;
-  result = imul(result, 31) + (this.w20_1 == null ? 0 : getStringHashCode(this.w20_1)) | 0;
-  result = imul(result, 31) + (this.x20_1 == null ? 0 : getStringHashCode(this.x20_1)) | 0;
-  result = imul(result, 31) + (this.y20_1 == null ? 0 : this.y20_1.hashCode()) | 0;
+  var result = getStringHashCode(this.b21_1);
+  result = imul(result, 31) + getStringHashCode(this.c21_1) | 0;
+  result = imul(result, 31) + getStringHashCode(this.d21_1) | 0;
+  result = imul(result, 31) + getStringHashCode(this.e21_1) | 0;
+  result = imul(result, 31) + (this.f21_1 == null ? 0 : getStringHashCode(this.f21_1)) | 0;
+  result = imul(result, 31) + (this.g21_1 == null ? 0 : getStringHashCode(this.g21_1)) | 0;
+  result = imul(result, 31) + (this.h21_1 == null ? 0 : this.h21_1.hashCode()) | 0;
   return result;
 };
 protoOf(BalanceRow).equals = function (other) {
@@ -8239,34 +8486,34 @@ protoOf(BalanceRow).equals = function (other) {
     return true;
   if (!(other instanceof BalanceRow))
     return false;
-  if (!(this.s20_1 === other.s20_1))
+  if (!(this.b21_1 === other.b21_1))
     return false;
-  if (!(this.t20_1 === other.t20_1))
+  if (!(this.c21_1 === other.c21_1))
     return false;
-  if (!(this.u20_1 === other.u20_1))
+  if (!(this.d21_1 === other.d21_1))
     return false;
-  if (!(this.v20_1 === other.v20_1))
+  if (!(this.e21_1 === other.e21_1))
     return false;
-  if (!(this.w20_1 == other.w20_1))
+  if (!(this.f21_1 == other.f21_1))
     return false;
-  if (!(this.x20_1 == other.x20_1))
+  if (!(this.g21_1 == other.g21_1))
     return false;
-  if (!equals(this.y20_1, other.y20_1))
+  if (!equals(this.h21_1, other.h21_1))
     return false;
   return true;
 };
 function Bar(used, later, left) {
-  this.z20_1 = used;
-  this.a21_1 = later;
-  this.b21_1 = left;
+  this.i21_1 = used;
+  this.j21_1 = later;
+  this.k21_1 = left;
 }
 protoOf(Bar).toString = function () {
-  return 'Bar(used=' + this.z20_1 + ', later=' + this.a21_1 + ', left=' + this.b21_1 + ')';
+  return 'Bar(used=' + this.i21_1 + ', later=' + this.j21_1 + ', left=' + this.k21_1 + ')';
 };
 protoOf(Bar).hashCode = function () {
-  var result = getNumberHashCode(this.z20_1);
-  result = imul(result, 31) + getNumberHashCode(this.a21_1) | 0;
-  result = imul(result, 31) + getNumberHashCode(this.b21_1) | 0;
+  var result = getNumberHashCode(this.i21_1);
+  result = imul(result, 31) + getNumberHashCode(this.j21_1) | 0;
+  result = imul(result, 31) + getNumberHashCode(this.k21_1) | 0;
   return result;
 };
 protoOf(Bar).equals = function (other) {
@@ -8274,11 +8521,11 @@ protoOf(Bar).equals = function (other) {
     return true;
   if (!(other instanceof Bar))
     return false;
-  if (!equals(this.z20_1, other.z20_1))
+  if (!equals(this.i21_1, other.i21_1))
     return false;
-  if (!equals(this.a21_1, other.a21_1))
+  if (!equals(this.j21_1, other.j21_1))
     return false;
-  if (!equals(this.b21_1, other.b21_1))
+  if (!equals(this.k21_1, other.k21_1))
     return false;
   return true;
 };
@@ -8294,9 +8541,9 @@ function monthBalanceRows(year, monthIndex, usedLedger, yearLedger, contract, qu
     var item = _iterator__ex2g4s.k();
     var show = monthBalanceRows$lambda(item);
     // Inline function 'kotlin.math.max' call
-    var b = item.r20_1 - item.o20_1 | 0;
+    var b = item.a21_1 - item.x20_1 | 0;
     var later = Math.max(0, b);
-    var tmp0_safe_receiver = item.n20_1;
+    var tmp0_safe_receiver = item.w20_1;
     var tmp;
     if (tmp0_safe_receiver == null) {
       tmp = null;
@@ -8306,8 +8553,8 @@ function monthBalanceRows(year, monthIndex, usedLedger, yearLedger, contract, qu
     }
     var tmp1_elvis_lhs = tmp;
     var tmp_0 = tmp1_elvis_lhs == null ? 'Vuoto' : tmp1_elvis_lhs;
-    var tmp_1 = show(item.o20_1);
-    var tmp2_safe_receiver = item.p20_1;
+    var tmp_1 = show(item.x20_1);
+    var tmp2_safe_receiver = item.y20_1;
     var tmp_2;
     if (tmp2_safe_receiver == null) {
       tmp_2 = null;
@@ -8317,7 +8564,7 @@ function monthBalanceRows(year, monthIndex, usedLedger, yearLedger, contract, qu
     }
     var tmp3_elvis_lhs = tmp_2;
     var tmp_3 = tmp3_elvis_lhs == null ? 'Vuoto' : tmp3_elvis_lhs;
-    var tmp4_safe_receiver = item.q20_1;
+    var tmp4_safe_receiver = item.z20_1;
     var tmp_4;
     if (tmp4_safe_receiver == null) {
       tmp_4 = null;
@@ -8326,7 +8573,7 @@ function monthBalanceRows(year, monthIndex, usedLedger, yearLedger, contract, qu
       tmp_4 = show(tmp4_safe_receiver);
     }
     var tmp5_elvis_lhs = tmp_4;
-    var tmp$ret$2 = new BalanceRow(item.k20_1, tmp_0, tmp_1, tmp_3, tmp5_elvis_lhs == null ? 'Vuoto' : tmp5_elvis_lhs, show(later), balanceBar(item.q20_1, item.o20_1, later));
+    var tmp$ret$2 = new BalanceRow(item.t20_1, tmp_0, tmp_1, tmp_3, tmp5_elvis_lhs == null ? 'Vuoto' : tmp5_elvis_lhs, show(later), balanceBar(item.z20_1, item.x20_1, later));
     destination.h(tmp$ret$2);
   }
   return destination;
@@ -8359,7 +8606,7 @@ function monthBalanceNumbers$row(label, key, tenths, maturedValue, monte, used, 
 }
 function monthBalanceRows$lambda($item) {
   return function (v) {
-    return $item.m20_1 ? formatTenths_0(v) : formatDuration_0(v);
+    return $item.v20_1 ? formatTenths_0(v) : formatDuration_0(v);
   };
 }
 function BalanceKey_FERIE_getInstance() {
@@ -8418,15 +8665,15 @@ function get_BAND_WORDS() {
 }
 var BAND_WORDS;
 function Greeting(hello, lines) {
-  this.c21_1 = hello;
-  this.d21_1 = lines;
+  this.l21_1 = hello;
+  this.m21_1 = lines;
 }
 protoOf(Greeting).toString = function () {
-  return 'Greeting(hello=' + this.c21_1 + ', lines=' + toString_1(this.d21_1) + ')';
+  return 'Greeting(hello=' + this.l21_1 + ', lines=' + toString_1(this.m21_1) + ')';
 };
 protoOf(Greeting).hashCode = function () {
-  var result = getStringHashCode(this.c21_1);
-  result = imul(result, 31) + hashCode(this.d21_1) | 0;
+  var result = getStringHashCode(this.l21_1);
+  result = imul(result, 31) + hashCode(this.m21_1) | 0;
   return result;
 };
 protoOf(Greeting).equals = function (other) {
@@ -8434,22 +8681,22 @@ protoOf(Greeting).equals = function (other) {
     return true;
   if (!(other instanceof Greeting))
     return false;
-  if (!(this.c21_1 === other.c21_1))
+  if (!(this.l21_1 === other.l21_1))
     return false;
-  if (!equals(this.d21_1, other.d21_1))
+  if (!equals(this.m21_1, other.m21_1))
     return false;
   return true;
 };
 function GreetingLine(icon, text) {
-  this.e21_1 = icon;
-  this.f21_1 = text;
+  this.n21_1 = icon;
+  this.o21_1 = text;
 }
 protoOf(GreetingLine).toString = function () {
-  return 'GreetingLine(icon=' + this.e21_1 + ', text=' + this.f21_1 + ')';
+  return 'GreetingLine(icon=' + this.n21_1 + ', text=' + this.o21_1 + ')';
 };
 protoOf(GreetingLine).hashCode = function () {
-  var result = getStringHashCode(this.e21_1);
-  result = imul(result, 31) + getStringHashCode(this.f21_1) | 0;
+  var result = getStringHashCode(this.n21_1);
+  result = imul(result, 31) + getStringHashCode(this.o21_1) | 0;
   return result;
 };
 protoOf(GreetingLine).equals = function (other) {
@@ -8457,22 +8704,22 @@ protoOf(GreetingLine).equals = function (other) {
     return true;
   if (!(other instanceof GreetingLine))
     return false;
-  if (!(this.e21_1 === other.e21_1))
+  if (!(this.n21_1 === other.n21_1))
     return false;
-  if (!(this.f21_1 === other.f21_1))
+  if (!(this.o21_1 === other.o21_1))
     return false;
   return true;
 };
 function CountLines(warnings, facts) {
-  this.g21_1 = warnings;
-  this.h21_1 = facts;
+  this.p21_1 = warnings;
+  this.q21_1 = facts;
 }
 protoOf(CountLines).toString = function () {
-  return 'CountLines(warnings=' + toString_1(this.g21_1) + ', facts=' + toString_1(this.h21_1) + ')';
+  return 'CountLines(warnings=' + toString_1(this.p21_1) + ', facts=' + toString_1(this.q21_1) + ')';
 };
 protoOf(CountLines).hashCode = function () {
-  var result = hashCode(this.g21_1);
-  result = imul(result, 31) + hashCode(this.h21_1) | 0;
+  var result = hashCode(this.p21_1);
+  result = imul(result, 31) + hashCode(this.q21_1) | 0;
   return result;
 };
 protoOf(CountLines).equals = function (other) {
@@ -8480,9 +8727,9 @@ protoOf(CountLines).equals = function (other) {
     return true;
   if (!(other instanceof CountLines))
     return false;
-  if (!equals(this.g21_1, other.g21_1))
+  if (!equals(this.p21_1, other.p21_1))
     return false;
-  if (!equals(this.h21_1, other.h21_1))
+  if (!equals(this.q21_1, other.q21_1))
     return false;
   return true;
 };
@@ -8492,45 +8739,45 @@ function countLines(counts, today) {
   var warnings = ArrayList_init_$Create$();
   // Inline function 'kotlin.collections.mutableListOf' call
   var facts = ArrayList_init_$Create$();
-  var _iterator__ex2g4s = counts.i21_1.i();
+  var _iterator__ex2g4s = counts.r21_1.i();
   while (_iterator__ex2g4s.j()) {
     var child = _iterator__ex2g4s.k();
-    if (child.s21_1 > 0 && child.o21_1 === 0) {
+    if (child.b22_1 > 0 && child.x21_1 === 0) {
       // Inline function 'kotlin.collections.plusAssign' call
-      var element = new GreetingLine('\uD83D\uDC76', 'Hai usato tutti i giorni di congedo' + countLines$of(child.n21_1));
+      var element = new GreetingLine('\uD83D\uDC76', 'Hai usato tutti i giorni di congedo' + countLines$of(child.w21_1));
       warnings.h(element);
-    } else if (child.s21_1 > 0 && child.o21_1 <= 15) {
+    } else if (child.b22_1 > 0 && child.x21_1 <= 15) {
       // Inline function 'kotlin.collections.plusAssign' call
-      var element_0 = new GreetingLine('\uD83D\uDC76', 'Ti restano solo ' + countLines$days(child.o21_1) + ' di congedo' + countLines$of(child.n21_1));
+      var element_0 = new GreetingLine('\uD83D\uDC76', 'Ti restano solo ' + countLines$days(child.x21_1) + ' di congedo' + countLines$of(child.w21_1));
       warnings.h(element_0);
-    } else if (child.s21_1 > 0 && child.p21_1 > 0 && child.p21_1 <= 15) {
+    } else if (child.b22_1 > 0 && child.y21_1 > 0 && child.y21_1 <= 15) {
       // Inline function 'kotlin.collections.plusAssign' call
-      var element_1 = new GreetingLine('\uD83D\uDC76', 'Ancora ' + countLines$days(child.p21_1) + ' di congedo pagati' + countLines$of(child.n21_1));
+      var element_1 = new GreetingLine('\uD83D\uDC76', 'Ancora ' + countLines$days(child.y21_1) + ' di congedo pagati' + countLines$of(child.w21_1));
       warnings.h(element_1);
     }
-    if (child.q21_1 > 0 && compareTo(child.r21_1, today) >= 0 && daysBetween(today, child.r21_1) <= 60) {
+    if (child.z21_1 > 0 && compareTo(child.a22_1, today) >= 0 && daysBetween(today, child.a22_1) <= 60) {
       // Inline function 'kotlin.collections.plusAssign' call
-      var element_2 = new GreetingLine('\u23F3', "I giorni all'80%" + countLines$of(child.n21_1) + ' (' + child.q21_1 + ') valgono fino al ' + countLines$dateWords(child.r21_1));
+      var element_2 = new GreetingLine('\u23F3', "I giorni all'80%" + countLines$of(child.w21_1) + ' (' + child.z21_1 + ') valgono fino al ' + countLines$dateWords(child.a22_1));
       warnings.h(element_2);
     }
-    if (child.o21_1 > 0) {
+    if (child.x21_1 > 0) {
       // Inline function 'kotlin.collections.plusAssign' call
-      var element_3 = new GreetingLine('\uD83D\uDC76', 'Congedo parentale' + countLines$of(child.n21_1) + ': ti restano ' + countLines$days(child.o21_1));
+      var element_3 = new GreetingLine('\uD83D\uDC76', 'Congedo parentale' + countLines$of(child.w21_1) + ': ti restano ' + countLines$days(child.x21_1));
       facts.h(element_3);
     }
-    if (child.s21_1 > 0) {
+    if (child.b22_1 > 0) {
       // Inline function 'kotlin.collections.plusAssign' call
-      var element_4 = new GreetingLine('\uD83C\uDF7C', 'Hai preso ' + countLines$days(child.s21_1) + ' di congedo parentale' + countLines$of(child.n21_1));
+      var element_4 = new GreetingLine('\uD83C\uDF7C', 'Hai preso ' + countLines$days(child.b22_1) + ' di congedo parentale' + countLines$of(child.w21_1));
       facts.h(element_4);
     }
   }
-  var _iterator__ex2g4s_0 = counts.j21_1.i();
+  var _iterator__ex2g4s_0 = counts.s21_1.i();
   $l$loop: while (_iterator__ex2g4s_0.j()) {
     var request = _iterator__ex2g4s_0.k();
-    if (request.u21_1 <= 0 || compareTo(request.v21_1, today) < 0)
+    if (request.d22_1 <= 0 || compareTo(request.e22_1, today) < 0)
       continue $l$loop;
-    var line = new GreetingLine('\u23F3', 'Ti restano ' + spoken(request.u21_1) + ' di congedo a ore' + countLines$of(request.t21_1) + ' entro il ' + countLines$dateWords(request.v21_1));
-    if (daysBetween(today, request.v21_1) <= 7) {
+    var line = new GreetingLine('\u23F3', 'Ti restano ' + spoken(request.d22_1) + ' di congedo a ore' + countLines$of(request.c22_1) + ' entro il ' + countLines$dateWords(request.e22_1));
+    if (daysBetween(today, request.e22_1) <= 7) {
       // Inline function 'kotlin.collections.plusAssign' call
       warnings.h(line);
     } else {
@@ -8538,35 +8785,35 @@ function countLines(counts, today) {
       facts.h(line);
     }
   }
-  var _iterator__ex2g4s_1 = counts.k21_1.i();
+  var _iterator__ex2g4s_1 = counts.t21_1.i();
   while (_iterator__ex2g4s_1.j()) {
     var child_0 = _iterator__ex2g4s_1.k();
     var tmp;
     // Inline function 'kotlin.text.isNotEmpty' call
-    var this_0 = child_0.w21_1;
+    var this_0 = child_0.f22_1;
     if (charSequenceLength(this_0) > 0) {
-      tmp = ' di ' + child_0.w21_1;
+      tmp = ' di ' + child_0.f22_1;
     } else {
       tmp = ' del figlio';
     }
     var who = tmp;
-    if (child_0.z21_1 > 0) {
+    if (child_0.i22_1 > 0) {
       // Inline function 'kotlin.collections.plusAssign' call
-      var element_5 = new GreetingLine('\uD83E\uDDF8', 'Malattia' + who + ': ' + countLines$days(child_0.z21_1) + " oltre il limite dell'anno");
+      var element_5 = new GreetingLine('\uD83E\uDDF8', 'Malattia' + who + ': ' + countLines$days(child_0.i22_1) + " oltre il limite dell'anno");
       warnings.h(element_5);
-    } else if (!(child_0.y21_1 == null) && child_0.x21_1 > 0 && (child_0.y21_1 - child_0.x21_1 | 0) <= 2) {
-      var rest = child_0.y21_1 - child_0.x21_1 | 0;
+    } else if (!(child_0.h22_1 == null) && child_0.g22_1 > 0 && (child_0.h22_1 - child_0.g22_1 | 0) <= 2) {
+      var rest = child_0.h22_1 - child_0.g22_1 | 0;
       // Inline function 'kotlin.collections.plusAssign' call
-      var element_6 = new GreetingLine('\uD83E\uDDF8', 'Malattia' + who + ': ' + (rest === 1 ? 'ne resta 1' : 'ne restano ' + rest) + ' su ' + child_0.y21_1 + " quest'anno");
+      var element_6 = new GreetingLine('\uD83E\uDDF8', 'Malattia' + who + ': ' + (rest === 1 ? 'ne resta 1' : 'ne restano ' + rest) + ' su ' + child_0.h22_1 + " quest'anno");
       warnings.h(element_6);
     }
-    if (child_0.x21_1 > 0) {
+    if (child_0.g22_1 > 0) {
       // Inline function 'kotlin.collections.plusAssign' call
-      var element_7 = new GreetingLine('\uD83E\uDDF8', child_0.y21_1 == null ? "Quest'anno " + countLines$days(child_0.x21_1) + ' di malattia' + who : 'Malattia' + who + ': ' + child_0.x21_1 + ' di ' + child_0.y21_1 + " giorni quest'anno");
+      var element_7 = new GreetingLine('\uD83E\uDDF8', child_0.h22_1 == null ? "Quest'anno " + countLines$days(child_0.g22_1) + ' di malattia' + who : 'Malattia' + who + ': ' + child_0.g22_1 + ' di ' + child_0.h22_1 + " giorni quest'anno");
       facts.h(element_7);
     }
   }
-  var comporto = counts.l21_1;
+  var comporto = counts.u21_1;
   if (comporto > 180) {
     // Inline function 'kotlin.collections.plusAssign' call
     var element_8 = new GreetingLine('\uD83E\uDE7A', 'Comporto: ' + countLines$days(comporto) + ', oltre i 180 al 100%');
@@ -8580,13 +8827,13 @@ function countLines(counts, today) {
     var element_10 = new GreetingLine('\uD83E\uDE7A', 'Comporto: ' + countLines$days(comporto) + ' di malattia in 36 mesi');
     facts.h(element_10);
   }
-  var _iterator__ex2g4s_2 = counts.m21_1.i();
+  var _iterator__ex2g4s_2 = counts.v21_1.i();
   $l$loop_0: while (_iterator__ex2g4s_2.j()) {
     var item = _iterator__ex2g4s_2.k();
-    var left = item.b22_1;
+    var left = item.k22_1;
     if (left == null || left <= 0)
       continue $l$loop_0;
-    switch (item.a22_1) {
+    switch (item.j22_1) {
       case 'ferie':
         var tenths = jsRound(left);
         var tmp_0;
@@ -8633,21 +8880,21 @@ function GreetingCounts(leave, hours, sick, comporto, balance) {
   sick = sick === VOID ? emptyList() : sick;
   comporto = comporto === VOID ? 0 : comporto;
   balance = balance === VOID ? emptyList() : balance;
-  this.i21_1 = leave;
-  this.j21_1 = hours;
-  this.k21_1 = sick;
-  this.l21_1 = comporto;
-  this.m21_1 = balance;
+  this.r21_1 = leave;
+  this.s21_1 = hours;
+  this.t21_1 = sick;
+  this.u21_1 = comporto;
+  this.v21_1 = balance;
 }
 protoOf(GreetingCounts).toString = function () {
-  return 'GreetingCounts(leave=' + toString_1(this.i21_1) + ', hours=' + toString_1(this.j21_1) + ', sick=' + toString_1(this.k21_1) + ', comporto=' + this.l21_1 + ', balance=' + toString_1(this.m21_1) + ')';
+  return 'GreetingCounts(leave=' + toString_1(this.r21_1) + ', hours=' + toString_1(this.s21_1) + ', sick=' + toString_1(this.t21_1) + ', comporto=' + this.u21_1 + ', balance=' + toString_1(this.v21_1) + ')';
 };
 protoOf(GreetingCounts).hashCode = function () {
-  var result = hashCode(this.i21_1);
-  result = imul(result, 31) + hashCode(this.j21_1) | 0;
-  result = imul(result, 31) + hashCode(this.k21_1) | 0;
-  result = imul(result, 31) + this.l21_1 | 0;
-  result = imul(result, 31) + hashCode(this.m21_1) | 0;
+  var result = hashCode(this.r21_1);
+  result = imul(result, 31) + hashCode(this.s21_1) | 0;
+  result = imul(result, 31) + hashCode(this.t21_1) | 0;
+  result = imul(result, 31) + this.u21_1 | 0;
+  result = imul(result, 31) + hashCode(this.v21_1) | 0;
   return result;
 };
 protoOf(GreetingCounts).equals = function (other) {
@@ -8655,36 +8902,36 @@ protoOf(GreetingCounts).equals = function (other) {
     return true;
   if (!(other instanceof GreetingCounts))
     return false;
-  if (!equals(this.i21_1, other.i21_1))
+  if (!equals(this.r21_1, other.r21_1))
     return false;
-  if (!equals(this.j21_1, other.j21_1))
+  if (!equals(this.s21_1, other.s21_1))
     return false;
-  if (!equals(this.k21_1, other.k21_1))
+  if (!equals(this.t21_1, other.t21_1))
     return false;
-  if (!(this.l21_1 === other.l21_1))
+  if (!(this.u21_1 === other.u21_1))
     return false;
-  if (!equals(this.m21_1, other.m21_1))
+  if (!equals(this.v21_1, other.v21_1))
     return false;
   return true;
 };
 function LeaveCount(name, left, leftPaid, left80, until80, taken) {
-  this.n21_1 = name;
-  this.o21_1 = left;
-  this.p21_1 = leftPaid;
-  this.q21_1 = left80;
-  this.r21_1 = until80;
-  this.s21_1 = taken;
+  this.w21_1 = name;
+  this.x21_1 = left;
+  this.y21_1 = leftPaid;
+  this.z21_1 = left80;
+  this.a22_1 = until80;
+  this.b22_1 = taken;
 }
 protoOf(LeaveCount).toString = function () {
-  return 'LeaveCount(name=' + this.n21_1 + ', left=' + this.o21_1 + ', leftPaid=' + this.p21_1 + ', left80=' + this.q21_1 + ', until80=' + this.r21_1 + ', taken=' + this.s21_1 + ')';
+  return 'LeaveCount(name=' + this.w21_1 + ', left=' + this.x21_1 + ', leftPaid=' + this.y21_1 + ', left80=' + this.z21_1 + ', until80=' + this.a22_1 + ', taken=' + this.b22_1 + ')';
 };
 protoOf(LeaveCount).hashCode = function () {
-  var result = getStringHashCode(this.n21_1);
-  result = imul(result, 31) + this.o21_1 | 0;
-  result = imul(result, 31) + this.p21_1 | 0;
-  result = imul(result, 31) + this.q21_1 | 0;
-  result = imul(result, 31) + getStringHashCode(this.r21_1) | 0;
-  result = imul(result, 31) + this.s21_1 | 0;
+  var result = getStringHashCode(this.w21_1);
+  result = imul(result, 31) + this.x21_1 | 0;
+  result = imul(result, 31) + this.y21_1 | 0;
+  result = imul(result, 31) + this.z21_1 | 0;
+  result = imul(result, 31) + getStringHashCode(this.a22_1) | 0;
+  result = imul(result, 31) + this.b22_1 | 0;
   return result;
 };
 protoOf(LeaveCount).equals = function (other) {
@@ -8692,32 +8939,32 @@ protoOf(LeaveCount).equals = function (other) {
     return true;
   if (!(other instanceof LeaveCount))
     return false;
-  if (!(this.n21_1 === other.n21_1))
+  if (!(this.w21_1 === other.w21_1))
     return false;
-  if (!(this.o21_1 === other.o21_1))
+  if (!(this.x21_1 === other.x21_1))
     return false;
-  if (!(this.p21_1 === other.p21_1))
+  if (!(this.y21_1 === other.y21_1))
     return false;
-  if (!(this.q21_1 === other.q21_1))
+  if (!(this.z21_1 === other.z21_1))
     return false;
-  if (!(this.r21_1 === other.r21_1))
+  if (!(this.a22_1 === other.a22_1))
     return false;
-  if (!(this.s21_1 === other.s21_1))
+  if (!(this.b22_1 === other.b22_1))
     return false;
   return true;
 };
 function HoursCount(name, left, until) {
-  this.t21_1 = name;
-  this.u21_1 = left;
-  this.v21_1 = until;
+  this.c22_1 = name;
+  this.d22_1 = left;
+  this.e22_1 = until;
 }
 protoOf(HoursCount).toString = function () {
-  return 'HoursCount(name=' + this.t21_1 + ', left=' + this.u21_1 + ', until=' + this.v21_1 + ')';
+  return 'HoursCount(name=' + this.c22_1 + ', left=' + this.d22_1 + ', until=' + this.e22_1 + ')';
 };
 protoOf(HoursCount).hashCode = function () {
-  var result = getStringHashCode(this.t21_1);
-  result = imul(result, 31) + getNumberHashCode(this.u21_1) | 0;
-  result = imul(result, 31) + getStringHashCode(this.v21_1) | 0;
+  var result = getStringHashCode(this.c22_1);
+  result = imul(result, 31) + getNumberHashCode(this.d22_1) | 0;
+  result = imul(result, 31) + getStringHashCode(this.e22_1) | 0;
   return result;
 };
 protoOf(HoursCount).equals = function (other) {
@@ -8725,28 +8972,28 @@ protoOf(HoursCount).equals = function (other) {
     return true;
   if (!(other instanceof HoursCount))
     return false;
-  if (!(this.t21_1 === other.t21_1))
+  if (!(this.c22_1 === other.c22_1))
     return false;
-  if (!equals(this.u21_1, other.u21_1))
+  if (!equals(this.d22_1, other.d22_1))
     return false;
-  if (!(this.v21_1 === other.v21_1))
+  if (!(this.e22_1 === other.e22_1))
     return false;
   return true;
 };
 function SickCount(name, days, limit, over) {
-  this.w21_1 = name;
-  this.x21_1 = days;
-  this.y21_1 = limit;
-  this.z21_1 = over;
+  this.f22_1 = name;
+  this.g22_1 = days;
+  this.h22_1 = limit;
+  this.i22_1 = over;
 }
 protoOf(SickCount).toString = function () {
-  return 'SickCount(name=' + this.w21_1 + ', days=' + this.x21_1 + ', limit=' + this.y21_1 + ', over=' + this.z21_1 + ')';
+  return 'SickCount(name=' + this.f22_1 + ', days=' + this.g22_1 + ', limit=' + this.h22_1 + ', over=' + this.i22_1 + ')';
 };
 protoOf(SickCount).hashCode = function () {
-  var result = getStringHashCode(this.w21_1);
-  result = imul(result, 31) + this.x21_1 | 0;
-  result = imul(result, 31) + (this.y21_1 == null ? 0 : this.y21_1) | 0;
-  result = imul(result, 31) + this.z21_1 | 0;
+  var result = getStringHashCode(this.f22_1);
+  result = imul(result, 31) + this.g22_1 | 0;
+  result = imul(result, 31) + (this.h22_1 == null ? 0 : this.h22_1) | 0;
+  result = imul(result, 31) + this.i22_1 | 0;
   return result;
 };
 protoOf(SickCount).equals = function (other) {
@@ -8754,26 +9001,26 @@ protoOf(SickCount).equals = function (other) {
     return true;
   if (!(other instanceof SickCount))
     return false;
-  if (!(this.w21_1 === other.w21_1))
+  if (!(this.f22_1 === other.f22_1))
     return false;
-  if (!(this.x21_1 === other.x21_1))
+  if (!(this.g22_1 === other.g22_1))
     return false;
-  if (!(this.y21_1 == other.y21_1))
+  if (!(this.h22_1 == other.h22_1))
     return false;
-  if (!(this.z21_1 === other.z21_1))
+  if (!(this.i22_1 === other.i22_1))
     return false;
   return true;
 };
 function BalanceCount(key, left) {
-  this.a22_1 = key;
-  this.b22_1 = left;
+  this.j22_1 = key;
+  this.k22_1 = left;
 }
 protoOf(BalanceCount).toString = function () {
-  return 'BalanceCount(key=' + this.a22_1 + ', left=' + this.b22_1 + ')';
+  return 'BalanceCount(key=' + this.j22_1 + ', left=' + this.k22_1 + ')';
 };
 protoOf(BalanceCount).hashCode = function () {
-  var result = getStringHashCode(this.a22_1);
-  result = imul(result, 31) + (this.b22_1 == null ? 0 : getNumberHashCode(this.b22_1)) | 0;
+  var result = getStringHashCode(this.j22_1);
+  result = imul(result, 31) + (this.k22_1 == null ? 0 : getNumberHashCode(this.k22_1)) | 0;
   return result;
 };
 protoOf(BalanceCount).equals = function (other) {
@@ -8781,23 +9028,23 @@ protoOf(BalanceCount).equals = function (other) {
     return true;
   if (!(other instanceof BalanceCount))
     return false;
-  if (!(this.a22_1 === other.a22_1))
+  if (!(this.j22_1 === other.j22_1))
     return false;
-  if (!equals(this.b22_1, other.b22_1))
+  if (!equals(this.k22_1, other.k22_1))
     return false;
   return true;
 };
 function greeting(input) {
   _init_properties_Saluto_kt__sb90um();
-  var entries = input.c22_1;
-  var contract = input.e22_1;
-  var monthContracts = input.f22_1;
-  var manualHolidays = input.g22_1;
-  var notes = input.h22_1;
-  var nowParts = OraLocale_getInstance().o22(input.d22_1);
-  var nowDate = LocalDate_init_$Create$(nowParts.p22_1, nowParts.q22_1 + 1 | 0, nowParts.r22_1);
+  var entries = input.l22_1;
+  var contract = input.n22_1;
+  var monthContracts = input.o22_1;
+  var manualHolidays = input.p22_1;
+  var notes = input.q22_1;
+  var nowParts = OraLocale_getInstance().x22(input.m22_1);
+  var nowDate = LocalDate_init_$Create$(nowParts.y22_1, nowParts.z22_1 + 1 | 0, nowParts.a23_1);
   var today = keyOf(nowDate);
-  var minute = imul(nowParts.s22_1, 60) + nowParts.t22_1 | 0;
+  var minute = imul(nowParts.b23_1, 60) + nowParts.c23_1 | 0;
   var weekday = weekdayOf(nowDate);
   var monday = addDays(today, -((weekday + 6 | 0) % 7 | 0) | 0);
   var sunday = addDays(monday, 6);
@@ -8942,9 +9189,9 @@ function greeting(input) {
         while (!(entries.w1(addDays(last_1, 1)) == null) && greeting$worked(entries, contract, monthContracts, addDays(last_1, 1)) == null)
           last_1 = addDays(last_1, 1);
         var back = greeting$nextShift(entries, contract, monthContracts, today);
-        if (!(back == null) && last_1 === addDays(back.v22_1, -1)) {
+        if (!(back == null) && last_1 === addDays(back.e23_1, -1)) {
           // Inline function 'kotlin.collections.plusAssign' call
-          var element_10 = new GreetingLine('\uD83D\uDCC5', 'Rientri ' + whenWords(today, back.v22_1) + ' alle ' + clock(back.w22_1.v1p_1));
+          var element_10 = new GreetingLine('\uD83D\uDCC5', 'Rientri ' + whenWords(today, back.e23_1) + ' alle ' + clock(back.f23_1.v1p_1));
           lines.h(element_10);
         } else if (!(back == null)) {
           // Inline function 'kotlin.collections.plusAssign' call
@@ -9024,13 +9271,13 @@ function greeting(input) {
     lines.h(element_16);
   }
   // Inline function 'kotlin.collections.filter' call
-  var tmp0 = input.i22_1;
+  var tmp0 = input.r22_1;
   // Inline function 'kotlin.collections.filterTo' call
   var destination_1 = ArrayList_init_$Create$();
   var _iterator__ex2g4s_0 = tmp0.i();
   while (_iterator__ex2g4s_0.j()) {
     var element_17 = _iterator__ex2g4s_0.k();
-    if (element_17.x22_1 > input.d22_1) {
+    if (element_17.g23_1 > input.m22_1) {
       destination_1.h(element_17);
     }
   }
@@ -9045,24 +9292,24 @@ function greeting(input) {
   var _iterator__ex2g4s_1 = coming.i();
   while (_iterator__ex2g4s_1.j()) {
     var item_0 = _iterator__ex2g4s_1.k();
-    var at = OraLocale_getInstance().o22(item_0.x22_1);
-    var tmp$ret$44 = new GreetingLine('\u23F0', 'Alle ' + clock(imul(at.s22_1, 60) + at.t22_1 | 0) + ': ' + item_0.y22_1);
+    var at = OraLocale_getInstance().x22(item_0.g23_1);
+    var tmp$ret$44 = new GreetingLine('\u23F0', 'Alle ' + clock(imul(at.b23_1, 60) + at.c23_1 | 0) + ': ' + item_0.h23_1);
     destination_2.h(tmp$ret$44);
   }
   var tmp_5 = destination_2;
   // Inline function 'kotlin.collections.map' call
-  var this_6 = input.j22_1;
+  var this_6 = input.s22_1;
   // Inline function 'kotlin.collections.mapTo' call
   var destination_3 = ArrayList_init_$Create$_0(collectionSizeOrDefault(this_6, 10));
   var _iterator__ex2g4s_2 = this_6.i();
   while (_iterator__ex2g4s_2.j()) {
     var item_1 = _iterator__ex2g4s_2.k();
     // Inline function 'kotlin.text.ifEmpty' call
-    var this_7 = item_1.a23_1;
+    var this_7 = item_1.j23_1;
     var tmp_6;
     // Inline function 'kotlin.text.isEmpty' call
     if (charSequenceLength(this_7) === 0) {
-      tmp_6 = item_1.z22_1;
+      tmp_6 = item_1.i23_1;
     } else {
       tmp_6 = this_7;
     }
@@ -9103,7 +9350,7 @@ function greeting(input) {
       var _iterator__ex2g4s_3 = left_0.i();
       while (_iterator__ex2g4s_3.j()) {
         var element_18 = _iterator__ex2g4s_3.k();
-        if (element_18.e21_1 === '\u23F0') {
+        if (element_18.n21_1 === '\u23F0') {
           count = count + 1 | 0;
           checkCountOverflow(count);
         }
@@ -9148,33 +9395,33 @@ function GreetingInput(entries, now, contract, monthContracts, manualHolidays, n
   restMinutes = restMinutes === VOID ? 660 : restMinutes;
   bridge = bridge === VOID ? null : bridge;
   counts = counts === VOID ? null : counts;
-  this.c22_1 = entries;
-  this.d22_1 = now;
-  this.e22_1 = contract;
-  this.f22_1 = monthContracts;
-  this.g22_1 = manualHolidays;
-  this.h22_1 = notes;
-  this.i22_1 = reminders;
-  this.j22_1 = alerts;
-  this.k22_1 = restMinutes;
-  this.l22_1 = bridge;
-  this.m22_1 = counts;
+  this.l22_1 = entries;
+  this.m22_1 = now;
+  this.n22_1 = contract;
+  this.o22_1 = monthContracts;
+  this.p22_1 = manualHolidays;
+  this.q22_1 = notes;
+  this.r22_1 = reminders;
+  this.s22_1 = alerts;
+  this.t22_1 = restMinutes;
+  this.u22_1 = bridge;
+  this.v22_1 = counts;
 }
 protoOf(GreetingInput).toString = function () {
-  return 'GreetingInput(entries=' + toString_1(this.c22_1) + ', now=' + this.d22_1 + ', contract=' + this.e22_1.toString() + ', monthContracts=' + toString_1(this.f22_1) + ', manualHolidays=' + toString_1(this.g22_1) + ', notes=' + toString_1(this.h22_1) + ', reminders=' + toString_1(this.i22_1) + ', alerts=' + toString_1(this.j22_1) + ', restMinutes=' + this.k22_1 + ', bridge=' + toString_2(this.l22_1) + ', counts=' + toString_2(this.m22_1) + ')';
+  return 'GreetingInput(entries=' + toString_1(this.l22_1) + ', now=' + this.m22_1 + ', contract=' + this.n22_1.toString() + ', monthContracts=' + toString_1(this.o22_1) + ', manualHolidays=' + toString_1(this.p22_1) + ', notes=' + toString_1(this.q22_1) + ', reminders=' + toString_1(this.r22_1) + ', alerts=' + toString_1(this.s22_1) + ', restMinutes=' + this.t22_1 + ', bridge=' + toString_2(this.u22_1) + ', counts=' + toString_2(this.v22_1) + ')';
 };
 protoOf(GreetingInput).hashCode = function () {
-  var result = hashCode(this.c22_1);
-  result = imul(result, 31) + getNumberHashCode(this.d22_1) | 0;
-  result = imul(result, 31) + this.e22_1.hashCode() | 0;
-  result = imul(result, 31) + hashCode(this.f22_1) | 0;
-  result = imul(result, 31) + hashCode(this.g22_1) | 0;
-  result = imul(result, 31) + hashCode(this.h22_1) | 0;
-  result = imul(result, 31) + hashCode(this.i22_1) | 0;
-  result = imul(result, 31) + hashCode(this.j22_1) | 0;
-  result = imul(result, 31) + this.k22_1 | 0;
-  result = imul(result, 31) + (this.l22_1 == null ? 0 : this.l22_1.hashCode()) | 0;
-  result = imul(result, 31) + (this.m22_1 == null ? 0 : this.m22_1.hashCode()) | 0;
+  var result = hashCode(this.l22_1);
+  result = imul(result, 31) + getNumberHashCode(this.m22_1) | 0;
+  result = imul(result, 31) + this.n22_1.hashCode() | 0;
+  result = imul(result, 31) + hashCode(this.o22_1) | 0;
+  result = imul(result, 31) + hashCode(this.p22_1) | 0;
+  result = imul(result, 31) + hashCode(this.q22_1) | 0;
+  result = imul(result, 31) + hashCode(this.r22_1) | 0;
+  result = imul(result, 31) + hashCode(this.s22_1) | 0;
+  result = imul(result, 31) + this.t22_1 | 0;
+  result = imul(result, 31) + (this.u22_1 == null ? 0 : this.u22_1.hashCode()) | 0;
+  result = imul(result, 31) + (this.v22_1 == null ? 0 : this.v22_1.hashCode()) | 0;
   return result;
 };
 protoOf(GreetingInput).equals = function (other) {
@@ -9182,40 +9429,40 @@ protoOf(GreetingInput).equals = function (other) {
     return true;
   if (!(other instanceof GreetingInput))
     return false;
-  if (!equals(this.c22_1, other.c22_1))
-    return false;
-  if (!equals(this.d22_1, other.d22_1))
-    return false;
-  if (!this.e22_1.equals(other.e22_1))
-    return false;
-  if (!equals(this.f22_1, other.f22_1))
-    return false;
-  if (!equals(this.g22_1, other.g22_1))
-    return false;
-  if (!equals(this.h22_1, other.h22_1))
-    return false;
-  if (!equals(this.i22_1, other.i22_1))
-    return false;
-  if (!equals(this.j22_1, other.j22_1))
-    return false;
-  if (!(this.k22_1 === other.k22_1))
-    return false;
   if (!equals(this.l22_1, other.l22_1))
     return false;
   if (!equals(this.m22_1, other.m22_1))
     return false;
+  if (!this.n22_1.equals(other.n22_1))
+    return false;
+  if (!equals(this.o22_1, other.o22_1))
+    return false;
+  if (!equals(this.p22_1, other.p22_1))
+    return false;
+  if (!equals(this.q22_1, other.q22_1))
+    return false;
+  if (!equals(this.r22_1, other.r22_1))
+    return false;
+  if (!equals(this.s22_1, other.s22_1))
+    return false;
+  if (!(this.t22_1 === other.t22_1))
+    return false;
+  if (!equals(this.u22_1, other.u22_1))
+    return false;
+  if (!equals(this.v22_1, other.v22_1))
+    return false;
   return true;
 };
 function GreetingReminder(at, text) {
-  this.x22_1 = at;
-  this.y22_1 = text;
+  this.g23_1 = at;
+  this.h23_1 = text;
 }
 protoOf(GreetingReminder).toString = function () {
-  return 'GreetingReminder(at=' + this.x22_1 + ', text=' + this.y22_1 + ')';
+  return 'GreetingReminder(at=' + this.g23_1 + ', text=' + this.h23_1 + ')';
 };
 protoOf(GreetingReminder).hashCode = function () {
-  var result = getNumberHashCode(this.x22_1);
-  result = imul(result, 31) + getStringHashCode(this.y22_1) | 0;
+  var result = getNumberHashCode(this.g23_1);
+  result = imul(result, 31) + getStringHashCode(this.h23_1) | 0;
   return result;
 };
 protoOf(GreetingReminder).equals = function (other) {
@@ -9223,22 +9470,22 @@ protoOf(GreetingReminder).equals = function (other) {
     return true;
   if (!(other instanceof GreetingReminder))
     return false;
-  if (!equals(this.x22_1, other.x22_1))
+  if (!equals(this.g23_1, other.g23_1))
     return false;
-  if (!(this.y22_1 === other.y22_1))
+  if (!(this.h23_1 === other.h23_1))
     return false;
   return true;
 };
 function GreetingAlert(title, message) {
-  this.z22_1 = title;
-  this.a23_1 = message;
+  this.i23_1 = title;
+  this.j23_1 = message;
 }
 protoOf(GreetingAlert).toString = function () {
-  return 'GreetingAlert(title=' + this.z22_1 + ', message=' + this.a23_1 + ')';
+  return 'GreetingAlert(title=' + this.i23_1 + ', message=' + this.j23_1 + ')';
 };
 protoOf(GreetingAlert).hashCode = function () {
-  var result = getStringHashCode(this.z22_1);
-  result = imul(result, 31) + getStringHashCode(this.a23_1) | 0;
+  var result = getStringHashCode(this.i23_1);
+  result = imul(result, 31) + getStringHashCode(this.j23_1) | 0;
   return result;
 };
 protoOf(GreetingAlert).equals = function (other) {
@@ -9246,26 +9493,26 @@ protoOf(GreetingAlert).equals = function (other) {
     return true;
   if (!(other instanceof GreetingAlert))
     return false;
-  if (!(this.z22_1 === other.z22_1))
+  if (!(this.i23_1 === other.i23_1))
     return false;
-  if (!(this.a23_1 === other.a23_1))
+  if (!(this.j23_1 === other.j23_1))
     return false;
   return true;
 };
 function GreetingBridge(from, to, days, cover) {
-  this.b23_1 = from;
-  this.c23_1 = to;
-  this.d23_1 = days;
-  this.e23_1 = cover;
+  this.k23_1 = from;
+  this.l23_1 = to;
+  this.m23_1 = days;
+  this.n23_1 = cover;
 }
 protoOf(GreetingBridge).toString = function () {
-  return 'GreetingBridge(from=' + this.b23_1 + ', to=' + this.c23_1 + ', days=' + this.d23_1 + ', cover=' + toString_1(this.e23_1) + ')';
+  return 'GreetingBridge(from=' + this.k23_1 + ', to=' + this.l23_1 + ', days=' + this.m23_1 + ', cover=' + toString_1(this.n23_1) + ')';
 };
 protoOf(GreetingBridge).hashCode = function () {
-  var result = getStringHashCode(this.b23_1);
-  result = imul(result, 31) + getStringHashCode(this.c23_1) | 0;
-  result = imul(result, 31) + this.d23_1 | 0;
-  result = imul(result, 31) + hashCode(this.e23_1) | 0;
+  var result = getStringHashCode(this.k23_1);
+  result = imul(result, 31) + getStringHashCode(this.l23_1) | 0;
+  result = imul(result, 31) + this.m23_1 | 0;
+  result = imul(result, 31) + hashCode(this.n23_1) | 0;
   return result;
 };
 protoOf(GreetingBridge).equals = function (other) {
@@ -9273,13 +9520,13 @@ protoOf(GreetingBridge).equals = function (other) {
     return true;
   if (!(other instanceof GreetingBridge))
     return false;
-  if (!(this.b23_1 === other.b23_1))
+  if (!(this.k23_1 === other.k23_1))
     return false;
-  if (!(this.c23_1 === other.c23_1))
+  if (!(this.l23_1 === other.l23_1))
     return false;
-  if (!(this.d23_1 === other.d23_1))
+  if (!(this.m23_1 === other.m23_1))
     return false;
-  if (!equals(this.e23_1, other.e23_1))
+  if (!equals(this.n23_1, other.n23_1))
     return false;
   return true;
 };
@@ -9303,8 +9550,8 @@ function keyOf(d) {
   return '' + d.j1b_1 + '-' + padStart((d.m1b().j2_1 + 1 | 0).toString(), 2, _Char___init__impl__6a9atx(48)) + '-' + padStart(d.k1b_1.toString(), 2, _Char___init__impl__6a9atx(48));
 }
 function Shift(day, entry) {
-  this.v22_1 = day;
-  this.w22_1 = entry;
+  this.e23_1 = day;
+  this.f23_1 = entry;
 }
 function addDays(key, days) {
   _init_properties_Saluto_kt__sb90um();
@@ -9360,16 +9607,16 @@ function epochOf(key) {
   return giornoUtc(toInt(substring_0(key, 0, 4)), toInt(substring_0(key, 5, 7)) - 1 | 0, toInt(substring_0(key, 8, 10)));
 }
 function sam$kotlin_Comparator$0_8(function_0) {
-  this.f23_1 = function_0;
+  this.o23_1 = function_0;
 }
 protoOf(sam$kotlin_Comparator$0_8).zc = function (a, b) {
-  return this.f23_1(a, b);
+  return this.o23_1(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_8).compare = function (a, b) {
   return this.zc(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_8).s2 = function () {
-  return this.f23_1;
+  return this.o23_1;
 };
 protoOf(sam$kotlin_Comparator$0_8).equals = function (other) {
   var tmp;
@@ -9415,7 +9662,7 @@ function greeting$moreToSay$bridgeLine(bridge) {
   if (bridge == null)
     return null;
   // Inline function 'kotlin.collections.map' call
-  var this_0 = bridge.e23_1;
+  var this_0 = bridge.n23_1;
   // Inline function 'kotlin.collections.mapTo' call
   var destination = ArrayList_init_$Create$_0(collectionSizeOrDefault(this_0, 10));
   var _iterator__ex2g4s = this_0.i();
@@ -9433,7 +9680,7 @@ function greeting$moreToSay$bridgeLine(bridge) {
     tmp = tmp0_elvis_lhs == null ? 'undefined' : tmp0_elvis_lhs;
   }
   var list = tmp;
-  return new GreetingLine('\uD83C\uDFD6\uFE0F', 'Coprendo ' + list + ' avresti ' + bridge.d23_1 + ' giorni liberi di fila, da ' + greeting$moreToSay$bridgeLine$named(bridge.b23_1) + ' a ' + greeting$moreToSay$bridgeLine$named(bridge.c23_1));
+  return new GreetingLine('\uD83C\uDFD6\uFE0F', 'Coprendo ' + list + ' avresti ' + bridge.m23_1 + ' giorni liberi di fila, da ' + greeting$moreToSay$bridgeLine$named(bridge.k23_1) + ' a ' + greeting$moreToSay$bridgeLine$named(bridge.l23_1));
 }
 function greeting$moreToSay$done(today, shiftOver, day) {
   return compareTo(day, today) < 0 || (day === today && shiftOver);
@@ -9796,18 +10043,18 @@ function greeting$nextWords(today, entries, contract, monthContracts, from) {
     tmp = tmp0_elvis_lhs;
   }
   var next = tmp;
-  return whenWords(today, next.v22_1) + ' alle ' + clock(next.w22_1.v1p_1);
+  return whenWords(today, next.e23_1) + ' alle ' + clock(next.f23_1.v1p_1);
 }
 function greeting$lambda(a, b) {
   _init_properties_Saluto_kt__sb90um();
   // Inline function 'kotlin.comparisons.compareValuesBy' call
-  var tmp = a.x22_1;
-  var tmp$ret$2 = b.x22_1;
+  var tmp = a.g23_1;
+  var tmp$ret$2 = b.g23_1;
   return compareValues(tmp, tmp$ret$2);
 }
 function greeting$moreToSay($input, today, shift, minute, entries, nowParts, tomorrow, manualHolidays, weekday, entry, yesterday, lateLeft, contract, monthContracts, monday, sunday) {
-  var tmp0_safe_receiver = $input.m22_1;
-  var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.g21_1;
+  var tmp0_safe_receiver = $input.v22_1;
+  var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.p21_1;
   var out = toMutableList(take(tmp1_elvis_lhs == null ? emptyList() : tmp1_elvis_lhs, 2));
   var year = take_0(today, 4);
   var month = take_0(today, 7);
@@ -9847,10 +10094,10 @@ function greeting$moreToSay($input, today, shift, minute, entries, nowParts, tom
       out.h(element_0);
     }
   }
-  var monthDays = Companion_getInstance_0().v1m(giornoUtc(nowParts.p22_1, nowParts.q22_1 + 1 | 0, 0)).k1b_1;
-  var monthName = get_MONTHS().m(nowParts.q22_1);
+  var monthDays = Companion_getInstance_0().v1m(giornoUtc(nowParts.y22_1, nowParts.z22_1 + 1 | 0, 0)).k1b_1;
+  var monthName = get_MONTHS().m(nowParts.z22_1);
   var tmp_0;
-  if (nowParts.r22_1 === monthDays) {
+  if (nowParts.a23_1 === monthDays) {
     var tmp0 = numberRangeToNumber(1, monthDays);
     var tmp$ret$3;
     $l$block_1: {
@@ -9928,7 +10175,7 @@ function greeting$moreToSay($input, today, shift, minute, entries, nowParts, tom
   if (!(next == null) && shiftOver) {
     var end = !(shift == null) ? endMinutes(shift) : null;
     var rest = end == null ? null : (1440 + next.v1p_1 | 0) - end | 0;
-    if (!(rest == null) && rest > 0 && rest < $input.k22_1) {
+    if (!(rest == null) && rest > 0 && rest < $input.t22_1) {
       // Inline function 'kotlin.collections.plusAssign' call
       var element_5 = new GreetingLine('\uD83D\uDE34', 'Prima di domani riposi solo ' + spoken_0(rest) + ': a letto presto');
       out.h(element_5);
@@ -9950,14 +10197,14 @@ function greeting$moreToSay($input, today, shift, minute, entries, nowParts, tom
       out.h(element_7);
     }
   }
-  var tmp3_safe_receiver = $input.l22_1;
+  var tmp3_safe_receiver = $input.u22_1;
   var tmp_3;
   if (tmp3_safe_receiver == null) {
     tmp_3 = null;
   } else {
     // Inline function 'kotlin.takeIf' call
     var tmp_4;
-    if (compareTo(tmp3_safe_receiver.b23_1, today) > 0) {
+    if (compareTo(tmp3_safe_receiver.k23_1, today) > 0) {
       tmp_4 = tmp3_safe_receiver;
     } else {
       tmp_4 = null;
@@ -9965,7 +10212,7 @@ function greeting$moreToSay($input, today, shift, minute, entries, nowParts, tom
     tmp_3 = tmp_4;
   }
   var bridge = tmp_3;
-  var bridgeDue = !(bridge == null) && daysBetween(today, bridge.b23_1) === 14;
+  var bridgeDue = !(bridge == null) && daysBetween(today, bridge.k23_1) === 14;
   if (bridgeDue) {
     // Inline function 'kotlin.collections.plusAssign' call
     var element_8 = ensureNotNull(greeting$moreToSay$bridgeLine(bridge));
@@ -10014,13 +10261,13 @@ function greeting$moreToSay($input, today, shift, minute, entries, nowParts, tom
       }
        while (inductionVariable_0 <= 7);
   }
-  if (weekday === 5 && nowParts.r22_1 === 13) {
+  if (weekday === 5 && nowParts.a23_1 === 13) {
     // Inline function 'kotlin.collections.plusAssign' call
     var element_11 = new GreetingLine('\uD83C\uDF40', 'Venerd\xEC 13\u2026 coraggio');
     out.h(element_11);
   }
   var tmp_9;
-  if (nowParts.r22_1 === monthDays) {
+  if (nowParts.a23_1 === monthDays) {
     var tmp$ret$22;
     $l$block_3: {
       // Inline function 'kotlin.collections.none' call
@@ -10037,7 +10284,7 @@ function greeting$moreToSay($input, today, shift, minute, entries, nowParts, tom
       var _iterator__ex2g4s_0 = out.i();
       while (_iterator__ex2g4s_0.j()) {
         var element_12 = _iterator__ex2g4s_0.k();
-        if (element_12.e21_1 === '\u2705') {
+        if (element_12.n21_1 === '\u2705') {
           tmp$ret$22 = false;
           break $l$block_3;
         }
@@ -10080,8 +10327,8 @@ function greeting$moreToSay($input, today, shift, minute, entries, nowParts, tom
   var tmp_19 = greeting$moreToSay$lambda_7(manualHolidays, contract, monthContracts, entries, year, today, shiftOver, days);
   var tmp_20 = greeting$moreToSay$lambda_8(manualHolidays, contract, monthContracts, entries, year, today, days);
   var tmp_21 = listOf([tmp_11, tmp_12, tmp_13, tmp_14, tmp_15, tmp_16, tmp_17, tmp_18, tmp_19, tmp_20, greeting$moreToSay$lambda_9(bridgeDue, bridge)]);
-  var tmp6_safe_receiver = $input.m22_1;
-  var tmp7_elvis_lhs = tmp6_safe_receiver == null ? null : tmp6_safe_receiver.h21_1;
+  var tmp6_safe_receiver = $input.v22_1;
+  var tmp7_elvis_lhs = tmp6_safe_receiver == null ? null : tmp6_safe_receiver.q21_1;
   // Inline function 'kotlin.collections.map' call
   var this_1 = tmp7_elvis_lhs == null ? emptyList() : tmp7_elvis_lhs;
   // Inline function 'kotlin.collections.mapTo' call
@@ -10123,23 +10370,23 @@ function _init_properties_Saluto_kt__sb90um() {
   }
 }
 function Bridge(from, to, days, cover, coverOnHoliday, minutes) {
-  this.g23_1 = from;
-  this.h23_1 = to;
-  this.i23_1 = days;
-  this.j23_1 = cover;
-  this.k23_1 = coverOnHoliday;
-  this.l23_1 = minutes;
+  this.p23_1 = from;
+  this.q23_1 = to;
+  this.r23_1 = days;
+  this.s23_1 = cover;
+  this.t23_1 = coverOnHoliday;
+  this.u23_1 = minutes;
 }
 protoOf(Bridge).toString = function () {
-  return 'Bridge(from=' + this.g23_1 + ', to=' + this.h23_1 + ', days=' + this.i23_1 + ', cover=' + toString_1(this.j23_1) + ', coverOnHoliday=' + toString_1(this.k23_1) + ', minutes=' + toString_1(this.l23_1) + ')';
+  return 'Bridge(from=' + this.p23_1 + ', to=' + this.q23_1 + ', days=' + this.r23_1 + ', cover=' + toString_1(this.s23_1) + ', coverOnHoliday=' + toString_1(this.t23_1) + ', minutes=' + toString_1(this.u23_1) + ')';
 };
 protoOf(Bridge).hashCode = function () {
-  var result = getStringHashCode(this.g23_1);
-  result = imul(result, 31) + getStringHashCode(this.h23_1) | 0;
-  result = imul(result, 31) + this.i23_1 | 0;
-  result = imul(result, 31) + hashCode(this.j23_1) | 0;
-  result = imul(result, 31) + hashCode(this.k23_1) | 0;
-  result = imul(result, 31) + hashCode(this.l23_1) | 0;
+  var result = getStringHashCode(this.p23_1);
+  result = imul(result, 31) + getStringHashCode(this.q23_1) | 0;
+  result = imul(result, 31) + this.r23_1 | 0;
+  result = imul(result, 31) + hashCode(this.s23_1) | 0;
+  result = imul(result, 31) + hashCode(this.t23_1) | 0;
+  result = imul(result, 31) + hashCode(this.u23_1) | 0;
   return result;
 };
 protoOf(Bridge).equals = function (other) {
@@ -10147,34 +10394,34 @@ protoOf(Bridge).equals = function (other) {
     return true;
   if (!(other instanceof Bridge))
     return false;
-  if (!(this.g23_1 === other.g23_1))
+  if (!(this.p23_1 === other.p23_1))
     return false;
-  if (!(this.h23_1 === other.h23_1))
+  if (!(this.q23_1 === other.q23_1))
     return false;
-  if (!(this.i23_1 === other.i23_1))
+  if (!(this.r23_1 === other.r23_1))
     return false;
-  if (!equals(this.j23_1, other.j23_1))
+  if (!equals(this.s23_1, other.s23_1))
     return false;
-  if (!equals(this.k23_1, other.k23_1))
+  if (!equals(this.t23_1, other.t23_1))
     return false;
-  if (!equals(this.l23_1, other.l23_1))
+  if (!equals(this.u23_1, other.u23_1))
     return false;
   return true;
 };
 function BridgeOption(label, tenths, left, shifts) {
-  this.m23_1 = label;
-  this.n23_1 = tenths;
-  this.o23_1 = left;
-  this.p23_1 = shifts;
+  this.v23_1 = label;
+  this.w23_1 = tenths;
+  this.x23_1 = left;
+  this.y23_1 = shifts;
 }
 protoOf(BridgeOption).toString = function () {
-  return 'BridgeOption(label=' + this.m23_1 + ', tenths=' + this.n23_1 + ', left=' + this.o23_1 + ', shifts=' + this.p23_1 + ')';
+  return 'BridgeOption(label=' + this.v23_1 + ', tenths=' + this.w23_1 + ', left=' + this.x23_1 + ', shifts=' + this.y23_1 + ')';
 };
 protoOf(BridgeOption).hashCode = function () {
-  var result = getStringHashCode(this.m23_1);
-  result = imul(result, 31) + getBooleanHashCode(this.n23_1) | 0;
-  result = imul(result, 31) + this.o23_1 | 0;
-  result = imul(result, 31) + this.p23_1 | 0;
+  var result = getStringHashCode(this.v23_1);
+  result = imul(result, 31) + getBooleanHashCode(this.w23_1) | 0;
+  result = imul(result, 31) + this.x23_1 | 0;
+  result = imul(result, 31) + this.y23_1 | 0;
   return result;
 };
 protoOf(BridgeOption).equals = function (other) {
@@ -10182,13 +10429,13 @@ protoOf(BridgeOption).equals = function (other) {
     return true;
   if (!(other instanceof BridgeOption))
     return false;
-  if (!(this.m23_1 === other.m23_1))
+  if (!(this.v23_1 === other.v23_1))
     return false;
-  if (!(this.n23_1 === other.n23_1))
+  if (!(this.w23_1 === other.w23_1))
     return false;
-  if (!(this.o23_1 === other.o23_1))
+  if (!(this.x23_1 === other.x23_1))
     return false;
-  if (!(this.p23_1 === other.p23_1))
+  if (!(this.y23_1 === other.y23_1))
     return false;
   return true;
 };
@@ -10305,12 +10552,12 @@ function findBridges(entries, today, manualHolidays, paidOn, limit, choice) {
             }
              while (!(item_2 === last_4));
           cover = plus(tmp_0, destination_1);
-          if (cover.l() > choice.q23_1)
+          if (cover.l() > choice.z23_1)
             break $l$loop_1;
           var length = (runs.m(last_3)[1] - runs.m(first)[0] | 0) + 1 | 0;
-          var tmp0_safe_receiver = choice.s23_1;
+          var tmp0_safe_receiver = choice.b24_1;
           var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : getOrNull(tmp0_safe_receiver, cover.l() - 1 | 0);
-          if (length < (tmp1_elvis_lhs == null ? choice.r23_1 : tmp1_elvis_lhs))
+          if (length < (tmp1_elvis_lhs == null ? choice.a24_1 : tmp1_elvis_lhs))
             continue $l$loop_1;
           // Inline function 'kotlin.collections.map' call
           var this_2 = cover;
@@ -10381,7 +10628,7 @@ function findBridges(entries, today, manualHolidays, paidOn, limit, choice) {
         var element_3 = _iterator__ex2g4s_6.k();
         var j = element_3.pe();
         var other = element_3.qe();
-        if (!(j === i) && other.j23_1.l() <= item_5.j23_1.l() && compareTo(other.g23_1, item_5.g23_1) <= 0 && compareTo(other.h23_1, item_5.h23_1) >= 0 && (other.j23_1.l() < item_5.j23_1.l() || other.i23_1 > item_5.i23_1)) {
+        if (!(j === i) && other.s23_1.l() <= item_5.s23_1.l() && compareTo(other.p23_1, item_5.p23_1) <= 0 && compareTo(other.q23_1, item_5.q23_1) >= 0 && (other.s23_1.l() < item_5.s23_1.l() || other.r23_1 > item_5.r23_1)) {
           tmp$ret$32 = false;
           break $l$block_3;
         }
@@ -10401,17 +10648,17 @@ function BridgeChoice(cover, days, daysBy) {
   cover = cover === VOID ? 1 : cover;
   days = days === VOID ? 4 : days;
   daysBy = daysBy === VOID ? null : daysBy;
-  this.q23_1 = cover;
-  this.r23_1 = days;
-  this.s23_1 = daysBy;
+  this.z23_1 = cover;
+  this.a24_1 = days;
+  this.b24_1 = daysBy;
 }
 protoOf(BridgeChoice).toString = function () {
-  return 'BridgeChoice(cover=' + this.q23_1 + ', days=' + this.r23_1 + ', daysBy=' + toString_2(this.s23_1) + ')';
+  return 'BridgeChoice(cover=' + this.z23_1 + ', days=' + this.a24_1 + ', daysBy=' + toString_2(this.b24_1) + ')';
 };
 protoOf(BridgeChoice).hashCode = function () {
-  var result = this.q23_1;
-  result = imul(result, 31) + this.r23_1 | 0;
-  result = imul(result, 31) + (this.s23_1 == null ? 0 : hashCode(this.s23_1)) | 0;
+  var result = this.z23_1;
+  result = imul(result, 31) + this.a24_1 | 0;
+  result = imul(result, 31) + (this.b24_1 == null ? 0 : hashCode(this.b24_1)) | 0;
   return result;
 };
 protoOf(BridgeChoice).equals = function (other) {
@@ -10419,11 +10666,11 @@ protoOf(BridgeChoice).equals = function (other) {
     return true;
   if (!(other instanceof BridgeChoice))
     return false;
-  if (!(this.q23_1 === other.q23_1))
+  if (!(this.z23_1 === other.z23_1))
     return false;
-  if (!(this.r23_1 === other.r23_1))
+  if (!(this.a24_1 === other.a24_1))
     return false;
-  if (!equals(this.s23_1, other.s23_1))
+  if (!equals(this.b24_1, other.b24_1))
     return false;
   return true;
 };
@@ -10435,16 +10682,16 @@ function bridgeGroups(bridges) {
   while (_iterator__ex2g4s.j()) {
     var bridge = _iterator__ex2g4s.k();
     var group = lastOrNull(groups);
-    if (!(group == null) && compareTo(bridge.g23_1, end) <= 0) {
+    if (!(group == null) && compareTo(bridge.p23_1, end) <= 0) {
       // Inline function 'kotlin.collections.plusAssign' call
       group.h(bridge);
-      if (compareTo(bridge.h23_1, end) > 0)
-        end = bridge.h23_1;
+      if (compareTo(bridge.q23_1, end) > 0)
+        end = bridge.q23_1;
     } else {
       // Inline function 'kotlin.collections.plusAssign' call
       var element = mutableListOf([bridge]);
       groups.h(element);
-      end = bridge.h23_1;
+      end = bridge.q23_1;
     }
   }
   // Inline function 'kotlin.collections.map' call
@@ -10460,17 +10707,17 @@ function bridgeGroups(bridges) {
   return destination;
 }
 function BridgeLeftItem(label, tenths, left) {
-  this.t23_1 = label;
-  this.u23_1 = tenths;
-  this.v23_1 = left;
+  this.c24_1 = label;
+  this.d24_1 = tenths;
+  this.e24_1 = left;
 }
 protoOf(BridgeLeftItem).toString = function () {
-  return 'BridgeLeftItem(label=' + this.t23_1 + ', tenths=' + this.u23_1 + ', left=' + this.v23_1 + ')';
+  return 'BridgeLeftItem(label=' + this.c24_1 + ', tenths=' + this.d24_1 + ', left=' + this.e24_1 + ')';
 };
 protoOf(BridgeLeftItem).hashCode = function () {
-  var result = getStringHashCode(this.t23_1);
-  result = imul(result, 31) + getBooleanHashCode(this.u23_1) | 0;
-  result = imul(result, 31) + (this.v23_1 == null ? 0 : this.v23_1) | 0;
+  var result = getStringHashCode(this.c24_1);
+  result = imul(result, 31) + getBooleanHashCode(this.d24_1) | 0;
+  result = imul(result, 31) + (this.e24_1 == null ? 0 : this.e24_1) | 0;
   return result;
 };
 protoOf(BridgeLeftItem).equals = function (other) {
@@ -10478,11 +10725,11 @@ protoOf(BridgeLeftItem).equals = function (other) {
     return true;
   if (!(other instanceof BridgeLeftItem))
     return false;
-  if (!(this.t23_1 === other.t23_1))
+  if (!(this.c24_1 === other.c24_1))
     return false;
-  if (!(this.u23_1 === other.u23_1))
+  if (!(this.d24_1 === other.d24_1))
     return false;
-  if (!(this.v23_1 == other.v23_1))
+  if (!(this.e24_1 == other.e24_1))
     return false;
   return true;
 };
@@ -10492,14 +10739,14 @@ function bridgeOptions(bridge, left, ferieTenths) {
   var _iterator__ex2g4s = left.i();
   $l$loop: while (_iterator__ex2g4s.j()) {
     var item = _iterator__ex2g4s.k();
-    if (item.v23_1 == null || item.v23_1 <= 0)
+    if (item.e24_1 == null || item.e24_1 <= 0)
       continue $l$loop;
     var shifts = 0;
-    var rest = item.v23_1;
-    var _iterator__ex2g4s_0 = sorted(bridge.l23_1).i();
+    var rest = item.e24_1;
+    var _iterator__ex2g4s_0 = sorted(bridge.u23_1).i();
     $l$loop_0: while (_iterator__ex2g4s_0.j()) {
       var minutes = _iterator__ex2g4s_0.k();
-      var cost = item.u23_1 ? ferieTenths : minutes;
+      var cost = item.d24_1 ? ferieTenths : minutes;
       if (rest < cost)
         break $l$loop_0;
       rest = rest - cost | 0;
@@ -10507,7 +10754,7 @@ function bridgeOptions(bridge, left, ferieTenths) {
     }
     if (shifts > 0) {
       // Inline function 'kotlin.collections.plusAssign' call
-      var element = new BridgeOption(item.t23_1, item.u23_1, item.v23_1, shifts);
+      var element = new BridgeOption(item.c24_1, item.d24_1, item.e24_1, shifts);
       options.h(element);
     }
   }
@@ -10557,16 +10804,16 @@ function dayState(key, entry, manualHolidays, paidDayMinutes) {
   return DayState_FREE_getInstance();
 }
 function sam$kotlin_Comparator$0_9(function_0) {
-  this.w23_1 = function_0;
+  this.f24_1 = function_0;
 }
 protoOf(sam$kotlin_Comparator$0_9).zc = function (a, b) {
-  return this.w23_1(a, b);
+  return this.f24_1(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_9).compare = function (a, b) {
   return this.zc(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_9).s2 = function () {
-  return this.w23_1;
+  return this.f24_1;
 };
 protoOf(sam$kotlin_Comparator$0_9).equals = function (other) {
   var tmp;
@@ -10587,16 +10834,16 @@ protoOf(sam$kotlin_Comparator$0_9).hashCode = function () {
   return hashCode(this.s2());
 };
 function sam$kotlin_Comparator$0_10(function_0) {
-  this.x23_1 = function_0;
+  this.g24_1 = function_0;
 }
 protoOf(sam$kotlin_Comparator$0_10).zc = function (a, b) {
-  return this.x23_1(a, b);
+  return this.g24_1(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_10).compare = function (a, b) {
   return this.zc(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_10).s2 = function () {
-  return this.x23_1;
+  return this.g24_1;
 };
 protoOf(sam$kotlin_Comparator$0_10).equals = function (other) {
   var tmp;
@@ -10617,11 +10864,11 @@ protoOf(sam$kotlin_Comparator$0_10).hashCode = function () {
   return hashCode(this.s2());
 };
 function findBridges$lambda(a, b) {
-  return a.g23_1 === b.g23_1 ? a.j23_1.l() - b.j23_1.l() | 0 : compareTo(a.g23_1, b.g23_1) < 0 ? -1 : 1;
+  return a.p23_1 === b.p23_1 ? a.s23_1.l() - b.s23_1.l() | 0 : compareTo(a.p23_1, b.p23_1) < 0 ? -1 : 1;
 }
 function bridgeGroups$lambda(a, b) {
   // Inline function 'kotlin.takeIf' call
-  var this_0 = a.j23_1.l() - b.j23_1.l() | 0;
+  var this_0 = a.s23_1.l() - b.s23_1.l() | 0;
   var tmp;
   if (!(this_0 === 0)) {
     tmp = this_0;
@@ -10629,7 +10876,7 @@ function bridgeGroups$lambda(a, b) {
     tmp = null;
   }
   var tmp0_elvis_lhs = tmp;
-  return tmp0_elvis_lhs == null ? coerceIn(compareTo(a.g23_1, b.g23_1), -1, 1) : tmp0_elvis_lhs;
+  return tmp0_elvis_lhs == null ? coerceIn(compareTo(a.p23_1, b.p23_1), -1, 1) : tmp0_elvis_lhs;
 }
 function DayState_FREE_getInstance() {
   static_init_7();
@@ -10663,56 +10910,56 @@ var REFERENCE_DAY;
 function CustomNotice(id, enabled, cadence, weekdays, months, everyYears, anchor, once, until, day, month, minutes, message) {
   once = once === VOID ? false : once;
   until = until === VOID ? null : until;
-  this.y23_1 = id;
-  this.z23_1 = enabled;
-  this.a24_1 = cadence;
-  this.b24_1 = weekdays;
-  this.c24_1 = months;
-  this.d24_1 = everyYears;
-  this.e24_1 = anchor;
-  this.f24_1 = once;
-  this.g24_1 = until;
-  this.h24_1 = day;
-  this.i24_1 = month;
-  this.j24_1 = minutes;
-  this.k24_1 = message;
+  this.h24_1 = id;
+  this.i24_1 = enabled;
+  this.j24_1 = cadence;
+  this.k24_1 = weekdays;
+  this.l24_1 = months;
+  this.m24_1 = everyYears;
+  this.n24_1 = anchor;
+  this.o24_1 = once;
+  this.p24_1 = until;
+  this.q24_1 = day;
+  this.r24_1 = month;
+  this.s24_1 = minutes;
+  this.t24_1 = message;
 }
-protoOf(CustomNotice).l24 = function (id, enabled, cadence, weekdays, months, everyYears, anchor, once, until, day, month, minutes, message) {
+protoOf(CustomNotice).u24 = function (id, enabled, cadence, weekdays, months, everyYears, anchor, once, until, day, month, minutes, message) {
   return new CustomNotice(id, enabled, cadence, weekdays, months, everyYears, anchor, once, until, day, month, minutes, message);
 };
-protoOf(CustomNotice).m24 = function (id, enabled, cadence, weekdays, months, everyYears, anchor, once, until, day, month, minutes, message, $super) {
-  id = id === VOID ? this.y23_1 : id;
-  enabled = enabled === VOID ? this.z23_1 : enabled;
-  cadence = cadence === VOID ? this.a24_1 : cadence;
-  weekdays = weekdays === VOID ? this.b24_1 : weekdays;
-  months = months === VOID ? this.c24_1 : months;
-  everyYears = everyYears === VOID ? this.d24_1 : everyYears;
-  anchor = anchor === VOID ? this.e24_1 : anchor;
-  once = once === VOID ? this.f24_1 : once;
-  until = until === VOID ? this.g24_1 : until;
-  day = day === VOID ? this.h24_1 : day;
-  month = month === VOID ? this.i24_1 : month;
-  minutes = minutes === VOID ? this.j24_1 : minutes;
-  message = message === VOID ? this.k24_1 : message;
-  return $super === VOID ? this.l24(id, enabled, cadence, weekdays, months, everyYears, anchor, once, until, day, month, minutes, message) : $super.l24.call(this, id, enabled, cadence, weekdays, months, everyYears, anchor, once, until, day, month, minutes, message);
+protoOf(CustomNotice).v24 = function (id, enabled, cadence, weekdays, months, everyYears, anchor, once, until, day, month, minutes, message, $super) {
+  id = id === VOID ? this.h24_1 : id;
+  enabled = enabled === VOID ? this.i24_1 : enabled;
+  cadence = cadence === VOID ? this.j24_1 : cadence;
+  weekdays = weekdays === VOID ? this.k24_1 : weekdays;
+  months = months === VOID ? this.l24_1 : months;
+  everyYears = everyYears === VOID ? this.m24_1 : everyYears;
+  anchor = anchor === VOID ? this.n24_1 : anchor;
+  once = once === VOID ? this.o24_1 : once;
+  until = until === VOID ? this.p24_1 : until;
+  day = day === VOID ? this.q24_1 : day;
+  month = month === VOID ? this.r24_1 : month;
+  minutes = minutes === VOID ? this.s24_1 : minutes;
+  message = message === VOID ? this.t24_1 : message;
+  return $super === VOID ? this.u24(id, enabled, cadence, weekdays, months, everyYears, anchor, once, until, day, month, minutes, message) : $super.u24.call(this, id, enabled, cadence, weekdays, months, everyYears, anchor, once, until, day, month, minutes, message);
 };
 protoOf(CustomNotice).toString = function () {
-  return 'CustomNotice(id=' + this.y23_1 + ', enabled=' + this.z23_1 + ', cadence=' + this.a24_1.toString() + ', weekdays=' + toString_1(this.b24_1) + ', months=' + toString_1(this.c24_1) + ', everyYears=' + this.d24_1 + ', anchor=' + this.e24_1 + ', once=' + this.f24_1 + ', until=' + this.g24_1 + ', day=' + this.h24_1 + ', month=' + this.i24_1 + ', minutes=' + this.j24_1 + ', message=' + this.k24_1 + ')';
+  return 'CustomNotice(id=' + this.h24_1 + ', enabled=' + this.i24_1 + ', cadence=' + this.j24_1.toString() + ', weekdays=' + toString_1(this.k24_1) + ', months=' + toString_1(this.l24_1) + ', everyYears=' + this.m24_1 + ', anchor=' + this.n24_1 + ', once=' + this.o24_1 + ', until=' + this.p24_1 + ', day=' + this.q24_1 + ', month=' + this.r24_1 + ', minutes=' + this.s24_1 + ', message=' + this.t24_1 + ')';
 };
 protoOf(CustomNotice).hashCode = function () {
-  var result = getStringHashCode(this.y23_1);
-  result = imul(result, 31) + getBooleanHashCode(this.z23_1) | 0;
-  result = imul(result, 31) + this.a24_1.hashCode() | 0;
-  result = imul(result, 31) + hashCode(this.b24_1) | 0;
-  result = imul(result, 31) + hashCode(this.c24_1) | 0;
-  result = imul(result, 31) + this.d24_1 | 0;
-  result = imul(result, 31) + getStringHashCode(this.e24_1) | 0;
-  result = imul(result, 31) + getBooleanHashCode(this.f24_1) | 0;
-  result = imul(result, 31) + (this.g24_1 == null ? 0 : getStringHashCode(this.g24_1)) | 0;
-  result = imul(result, 31) + this.h24_1 | 0;
-  result = imul(result, 31) + this.i24_1 | 0;
-  result = imul(result, 31) + this.j24_1 | 0;
-  result = imul(result, 31) + getStringHashCode(this.k24_1) | 0;
+  var result = getStringHashCode(this.h24_1);
+  result = imul(result, 31) + getBooleanHashCode(this.i24_1) | 0;
+  result = imul(result, 31) + this.j24_1.hashCode() | 0;
+  result = imul(result, 31) + hashCode(this.k24_1) | 0;
+  result = imul(result, 31) + hashCode(this.l24_1) | 0;
+  result = imul(result, 31) + this.m24_1 | 0;
+  result = imul(result, 31) + getStringHashCode(this.n24_1) | 0;
+  result = imul(result, 31) + getBooleanHashCode(this.o24_1) | 0;
+  result = imul(result, 31) + (this.p24_1 == null ? 0 : getStringHashCode(this.p24_1)) | 0;
+  result = imul(result, 31) + this.q24_1 | 0;
+  result = imul(result, 31) + this.r24_1 | 0;
+  result = imul(result, 31) + this.s24_1 | 0;
+  result = imul(result, 31) + getStringHashCode(this.t24_1) | 0;
   return result;
 };
 protoOf(CustomNotice).equals = function (other) {
@@ -10720,31 +10967,31 @@ protoOf(CustomNotice).equals = function (other) {
     return true;
   if (!(other instanceof CustomNotice))
     return false;
-  if (!(this.y23_1 === other.y23_1))
-    return false;
-  if (!(this.z23_1 === other.z23_1))
-    return false;
-  if (!this.a24_1.equals(other.a24_1))
-    return false;
-  if (!equals(this.b24_1, other.b24_1))
-    return false;
-  if (!equals(this.c24_1, other.c24_1))
-    return false;
-  if (!(this.d24_1 === other.d24_1))
-    return false;
-  if (!(this.e24_1 === other.e24_1))
-    return false;
-  if (!(this.f24_1 === other.f24_1))
-    return false;
-  if (!(this.g24_1 == other.g24_1))
-    return false;
   if (!(this.h24_1 === other.h24_1))
     return false;
   if (!(this.i24_1 === other.i24_1))
     return false;
-  if (!(this.j24_1 === other.j24_1))
+  if (!this.j24_1.equals(other.j24_1))
     return false;
-  if (!(this.k24_1 === other.k24_1))
+  if (!equals(this.k24_1, other.k24_1))
+    return false;
+  if (!equals(this.l24_1, other.l24_1))
+    return false;
+  if (!(this.m24_1 === other.m24_1))
+    return false;
+  if (!(this.n24_1 === other.n24_1))
+    return false;
+  if (!(this.o24_1 === other.o24_1))
+    return false;
+  if (!(this.p24_1 == other.p24_1))
+    return false;
+  if (!(this.q24_1 === other.q24_1))
+    return false;
+  if (!(this.r24_1 === other.r24_1))
+    return false;
+  if (!(this.s24_1 === other.s24_1))
+    return false;
+  if (!(this.t24_1 === other.t24_1))
     return false;
   return true;
 };
@@ -10794,7 +11041,7 @@ var CustomCadence_MONTH_instance;
 var CustomCadence_YEAR_instance;
 function CustomCadence(name, ordinal, id) {
   Enum.call(this, name, ordinal);
-  this.p24_1 = id;
+  this.y24_1 = id;
 }
 function readCustomNotices_0(value) {
   _init_properties_Promemoria_kt__o9n1b1();
@@ -11033,7 +11280,7 @@ function numbers(value) {
 function customTimesOn(notice, date) {
   _init_properties_Promemoria_kt__o9n1b1();
   var match = get_DATE_RE_0().xb(date);
-  if (!notice.z23_1 || match == null)
+  if (!notice.i24_1 || match == null)
     return emptyList();
   // Inline function 'kotlin.collections.map' call
   var this_0 = match.xc().lh();
@@ -11051,8 +11298,8 @@ function customTimesOn(notice, date) {
   var m = destination.m(1);
   // Inline function 'kotlin.collections.component3' call
   var d = destination.m(2);
-  var start = OraLocale_getInstance().q24(y, m - 1 | 0, d);
-  var end = OraLocale_getInstance().q24(y, m - 1 | 0, d + 1 | 0);
+  var start = OraLocale_getInstance().z24(y, m - 1 | 0, d);
+  var end = OraLocale_getInstance().z24(y, m - 1 | 0, d + 1 | 0);
   // Inline function 'kotlin.collections.mutableListOf' call
   var times = ArrayList_init_$Create$();
   var t = customTimesOn$next(notice, start - 1);
@@ -11067,7 +11314,7 @@ function customTimesOn(notice, date) {
 function onceAt(notice) {
   _init_properties_Promemoria_kt__o9n1b1();
   // Inline function 'kotlin.collections.map' call
-  var this_0 = split(notice.e24_1, ['-']);
+  var this_0 = split(notice.n24_1, ['-']);
   // Inline function 'kotlin.collections.mapTo' call
   var destination = ArrayList_init_$Create$_0(collectionSizeOrDefault(this_0, 10));
   var _iterator__ex2g4s = this_0.i();
@@ -11082,11 +11329,11 @@ function onceAt(notice) {
   var m = destination.m(1);
   // Inline function 'kotlin.collections.component3' call
   var d = destination.m(2);
-  return at(y, m - 1 | 0, d, notice.j24_1);
+  return at(y, m - 1 | 0, d, notice.s24_1);
 }
 function startOf(notice) {
   _init_properties_Promemoria_kt__o9n1b1();
-  var tmp0_safe_receiver = dateParts(notice.e24_1);
+  var tmp0_safe_receiver = dateParts(notice.n24_1);
   var tmp;
   if (tmp0_safe_receiver == null) {
     tmp = null;
@@ -11098,7 +11345,7 @@ function startOf(notice) {
     var m = tmp0_safe_receiver.m(1);
     // Inline function 'kotlin.collections.component3' call
     var d = tmp0_safe_receiver.m(2);
-    tmp = OraLocale_getInstance().q24(y, m - 1 | 0, d);
+    tmp = OraLocale_getInstance().z24(y, m - 1 | 0, d);
   }
   var tmp1_elvis_lhs = tmp;
   return tmp1_elvis_lhs == null ? 0.0 : tmp1_elvis_lhs;
@@ -11109,8 +11356,8 @@ function scan(notice, now, direction) {
   var anchor = anchorIndex(notice);
   var start = startOf(notice);
   var end = endOf(notice);
-  var date = OraLocale_getInstance().o22(now);
-  switch (notice.a24_1.j2_1) {
+  var date = OraLocale_getInstance().x22(now);
+  switch (notice.j24_1.j2_1) {
     case 2:
       var months = selectedMonths(notice);
       var inductionVariable = 0;
@@ -11119,12 +11366,12 @@ function scan(notice, now, direction) {
         $l$loop_0: do {
           var add = inductionVariable;
           inductionVariable = inductionVariable + 1 | 0;
-          var cursor = OraLocale_getInstance().o22(OraLocale_getInstance().q24(date.p22_1, date.q22_1 + imul(direction, add) | 0, 1));
-          if (!months.t(cursor.q22_1 + 1 | 0))
+          var cursor = OraLocale_getInstance().x22(OraLocale_getInstance().z24(date.y22_1, date.z22_1 + imul(direction, add) | 0, 1));
+          if (!months.t(cursor.z22_1 + 1 | 0))
             continue $l$loop_0;
-          if (!scan$inCycle(anchor, step, cycleIndex(CustomCadence_MONTH_getInstance(), cursor.p22_1, cursor.q22_1, 1)))
+          if (!scan$inCycle(anchor, step, cycleIndex(CustomCadence_MONTH_getInstance(), cursor.y22_1, cursor.z22_1, 1)))
             continue $l$loop_0;
-          var candidate = at(cursor.p22_1, cursor.q22_1, notice.h24_1, notice.j24_1);
+          var candidate = at(cursor.y22_1, cursor.z22_1, notice.q24_1, notice.s24_1);
           if (scan$fits(start, end, direction, now, candidate))
             return candidate;
         }
@@ -11137,28 +11384,28 @@ function scan(notice, now, direction) {
         $l$loop_1: do {
           var add_0 = inductionVariable_0;
           inductionVariable_0 = inductionVariable_0 + 1 | 0;
-          var year = date.p22_1 + imul(direction, add_0) | 0;
+          var year = date.y22_1 + imul(direction, add_0) | 0;
           if (!scan$inCycle(anchor, step, fromInt(year)))
             continue $l$loop_1;
-          var candidate_0 = at(year, notice.i24_1 - 1 | 0, notice.h24_1, notice.j24_1);
+          var candidate_0 = at(year, notice.r24_1 - 1 | 0, notice.q24_1, notice.s24_1);
           if (scan$fits(start, end, direction, now, candidate_0))
             return candidate_0;
         }
          while (!(add_0 === last_0));
       return null;
     default:
-      var span = notice.a24_1.equals(CustomCadence_WEEK_getInstance()) ? imul(7, step + 1 | 0) : step + 1 | 0;
+      var span = notice.j24_1.equals(CustomCadence_WEEK_getInstance()) ? imul(7, step + 1 | 0) : step + 1 | 0;
       var inductionVariable_1 = 0;
       if (inductionVariable_1 <= span)
         $l$loop_3: do {
           var add_1 = inductionVariable_1;
           inductionVariable_1 = inductionVariable_1 + 1 | 0;
-          var cursor_0 = OraLocale_getInstance().o22(OraLocale_getInstance().q24(date.p22_1, date.q22_1, date.r22_1 + imul(direction, add_1) | 0));
-          if (notice.a24_1.equals(CustomCadence_WEEK_getInstance()) && !notice.b24_1.t(cursor_0.u22_1))
+          var cursor_0 = OraLocale_getInstance().x22(OraLocale_getInstance().z24(date.y22_1, date.z22_1, date.a23_1 + imul(direction, add_1) | 0));
+          if (notice.j24_1.equals(CustomCadence_WEEK_getInstance()) && !notice.k24_1.t(cursor_0.d23_1))
             continue $l$loop_3;
-          if (!scan$inCycle(anchor, step, cycleIndex(notice.a24_1, cursor_0.p22_1, cursor_0.q22_1, cursor_0.r22_1)))
+          if (!scan$inCycle(anchor, step, cycleIndex(notice.j24_1, cursor_0.y22_1, cursor_0.z22_1, cursor_0.a23_1)))
             continue $l$loop_3;
-          var candidate_1 = at(cursor_0.p22_1, cursor_0.q22_1, cursor_0.r22_1, notice.j24_1);
+          var candidate_1 = at(cursor_0.y22_1, cursor_0.z22_1, cursor_0.a23_1, notice.s24_1);
           if (scan$fits(start, end, direction, now, candidate_1))
             return candidate_1;
         }
@@ -11168,7 +11415,7 @@ function scan(notice, now, direction) {
 }
 function endOf(notice) {
   _init_properties_Promemoria_kt__o9n1b1();
-  var tmp0_safe_receiver = dateParts(notice.g24_1);
+  var tmp0_safe_receiver = dateParts(notice.p24_1);
   var tmp;
   if (tmp0_safe_receiver == null) {
     tmp = null;
@@ -11180,21 +11427,21 @@ function endOf(notice) {
     var m = tmp0_safe_receiver.m(1);
     // Inline function 'kotlin.collections.component3' call
     var d = tmp0_safe_receiver.m(2);
-    tmp = OraLocale_getInstance().q24(y, m - 1 | 0, d + 1 | 0);
+    tmp = OraLocale_getInstance().z24(y, m - 1 | 0, d + 1 | 0);
   }
   var tmp1_elvis_lhs = tmp;
   return tmp1_elvis_lhs == null ? Infinity : tmp1_elvis_lhs;
 }
 function at(year, monthIndex, day, minutes) {
   _init_properties_Promemoria_kt__o9n1b1();
-  var cursor = OraLocale_getInstance().o22(OraLocale_getInstance().q24(year, monthIndex, 1));
-  var last = OraLocale_getInstance().o22(OraLocale_getInstance().q24(cursor.p22_1, cursor.q22_1 + 1 | 0, 0)).r22_1;
+  var cursor = OraLocale_getInstance().x22(OraLocale_getInstance().z24(year, monthIndex, 1));
+  var last = OraLocale_getInstance().x22(OraLocale_getInstance().z24(cursor.y22_1, cursor.z22_1 + 1 | 0, 0)).a23_1;
   // Inline function 'kotlin.math.max' call
   // Inline function 'kotlin.math.min' call
   var a = Math.max(1, day);
   var safeDay = Math.min(a, last);
   var total = clamp_0(minutes, 0, 1439);
-  return OraLocale_getInstance().r24(cursor.p22_1, cursor.q22_1, safeDay, total / 60 | 0, total % 60 | 0);
+  return OraLocale_getInstance().a25(cursor.y22_1, cursor.z22_1, safeDay, total / 60 | 0, total % 60 | 0);
 }
 function dateParts(text) {
   _init_properties_Promemoria_kt__o9n1b1();
@@ -11227,24 +11474,24 @@ function dateParts(text) {
 }
 function everyStep(notice) {
   _init_properties_Promemoria_kt__o9n1b1();
-  return clamp_0(notice.d24_1 === 0 ? 1.0 : notice.d24_1, 1, 99);
+  return clamp_0(notice.m24_1 === 0 ? 1.0 : notice.m24_1, 1, 99);
 }
 function anchorIndex(notice) {
   _init_properties_Promemoria_kt__o9n1b1();
-  var tmp0_elvis_lhs = dateParts(notice.e24_1);
+  var tmp0_elvis_lhs = dateParts(notice.n24_1);
   var tmp;
   if (tmp0_elvis_lhs == null) {
-    return cycleIndex(notice.a24_1, 2000, 0, 3);
+    return cycleIndex(notice.j24_1, 2000, 0, 3);
   } else {
     tmp = tmp0_elvis_lhs;
   }
   var p = tmp;
-  return cycleIndex(notice.a24_1, p.m(0), p.m(1) - 1 | 0, p.m(2));
+  return cycleIndex(notice.j24_1, p.m(0), p.m(1) - 1 | 0, p.m(2));
 }
 function selectedMonths(notice) {
   _init_properties_Promemoria_kt__o9n1b1();
   // Inline function 'kotlin.collections.filter' call
-  var tmp0 = notice.c24_1;
+  var tmp0 = notice.l24_1;
   // Inline function 'kotlin.collections.filterTo' call
   var destination = ArrayList_init_$Create$();
   var _iterator__ex2g4s = tmp0.i();
@@ -11307,7 +11554,7 @@ function onceNotice$orOne(v) {
   return v == null || v === 0.0 || isNaN_0(v) ? 1.0 : v;
 }
 function customTimesOn$next($notice, from) {
-  if ($notice.f24_1) {
+  if ($notice.o24_1) {
     // Inline function 'kotlin.takeIf' call
     var this_0 = onceAt($notice);
     var tmp;
@@ -11322,7 +11569,7 @@ function customTimesOn$next($notice, from) {
   var b = startOf($notice) - 1;
   var after = Math.max(from, b);
   var tmp0_elvis_lhs = scan($notice, after, 1);
-  var found = tmp0_elvis_lhs == null ? scan($notice.m24(VOID, VOID, VOID, VOID, VOID, 1), after, 1) : tmp0_elvis_lhs;
+  var found = tmp0_elvis_lhs == null ? scan($notice.v24(VOID, VOID, VOID, VOID, VOID, 1), after, 1) : tmp0_elvis_lhs;
   var tmp_0;
   if (found == null) {
     tmp_0 = null;
@@ -11552,29 +11799,29 @@ function RuleData(entries, dayNotes, manualHolidays, contract, monthContracts, q
   quotas = quotas === VOID ? null : quotas;
   margin = margin === VOID ? null : margin;
   parental = parental === VOID ? null : parental;
-  this.s24_1 = entries;
-  this.t24_1 = dayNotes;
-  this.u24_1 = manualHolidays;
-  this.v24_1 = contract;
-  this.w24_1 = monthContracts;
-  this.x24_1 = quotas;
-  this.y24_1 = today;
-  this.z24_1 = margin;
-  this.a25_1 = parental;
+  this.b25_1 = entries;
+  this.c25_1 = dayNotes;
+  this.d25_1 = manualHolidays;
+  this.e25_1 = contract;
+  this.f25_1 = monthContracts;
+  this.g25_1 = quotas;
+  this.h25_1 = today;
+  this.i25_1 = margin;
+  this.j25_1 = parental;
 }
 function OpSpec(min, max, lambda) {
   lambda = lambda === VOID ? false : lambda;
-  this.b25_1 = min;
-  this.c25_1 = max;
-  this.d25_1 = lambda;
+  this.k25_1 = min;
+  this.l25_1 = max;
+  this.m25_1 = lambda;
 }
 protoOf(OpSpec).toString = function () {
-  return 'OpSpec(min=' + this.b25_1 + ', max=' + this.c25_1 + ', lambda=' + this.d25_1 + ')';
+  return 'OpSpec(min=' + this.k25_1 + ', max=' + this.l25_1 + ', lambda=' + this.m25_1 + ')';
 };
 protoOf(OpSpec).hashCode = function () {
-  var result = this.b25_1;
-  result = imul(result, 31) + this.c25_1 | 0;
-  result = imul(result, 31) + getBooleanHashCode(this.d25_1) | 0;
+  var result = this.k25_1;
+  result = imul(result, 31) + this.l25_1 | 0;
+  result = imul(result, 31) + getBooleanHashCode(this.m25_1) | 0;
   return result;
 };
 protoOf(OpSpec).equals = function (other) {
@@ -11582,28 +11829,28 @@ protoOf(OpSpec).equals = function (other) {
     return true;
   if (!(other instanceof OpSpec))
     return false;
-  if (!(this.b25_1 === other.b25_1))
+  if (!(this.k25_1 === other.k25_1))
     return false;
-  if (!(this.c25_1 === other.c25_1))
+  if (!(this.l25_1 === other.l25_1))
     return false;
-  if (!(this.d25_1 === other.d25_1))
+  if (!(this.m25_1 === other.m25_1))
     return false;
   return true;
 };
 function FieldInfo(label, unit, stats) {
   unit = unit === VOID ? null : unit;
   stats = stats === VOID ? null : stats;
-  this.e25_1 = label;
-  this.f25_1 = unit;
-  this.g25_1 = stats;
+  this.n25_1 = label;
+  this.o25_1 = unit;
+  this.p25_1 = stats;
 }
 protoOf(FieldInfo).toString = function () {
-  return 'FieldInfo(label=' + this.e25_1 + ', unit=' + this.f25_1 + ', stats=' + this.g25_1 + ')';
+  return 'FieldInfo(label=' + this.n25_1 + ', unit=' + this.o25_1 + ', stats=' + this.p25_1 + ')';
 };
 protoOf(FieldInfo).hashCode = function () {
-  var result = getStringHashCode(this.e25_1);
-  result = imul(result, 31) + (this.f25_1 == null ? 0 : getStringHashCode(this.f25_1)) | 0;
-  result = imul(result, 31) + (this.g25_1 == null ? 0 : getStringHashCode(this.g25_1)) | 0;
+  var result = getStringHashCode(this.n25_1);
+  result = imul(result, 31) + (this.o25_1 == null ? 0 : getStringHashCode(this.o25_1)) | 0;
+  result = imul(result, 31) + (this.p25_1 == null ? 0 : getStringHashCode(this.p25_1)) | 0;
   return result;
 };
 protoOf(FieldInfo).equals = function (other) {
@@ -11611,11 +11858,11 @@ protoOf(FieldInfo).equals = function (other) {
     return true;
   if (!(other instanceof FieldInfo))
     return false;
-  if (!(this.e25_1 === other.e25_1))
+  if (!(this.n25_1 === other.n25_1))
     return false;
-  if (!(this.f25_1 == other.f25_1))
+  if (!(this.o25_1 == other.o25_1))
     return false;
-  if (!(this.g25_1 == other.g25_1))
+  if (!(this.p25_1 == other.p25_1))
     return false;
   return true;
 };
@@ -11641,7 +11888,7 @@ var RulePeriod_MONTH_instance;
 var RulePeriod_YEAR_instance;
 function Companion_1() {
 }
-protoOf(Companion_1).h25 = function (id) {
+protoOf(Companion_1).q25 = function (id) {
   var tmp0 = get_entries_3();
   var tmp$ret$0;
   $l$block: {
@@ -11649,7 +11896,7 @@ protoOf(Companion_1).h25 = function (id) {
     var _iterator__ex2g4s = tmp0.i();
     while (_iterator__ex2g4s.j()) {
       var element = _iterator__ex2g4s.k();
-      if (equals(element.k25_1, id)) {
+      if (equals(element.t25_1, id)) {
         tmp$ret$0 = element;
         break $l$block;
       }
@@ -11675,56 +11922,56 @@ function get_entries_3() {
 var $ENTRIES_3;
 function RulePeriod(name, ordinal, id) {
   Enum.call(this, name, ordinal);
-  this.k25_1 = id;
+  this.t25_1 = id;
 }
 function Shared(data, limits, calendar) {
-  this.l25_1 = data;
-  this.m25_1 = limits;
-  this.n25_1 = calendar;
+  this.u25_1 = data;
+  this.v25_1 = limits;
+  this.w25_1 = calendar;
 }
 function RunKey(rule, data, limits) {
-  this.o25_1 = rule;
-  this.p25_1 = data;
-  this.q25_1 = limits;
+  this.x25_1 = rule;
+  this.y25_1 = data;
+  this.z25_1 = limits;
 }
 protoOf(RunKey).equals = function (other) {
   var tmp;
   var tmp_0;
   var tmp_1;
   if (other instanceof RunKey) {
-    tmp_1 = other.o25_1.equals(this.o25_1);
+    tmp_1 = other.x25_1.equals(this.x25_1);
   } else {
     tmp_1 = false;
   }
   if (tmp_1) {
-    tmp_0 = other.p25_1 === this.p25_1;
+    tmp_0 = other.y25_1 === this.y25_1;
   } else {
     tmp_0 = false;
   }
   if (tmp_0) {
-    tmp = other.q25_1 === this.q25_1;
+    tmp = other.z25_1 === this.z25_1;
   } else {
     tmp = false;
   }
   return tmp;
 };
 protoOf(RunKey).hashCode = function () {
-  return this.o25_1.hashCode();
+  return this.x25_1.hashCode();
 };
 function RuleFiring(date, at, message, checked) {
-  this.r25_1 = date;
-  this.s25_1 = at;
-  this.t25_1 = message;
-  this.u25_1 = checked;
+  this.a26_1 = date;
+  this.b26_1 = at;
+  this.c26_1 = message;
+  this.d26_1 = checked;
 }
 protoOf(RuleFiring).toString = function () {
-  return 'RuleFiring(date=' + this.r25_1 + ', at=' + this.s25_1 + ', message=' + this.t25_1 + ', checked=' + this.u25_1 + ')';
+  return 'RuleFiring(date=' + this.a26_1 + ', at=' + this.b26_1 + ', message=' + this.c26_1 + ', checked=' + this.d26_1 + ')';
 };
 protoOf(RuleFiring).hashCode = function () {
-  var result = getStringHashCode(this.r25_1);
-  result = imul(result, 31) + getNumberHashCode(this.s25_1) | 0;
-  result = imul(result, 31) + getStringHashCode(this.t25_1) | 0;
-  result = imul(result, 31) + getStringHashCode(this.u25_1) | 0;
+  var result = getStringHashCode(this.a26_1);
+  result = imul(result, 31) + getNumberHashCode(this.b26_1) | 0;
+  result = imul(result, 31) + getStringHashCode(this.c26_1) | 0;
+  result = imul(result, 31) + getStringHashCode(this.d26_1) | 0;
   return result;
 };
 protoOf(RuleFiring).equals = function (other) {
@@ -11732,18 +11979,18 @@ protoOf(RuleFiring).equals = function (other) {
     return true;
   if (!(other instanceof RuleFiring))
     return false;
-  if (!(this.r25_1 === other.r25_1))
+  if (!(this.a26_1 === other.a26_1))
     return false;
-  if (!equals(this.s25_1, other.s25_1))
+  if (!equals(this.b26_1, other.b26_1))
     return false;
-  if (!(this.t25_1 === other.t25_1))
+  if (!(this.c26_1 === other.c26_1))
     return false;
-  if (!(this.u25_1 === other.u25_1))
+  if (!(this.d26_1 === other.d26_1))
     return false;
   return true;
 };
 function todayParts($this) {
-  var day = ensureNotNull(isoDay_0($this.v25_1.y24_1));
+  var day = ensureNotNull(isoDay_0($this.e26_1.h25_1));
   return to(day.j1b_1, day.m1b().j2_1 + 1 | 0);
 }
 function Calendar$onBuild$lambda(it) {
@@ -11753,19 +12000,19 @@ function day$h(entry, paid, holiday, field) {
   return entry == null ? 0.0 : hoursOf_0(entry, field, paid, holiday);
 }
 function Calendar$walk$slambda(this$0, $from, $forward, resultContinuation) {
-  this.q26_1 = this$0;
-  this.r26_1 = $from;
-  this.s26_1 = $forward;
+  this.z26_1 = this$0;
+  this.a27_1 = $from;
+  this.b27_1 = $forward;
   CoroutineImpl.call(this, resultContinuation);
 }
-protoOf(Calendar$walk$slambda).w26 = function ($this$sequence, $completion) {
-  var tmp = this.x26($this$sequence, $completion);
+protoOf(Calendar$walk$slambda).f27 = function ($this$sequence, $completion) {
+  var tmp = this.g27($this$sequence, $completion);
   tmp.k8_1 = Unit_instance;
   tmp.l8_1 = null;
   return tmp.q8();
 };
 protoOf(Calendar$walk$slambda).d9 = function (p1, $completion) {
-  return this.w26(p1 instanceof SequenceScope ? p1 : THROW_CCE(), $completion);
+  return this.f27(p1 instanceof SequenceScope ? p1 : THROW_CCE(), $completion);
 };
 protoOf(Calendar$walk$slambda).q8 = function () {
   var suspendResult = this.k8_1;
@@ -11775,7 +12022,7 @@ protoOf(Calendar$walk$slambda).q8 = function () {
       switch (tmp) {
         case 0:
           this.j8_1 = 3;
-          var tmp0_elvis_lhs = this.q26_1.b26_1.w1(this.r26_1);
+          var tmp0_elvis_lhs = this.z26_1.k26_1.w1(this.a27_1);
           var tmp_0;
           if (tmp0_elvis_lhs == null) {
             return Unit_instance;
@@ -11785,26 +12032,26 @@ protoOf(Calendar$walk$slambda).q8 = function () {
 
           var at = tmp_0;
           var tmp_1 = this;
-          var tmp1_elvis_lhs = this.q26_1.b26_1.w1(this.s26_1 ? this.q26_1.d26_1 : this.q26_1.c26_1);
-          tmp_1.v26_1 = tmp1_elvis_lhs == null ? this.s26_1 ? this.q26_1.a26_1.l() - 1 | 0 : 0 : tmp1_elvis_lhs;
-          this.u26_1 = at + (this.s26_1 ? 1 : -1) | 0;
+          var tmp1_elvis_lhs = this.z26_1.k26_1.w1(this.b27_1 ? this.z26_1.m26_1 : this.z26_1.l26_1);
+          tmp_1.e27_1 = tmp1_elvis_lhs == null ? this.b27_1 ? this.z26_1.j26_1.l() - 1 | 0 : 0 : tmp1_elvis_lhs;
+          this.d27_1 = at + (this.b27_1 ? 1 : -1) | 0;
           this.i8_1 = 1;
           continue $sm;
         case 1:
-          if (!(this.s26_1 ? this.u26_1 <= this.v26_1 : this.u26_1 >= this.v26_1)) {
+          if (!(this.b27_1 ? this.d27_1 <= this.e27_1 : this.d27_1 >= this.e27_1)) {
             this.i8_1 = 4;
             continue $sm;
           }
 
           this.i8_1 = 2;
-          suspendResult = this.t26_1.kf(this.q26_1.y26(this.q26_1.a26_1.m(this.u26_1)), this);
+          suspendResult = this.c27_1.kf(this.z26_1.h27(this.z26_1.j26_1.m(this.d27_1)), this);
           if (suspendResult === get_COROUTINE_SUSPENDED()) {
             return suspendResult;
           }
 
           continue $sm;
         case 2:
-          this.u26_1 = this.u26_1 + (this.s26_1 ? 1 : -1) | 0;
+          this.d27_1 = this.d27_1 + (this.b27_1 ? 1 : -1) | 0;
           this.i8_1 = 1;
           continue $sm;
         case 3:
@@ -11823,15 +12070,15 @@ protoOf(Calendar$walk$slambda).q8 = function () {
     }
    while (true);
 };
-protoOf(Calendar$walk$slambda).x26 = function ($this$sequence, completion) {
-  var i = new Calendar$walk$slambda(this.q26_1, this.r26_1, this.s26_1, completion);
-  i.t26_1 = $this$sequence;
+protoOf(Calendar$walk$slambda).g27 = function ($this$sequence, completion) {
+  var i = new Calendar$walk$slambda(this.z26_1, this.a27_1, this.b27_1, completion);
+  i.c27_1 = $this$sequence;
   return i;
 };
 function Calendar$walk$slambda_0(this$0, $from, $forward, resultContinuation) {
   var i = new Calendar$walk$slambda(this$0, $from, $forward, resultContinuation);
   return constructCallableReference(function ($this$sequence, $completion) {
-    return i.w26($this$sequence, $completion);
+    return i.f27($this$sequence, $completion);
   }, 1);
 }
 function balance$scale(row, value) {
@@ -11840,92 +12087,92 @@ function balance$scale(row, value) {
     tmp = null;
   } else {
     // Inline function 'kotlin.let' call
-    tmp = row.m20_1 ? value / 10.0 : value;
+    tmp = row.v20_1 ? value / 10.0 : value;
   }
   return tmp;
 }
 function Calendar(data) {
-  this.v25_1 = data;
-  this.w25_1 = HashMap_init_$Create$();
-  this.x25_1 = HashMap_init_$Create$();
-  this.y25_1 = HashMap_init_$Create$();
-  this.z25_1 = HashMap_init_$Create$();
-  this.a26_1 = ArrayList_init_$Create$();
-  this.b26_1 = HashMap_init_$Create$();
+  this.e26_1 = data;
+  this.f26_1 = HashMap_init_$Create$();
+  this.g26_1 = HashMap_init_$Create$();
+  this.h26_1 = HashMap_init_$Create$();
+  this.i26_1 = HashMap_init_$Create$();
+  this.j26_1 = ArrayList_init_$Create$();
+  this.k26_1 = HashMap_init_$Create$();
   var tmp = this;
-  tmp.e26_1 = Calendar$onBuild$lambda;
+  tmp.n26_1 = Calendar$onBuild$lambda;
   var tmp_0 = this;
-  var tmp0_elvis_lhs = this.v25_1.v24_1;
-  tmp_0.f26_1 = tmp0_elvis_lhs == null ? Contract_PARTTIME_getInstance() : tmp0_elvis_lhs;
+  var tmp0_elvis_lhs = this.e26_1.e25_1;
+  tmp_0.o26_1 = tmp0_elvis_lhs == null ? Contract_PARTTIME_getInstance() : tmp0_elvis_lhs;
   var tmp_1 = this;
-  var tmp0_elvis_lhs_0 = this.v25_1.w24_1;
-  tmp_1.g26_1 = tmp0_elvis_lhs_0 == null ? emptyMap() : tmp0_elvis_lhs_0;
+  var tmp0_elvis_lhs_0 = this.e26_1.f25_1;
+  tmp_1.p26_1 = tmp0_elvis_lhs_0 == null ? emptyMap() : tmp0_elvis_lhs_0;
   var tmp_2 = this;
-  var tmp0_elvis_lhs_1 = this.v25_1.u24_1;
-  tmp_2.h26_1 = tmp0_elvis_lhs_1 == null ? emptyList() : tmp0_elvis_lhs_1;
-  var keys = sorted(this.v25_1.s24_1.x1());
+  var tmp0_elvis_lhs_1 = this.e26_1.d25_1;
+  tmp_2.q26_1 = tmp0_elvis_lhs_1 == null ? emptyList() : tmp0_elvis_lhs_1;
+  var keys = sorted(this.e26_1.b25_1.x1());
   var tmp_3 = this;
   var tmp_4;
   var tmp_5;
   // Inline function 'kotlin.collections.isNotEmpty' call
   if (!keys.r()) {
-    tmp_5 = compareTo(keys.m(0), this.v25_1.y24_1) < 0;
+    tmp_5 = compareTo(keys.m(0), this.e26_1.h25_1) < 0;
   } else {
     tmp_5 = false;
   }
   if (tmp_5) {
     tmp_4 = keys.m(0);
   } else {
-    tmp_4 = shift(this.v25_1.y24_1, -365);
+    tmp_4 = shift(this.e26_1.h25_1, -365);
   }
-  tmp_3.c26_1 = tmp_4;
+  tmp_3.l26_1 = tmp_4;
   var tmp_6 = this;
   var tmp_7;
   var tmp_8;
   // Inline function 'kotlin.collections.isNotEmpty' call
   if (!keys.r()) {
-    tmp_8 = compareTo(last(keys), this.v25_1.y24_1) > 0;
+    tmp_8 = compareTo(last(keys), this.e26_1.h25_1) > 0;
   } else {
     tmp_8 = false;
   }
   if (tmp_8) {
     tmp_7 = last(keys);
   } else {
-    tmp_7 = this.v25_1.y24_1;
+    tmp_7 = this.e26_1.h25_1;
   }
-  tmp_6.d26_1 = tmp_7;
-  var tmp0_elvis_lhs_2 = this.v25_1.z24_1;
+  tmp_6.m26_1 = tmp_7;
+  var tmp0_elvis_lhs_2 = this.e26_1.i25_1;
   var margin = tmp0_elvis_lhs_2 == null ? 800 : tmp0_elvis_lhs_2;
-  var stop = utcOf(shift(this.d26_1, margin));
-  var time = utcOf(shift(this.c26_1, -margin | 0));
+  var stop = utcOf(shift(this.m26_1, margin));
+  var time = utcOf(shift(this.l26_1, -margin | 0));
   while (compare(time, stop) <= 0) {
     var date = keyOfDay(time);
-    var tmp0 = this.b26_1;
+    var tmp0 = this.k26_1;
     // Inline function 'kotlin.collections.set' call
-    var value = this.a26_1.l();
+    var value = this.j26_1.l();
     tmp0.f2(date, value);
     // Inline function 'kotlin.collections.plusAssign' call
-    this.a26_1.h(date);
+    this.j26_1.h(date);
     // Inline function 'kotlin.Long.plus' call
     var this_0 = time;
     time = add(this_0, fromInt(1));
   }
 }
-protoOf(Calendar).y26 = function (date) {
-  var tmp0_safe_receiver = this.w25_1.w1(date);
+protoOf(Calendar).h27 = function (date) {
+  var tmp0_safe_receiver = this.f26_1.w1(date);
   if (tmp0_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
     return tmp0_safe_receiver;
   }
-  var entry = this.v25_1.s24_1.w1(date);
-  var contract = contractForMonth(this.f26_1, take_0(date, 7), this.g26_1);
+  var entry = this.e26_1.b25_1.w1(date);
+  var contract = contractForMonth(this.o26_1, take_0(date, 7), this.p26_1);
   var paid = contractRules(contract).c1v_1;
   var shiftEntry = equals(entry == null ? null : entry.u1p_1, DayKind_LAVORO_getInstance());
-  var extra = dayExtra(entry, this.f26_1, this.g26_1, this.v25_1.s24_1.y1());
+  var extra = dayExtra(entry, this.o26_1, this.p26_1, this.e26_1.b25_1.y1());
   var work = shiftEntry && netWorkedMinutes(ensureNotNull(entry), paid) > 0;
-  var holiday = isHoliday(date, this.h26_1);
+  var holiday = isHoliday(date, this.q26_1);
   var parts = work ? splitParts(ensureNotNull(entry)) : null;
   var tmp = to('date', date);
   var tmp_0 = to('weekday', d(weekdayOf_0(date)));
@@ -11991,10 +12238,10 @@ protoOf(Calendar).y26 = function (date) {
   var tmp_37 = to('altro', day$h(entry, paid, holiday, HourField_ALTRO_getInstance()));
   var tmp16_elvis_lhs = entry == null ? null : entry.k1q_1;
   var tmp_38 = to('altroName', tmp16_elvis_lhs == null ? '' : tmp16_elvis_lhs);
-  var tmp_39 = to('child', childName(entry, numberToInt(day$h(entry, paid, holiday, HourField_CONGEDO_getInstance())), this.v25_1.a25_1));
+  var tmp_39 = to('child', childName(entry, numberToInt(day$h(entry, paid, holiday, HourField_CONGEDO_getInstance())), this.e26_1.j25_1));
   var tmp_40 = to('holiday', holiday);
-  var tmp_41 = to('holidayName', holiday ? holidayLabel(date, this.h26_1) : '');
-  var tmp17_safe_receiver = this.v25_1.t24_1;
+  var tmp_41 = to('holidayName', holiday ? holidayLabel(date, this.q26_1) : '');
+  var tmp17_safe_receiver = this.e26_1.c25_1;
   var tmp18_safe_receiver = tmp17_safe_receiver == null ? null : tmp17_safe_receiver.w1(date);
   var tmp_42;
   if (tmp18_safe_receiver == null) {
@@ -12021,25 +12268,25 @@ protoOf(Calendar).y26 = function (date) {
   var fields = linkedMapOf([tmp, tmp_0, tmp_1, tmp_2, tmp_3, tmp_4, tmp_5, tmp_6, tmp_7, tmp_8, tmp_10, tmp_11, tmp_12, tmp_13, tmp_15, tmp_17, tmp_18, tmp_19, tmp_20, tmp_21, tmp_22, tmp_23, tmp_24, tmp_25, tmp_26, tmp_27, tmp_28, tmp_29, tmp_30, tmp_31, tmp_32, tmp_33, tmp_34, tmp_35, tmp_36, tmp_37, tmp_38, tmp_39, tmp_40, tmp_41, to('notes', splitNotes(tmp21_elvis_lhs == null ? '' : tmp21_elvis_lhs)), to('contract', contract.s1v_1)]);
   var view = new DayView(date, fields);
   // Inline function 'kotlin.collections.set' call
-  this.w25_1.f2(date, view);
+  this.f26_1.f2(date, view);
   return view;
 };
-protoOf(Calendar).z26 = function (from, forward) {
+protoOf(Calendar).i27 = function (from, forward) {
   return sequence(Calendar$walk$slambda_0(this, from, forward, null));
 };
-protoOf(Calendar).a27 = function (rawFrom, rawTo) {
+protoOf(Calendar).j27 = function (rawFrom, rawTo) {
   if (rawTo == null) {
-    this.e26_1(0);
+    this.n26_1(0);
     return emptyList();
   }
-  var from = compareTo(rawFrom, this.a26_1.m(0)) < 0 ? this.a26_1.m(0) : rawFrom;
-  var to = compareTo(rawTo, last(this.a26_1)) > 0 ? last(this.a26_1) : rawTo;
+  var from = compareTo(rawFrom, this.j26_1.m(0)) < 0 ? this.j26_1.m(0) : rawFrom;
+  var to = compareTo(rawTo, last(this.j26_1)) > 0 ? last(this.j26_1) : rawTo;
   if (compareTo(to, from) < 0)
     return emptyList();
-  var start = this.b26_1.w1(from);
-  var end = this.b26_1.w1(to);
+  var start = this.k26_1.w1(from);
+  var end = this.k26_1.w1(to);
   if (!(start == null) && !(end == null)) {
-    this.e26_1((end - start | 0) + 1 | 0);
+    this.n26_1((end - start | 0) + 1 | 0);
     // Inline function 'kotlin.collections.map' call
     var this_0 = numberRangeToNumber(start, end);
     // Inline function 'kotlin.collections.mapTo' call
@@ -12051,7 +12298,7 @@ protoOf(Calendar).a27 = function (rawFrom, rawTo) {
         var item = inductionVariable;
         inductionVariable = inductionVariable + 1 | 0;
         var it = item;
-        var tmp$ret$2 = this.y26(this.a26_1.m(it));
+        var tmp$ret$2 = this.h27(this.j26_1.m(it));
         destination.h(tmp$ret$2);
       }
        while (!(item === last_0));
@@ -12062,62 +12309,62 @@ protoOf(Calendar).a27 = function (rawFrom, rawTo) {
   var guard = 0;
   while (compareTo(date, to) <= 0 && guard < 5000) {
     // Inline function 'kotlin.collections.plusAssign' call
-    var element = this.y26(date);
+    var element = this.h27(date);
     list.h(element);
     date = shift(date, 1);
     guard = guard + 1 | 0;
   }
-  this.e26_1(list.l());
+  this.n26_1(list.l());
   return list;
 };
-protoOf(Calendar).b27 = function (kind, date) {
-  var start = startOf_0(kind.k25_1, date);
-  var key = kind.k25_1 + ':' + start;
-  var tmp0_safe_receiver = this.x25_1.w1(key);
+protoOf(Calendar).k27 = function (kind, date) {
+  var start = startOf_0(kind.t25_1, date);
+  var key = kind.t25_1 + ':' + start;
+  var tmp0_safe_receiver = this.g26_1.w1(key);
   if (tmp0_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
     return tmp0_safe_receiver;
   }
-  var end = endOf_0(kind.k25_1, date);
-  var view = new PeriodView(kind, start, end, this.a27(start, end));
+  var end = endOf_0(kind.t25_1, date);
+  var view = new PeriodView(kind, start, end, this.j27(start, end));
   // Inline function 'kotlin.collections.set' call
-  this.x25_1.f2(key, view);
+  this.g26_1.f2(key, view);
   return view;
 };
-protoOf(Calendar).c27 = function (kind, from, to) {
+protoOf(Calendar).l27 = function (kind, from, to) {
   if (kind.equals(RulePeriod_DAY_getInstance()))
     return emptyList();
-  var key = kind.k25_1 + ':' + from + ':' + (to == null ? 'undefined' : to);
-  var tmp1_safe_receiver = this.y25_1.w1(key);
+  var key = kind.t25_1 + ':' + from + ':' + (to == null ? 'undefined' : to);
+  var tmp1_safe_receiver = this.h26_1.w1(key);
   if (tmp1_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
-    this.e26_1(tmp1_safe_receiver.l());
+    this.n26_1(tmp1_safe_receiver.l());
     return tmp1_safe_receiver;
   }
   var list = ArrayList_init_$Create$();
   if (!(to == null)) {
-    var date = startOf_0(kind.k25_1, from);
+    var date = startOf_0(kind.t25_1, from);
     var guard = 0;
     while (compareTo(date, to) <= 0 && guard < 5000) {
-      var view = this.b27(kind, date);
+      var view = this.k27(kind, date);
       // Inline function 'kotlin.collections.plusAssign' call
       list.h(view);
-      date = shift(view.f27_1, kind.equals(RulePeriod_WEEKEND_getInstance()) ? 6 : 1);
+      date = shift(view.o27_1, kind.equals(RulePeriod_WEEKEND_getInstance()) ? 6 : 1);
       guard = guard + 1 | 0;
     }
   }
   // Inline function 'kotlin.collections.set' call
-  this.y25_1.f2(key, list);
-  this.e26_1(list.l());
+  this.h26_1.f2(key, list);
+  this.n26_1(list.l());
   return list;
 };
-protoOf(Calendar).i27 = function (from, to_0) {
+protoOf(Calendar).r27 = function (from, to_0) {
   var key = from + ':' + to_0;
-  var tmp0_safe_receiver = this.z25_1.w1(key);
+  var tmp0_safe_receiver = this.i26_1.w1(key);
   if (tmp0_safe_receiver == null)
     null;
   else {
@@ -12125,7 +12372,7 @@ protoOf(Calendar).i27 = function (from, to_0) {
     return tmp0_safe_receiver;
   }
   // Inline function 'kotlin.collections.filter' call
-  var tmp0 = this.v25_1.s24_1.y1();
+  var tmp0 = this.e26_1.b25_1.y1();
   // Inline function 'kotlin.collections.filterTo' call
   var destination = ArrayList_init_$Create$();
   var _iterator__ex2g4s = tmp0.i();
@@ -12136,7 +12383,7 @@ protoOf(Calendar).i27 = function (from, to_0) {
     }
   }
   var list = destination;
-  var summary = summarize(list, this.h26_1, this.f26_1, this.g26_1, this.v25_1.s24_1.y1());
+  var summary = summarize(list, this.q26_1, this.o26_1, this.p26_1, this.e26_1.b25_1.y1());
   var fields = LinkedHashMap_init_$Create$_0();
   // Inline function 'kotlin.collections.iterator' call
   var _iterator__ex2g4s_0 = toJson_1(summary).w().i();
@@ -12183,17 +12430,17 @@ protoOf(Calendar).i27 = function (from, to_0) {
   fields.f2('ferie', value_2);
   var ledger = new Rec(fields);
   // Inline function 'kotlin.collections.set' call
-  this.z25_1.f2(key, ledger);
+  this.i26_1.f2(key, ledger);
   return ledger;
 };
-protoOf(Calendar).j27 = function (date) {
-  return contractRules(contractForMonth(this.f26_1, take_0(date, 7), this.g26_1)).c1v_1;
+protoOf(Calendar).s27 = function (date) {
+  return contractRules(contractForMonth(this.o26_1, take_0(date, 7), this.p26_1)).c1v_1;
 };
-protoOf(Calendar).k27 = function (from, to, name) {
+protoOf(Calendar).t27 = function (from, to, name) {
   // Inline function 'kotlin.text.lowercase' call
   // Inline function 'kotlin.js.asDynamic' call
   var wanted = jsTrimmed(name).toLowerCase();
-  var tmp = this.i27(from, to).l27_1.w1('namedMinutes');
+  var tmp = this.r27(from, to).u27_1.w1('namedMinutes');
   var list = (!(tmp == null) ? isInterface(tmp, KtList) : false) ? tmp : THROW_CCE();
   // Inline function 'kotlin.collections.filter' call
   // Inline function 'kotlin.collections.filterTo' call
@@ -12201,7 +12448,7 @@ protoOf(Calendar).k27 = function (from, to, name) {
   var _iterator__ex2g4s = list.i();
   while (_iterator__ex2g4s.j()) {
     var element = _iterator__ex2g4s.k();
-    var tmp_0 = element.l27_1.w1('name');
+    var tmp_0 = element.u27_1.w1('name');
     // Inline function 'kotlin.text.lowercase' call
     // Inline function 'kotlin.js.asDynamic' call
     if (((!(tmp_0 == null) ? typeof tmp_0 === 'string' : false) ? tmp_0 : THROW_CCE()).toLowerCase() === wanted) {
@@ -12214,21 +12461,21 @@ protoOf(Calendar).k27 = function (from, to, name) {
   while (_iterator__ex2g4s_0.j()) {
     var element_0 = _iterator__ex2g4s_0.k();
     var sum = accumulator;
-    var tmp_1 = element_0.l27_1.w1('minutes');
+    var tmp_1 = element_0.u27_1.w1('minutes');
     accumulator = sum + ((!(tmp_1 == null) ? typeof tmp_1 === 'number' : false) ? tmp_1 : THROW_CCE());
   }
   return accumulator;
 };
-protoOf(Calendar).m27 = function (year) {
+protoOf(Calendar).v27 = function (year) {
   var _destruct__k2r9zo = todayParts(this);
   var ty = _destruct__k2r9zo.pe();
   var tm = _destruct__k2r9zo.qe();
-  var tmp0_safe_receiver = this.v25_1.x24_1;
+  var tmp0_safe_receiver = this.e26_1.g25_1;
   var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.w1(year.toString());
-  var q = resolveQuota(tmp1_elvis_lhs == null ? get_EMPTY_QUOTA() : tmp1_elvis_lhs, year, this.f26_1, ty, tm, this.g26_1);
-  return new Rec(linkedMapOf([to('auto', q.x1z_1), to('months', d(q.y1z_1)), to('ferieTenths', d_0(q.z1z_1)), to('ferieMatured', d_0(q.a20_1)), to('permessoMinutes', d_0(q.b20_1)), to('permessoMatured', d_0(q.c20_1)), to('exFestivitaMinutes', d_0(q.d20_1)), to('exFestivitaMatured', d_0(q.e20_1)), to('bancaOreMinutes', d_0(q.f20_1)), to('assembleaMinutes', d_0(q.g20_1))]));
+  var q = resolveQuota(tmp1_elvis_lhs == null ? get_EMPTY_QUOTA() : tmp1_elvis_lhs, year, this.o26_1, ty, tm, this.p26_1);
+  return new Rec(linkedMapOf([to('auto', q.g20_1), to('months', d(q.h20_1)), to('ferieTenths', d_0(q.i20_1)), to('ferieMatured', d_0(q.j20_1)), to('permessoMinutes', d_0(q.k20_1)), to('permessoMatured', d_0(q.l20_1)), to('exFestivitaMinutes', d_0(q.m20_1)), to('exFestivitaMatured', d_0(q.n20_1)), to('bancaOreMinutes', d_0(q.o20_1)), to('assembleaMinutes', d_0(q.p20_1))]));
 };
-protoOf(Calendar).n27 = function (year, month) {
+protoOf(Calendar).w27 = function (year, month) {
   var _destruct__k2r9zo = todayParts(this);
   var ty = _destruct__k2r9zo.pe();
   var tm = _destruct__k2r9zo.qe();
@@ -12238,7 +12485,7 @@ protoOf(Calendar).n27 = function (year, month) {
   var b_0 = Math.min(11, b);
   var monthIndex = Math.max(0, b_0);
   // Inline function 'kotlin.collections.filter' call
-  var tmp0 = this.v25_1.s24_1.y1();
+  var tmp0 = this.e26_1.b25_1.y1();
   // Inline function 'kotlin.collections.filterTo' call
   var destination = ArrayList_init_$Create$();
   var _iterator__ex2g4s = tmp0.i();
@@ -12259,36 +12506,36 @@ protoOf(Calendar).n27 = function (year, month) {
       destination_0.h(element_0);
     }
   }
-  var used = summarize(destination_0, this.h26_1, this.f26_1, this.g26_1, this.v25_1.s24_1.y1());
-  var whole = summarize(ofYear, this.h26_1, this.f26_1, this.g26_1, this.v25_1.s24_1.y1());
-  var tmp1_safe_receiver = this.v25_1.x24_1;
+  var used = summarize(destination_0, this.q26_1, this.o26_1, this.p26_1, this.e26_1.b25_1.y1());
+  var whole = summarize(ofYear, this.q26_1, this.o26_1, this.p26_1, this.e26_1.b25_1.y1());
+  var tmp1_safe_receiver = this.e26_1.g25_1;
   var tmp2_elvis_lhs = tmp1_safe_receiver == null ? null : tmp1_safe_receiver.w1(year.toString());
-  var rows = monthBalanceNumbers(year, monthIndex, used, whole, this.f26_1, tmp2_elvis_lhs == null ? get_EMPTY_QUOTA() : tmp2_elvis_lhs, this.g26_1);
+  var rows = monthBalanceNumbers(year, monthIndex, used, whole, this.o26_1, tmp2_elvis_lhs == null ? get_EMPTY_QUOTA() : tmp2_elvis_lhs, this.p26_1);
   var out = LinkedHashMap_init_$Create$_0();
   var _iterator__ex2g4s_1 = rows.i();
   while (_iterator__ex2g4s_1.j()) {
     var row = _iterator__ex2g4s_1.k();
-    var tmp2 = row.l20_1.w1z_1 + 'Matured';
+    var tmp2 = row.u20_1.f20_1 + 'Matured';
     // Inline function 'kotlin.collections.set' call
-    var value = balance$scale(row, row.n20_1);
+    var value = balance$scale(row, row.w20_1);
     out.f2(tmp2, value);
-    var tmp2_0 = row.l20_1.w1z_1 + 'Used';
+    var tmp2_0 = row.u20_1.f20_1 + 'Used';
     // Inline function 'kotlin.collections.set' call
-    var value_0 = balance$scale(row, row.o20_1);
+    var value_0 = balance$scale(row, row.x20_1);
     out.f2(tmp2_0, value_0);
-    var tmp2_1 = row.l20_1.w1z_1 + 'Left';
+    var tmp2_1 = row.u20_1.f20_1 + 'Left';
     // Inline function 'kotlin.collections.set' call
-    var value_1 = balance$scale(row, row.p20_1);
+    var value_1 = balance$scale(row, row.y20_1);
     out.f2(tmp2_1, value_1);
   }
   return new Rec(out);
 };
-protoOf(Calendar).o27 = function (date) {
-  var c = comportoCount(this.v25_1.s24_1.y1(), date);
+protoOf(Calendar).x27 = function (date) {
+  var c = comportoCount(this.e26_1.b25_1.y1(), date);
   return new Rec(linkedMapOf([to('start', c.n1p_1), to('end', c.o1p_1), to('days', d(c.p1p_1)), to('episodeStart', c.q1p_1)]));
 };
-protoOf(Calendar).p27 = function (date, name) {
-  var settings = readParentalLeave(this.v25_1.a25_1);
+protoOf(Calendar).y27 = function (date, name) {
+  var settings = readParentalLeave(this.e26_1.j25_1);
   if (settings.t1q_1.r())
     return null;
   var tmp;
@@ -12324,7 +12571,7 @@ protoOf(Calendar).p27 = function (date, name) {
   }
   var tmp1_elvis_lhs = tmp_0;
   var child = tmp1_elvis_lhs == null ? settings.t1q_1.m(0) : tmp1_elvis_lhs;
-  var year = sickChildYear(settings.t1q_1, child, this.v25_1.s24_1, numberToInt(jsNumberOf(take_0(date, 4))), date);
+  var year = sickChildYear(settings.t1q_1, child, this.e26_1.b25_1, numberToInt(jsNumberOf(take_0(date, 4))), date);
   var tmp_1 = to('days', d(year.a1s_1.l()));
   var tmp_2 = to('counted', d(year.b1s_1));
   var tmp_3 = to('countedToday', d(year.c1s_1));
@@ -12342,12 +12589,12 @@ protoOf(Calendar).p27 = function (date, name) {
   }
   return new Rec(linkedMapOf([tmp_1, tmp_2, tmp_3, tmp_4, to('left', tmp_5), to('over', d(year.h1s_1)), to('late', d(year.g1s_1)), to('freeUntil', year.e1s_1), to('until', year.f1s_1)]));
 };
-protoOf(Calendar).q27 = function (date, name) {
-  var settings = readParentalLeave(this.v25_1.a25_1);
+protoOf(Calendar).z27 = function (date, name) {
+  var settings = readParentalLeave(this.e26_1.j25_1);
   if (!settings.p1q_1 || settings.t1q_1.r())
     return null;
-  var tmp0_elvis_lhs = this.v25_1.w24_1;
-  var results = parentalLeave(settings, new LeaveData(this.v25_1.s24_1, this.f26_1, tmp0_elvis_lhs == null ? emptyMap() : tmp0_elvis_lhs, date));
+  var tmp0_elvis_lhs = this.e26_1.f25_1;
+  var results = parentalLeave(settings, new LeaveData(this.e26_1.b25_1, this.o26_1, tmp0_elvis_lhs == null ? emptyMap() : tmp0_elvis_lhs, date));
   var tmp;
   if (name == null) {
     tmp = null;
@@ -12409,41 +12656,41 @@ function Rule(id, enabled, request, title, each, whenExpr, edge, timing, on, off
   offsetDays = offsetDays === VOID ? null : offsetDays;
   values = values === VOID ? null : values;
   v = v === VOID ? null : v;
-  this.r27_1 = id;
-  this.s27_1 = enabled;
-  this.t27_1 = request;
-  this.u27_1 = title;
-  this.v27_1 = each;
-  this.w27_1 = whenExpr;
-  this.x27_1 = edge;
-  this.y27_1 = timing;
-  this.z27_1 = on;
-  this.a28_1 = offsetDays;
-  this.b28_1 = time;
-  this.c28_1 = message;
-  this.d28_1 = values;
-  this.e28_1 = created;
-  this.f28_1 = v;
+  this.a28_1 = id;
+  this.b28_1 = enabled;
+  this.c28_1 = request;
+  this.d28_1 = title;
+  this.e28_1 = each;
+  this.f28_1 = whenExpr;
+  this.g28_1 = edge;
+  this.h28_1 = timing;
+  this.i28_1 = on;
+  this.j28_1 = offsetDays;
+  this.k28_1 = time;
+  this.l28_1 = message;
+  this.m28_1 = values;
+  this.n28_1 = created;
+  this.o28_1 = v;
 }
 protoOf(Rule).toString = function () {
-  return 'Rule(id=' + this.r27_1 + ', enabled=' + this.s27_1 + ', request=' + this.t27_1 + ', title=' + this.u27_1 + ', each=' + this.v27_1.toString() + ', whenExpr=' + toString_1(this.w27_1) + ', edge=' + this.x27_1 + ', timing=' + this.y27_1 + ', on=' + toString_2(this.z27_1) + ', offsetDays=' + this.a28_1 + ', time=' + this.b28_1 + ', message=' + this.c28_1 + ', values=' + toString_2(this.d28_1) + ', created=' + this.e28_1 + ', v=' + this.f28_1 + ')';
+  return 'Rule(id=' + this.a28_1 + ', enabled=' + this.b28_1 + ', request=' + this.c28_1 + ', title=' + this.d28_1 + ', each=' + this.e28_1.toString() + ', whenExpr=' + toString_1(this.f28_1) + ', edge=' + this.g28_1 + ', timing=' + this.h28_1 + ', on=' + toString_2(this.i28_1) + ', offsetDays=' + this.j28_1 + ', time=' + this.k28_1 + ', message=' + this.l28_1 + ', values=' + toString_2(this.m28_1) + ', created=' + this.n28_1 + ', v=' + this.o28_1 + ')';
 };
 protoOf(Rule).hashCode = function () {
-  var result = getStringHashCode(this.r27_1);
-  result = imul(result, 31) + getBooleanHashCode(this.s27_1) | 0;
-  result = imul(result, 31) + getStringHashCode(this.t27_1) | 0;
-  result = imul(result, 31) + getStringHashCode(this.u27_1) | 0;
-  result = imul(result, 31) + this.v27_1.hashCode() | 0;
-  result = imul(result, 31) + hashCode(this.w27_1) | 0;
-  result = imul(result, 31) + (this.x27_1 == null ? 0 : getBooleanHashCode(this.x27_1)) | 0;
-  result = imul(result, 31) + (this.y27_1 == null ? 0 : getStringHashCode(this.y27_1)) | 0;
-  result = imul(result, 31) + (this.z27_1 == null ? 0 : hashCode(this.z27_1)) | 0;
-  result = imul(result, 31) + (this.a28_1 == null ? 0 : this.a28_1) | 0;
-  result = imul(result, 31) + getStringHashCode(this.b28_1) | 0;
+  var result = getStringHashCode(this.a28_1);
+  result = imul(result, 31) + getBooleanHashCode(this.b28_1) | 0;
   result = imul(result, 31) + getStringHashCode(this.c28_1) | 0;
-  result = imul(result, 31) + (this.d28_1 == null ? 0 : hashCode(this.d28_1)) | 0;
-  result = imul(result, 31) + getStringHashCode(this.e28_1) | 0;
-  result = imul(result, 31) + (this.f28_1 == null ? 0 : this.f28_1) | 0;
+  result = imul(result, 31) + getStringHashCode(this.d28_1) | 0;
+  result = imul(result, 31) + this.e28_1.hashCode() | 0;
+  result = imul(result, 31) + hashCode(this.f28_1) | 0;
+  result = imul(result, 31) + (this.g28_1 == null ? 0 : getBooleanHashCode(this.g28_1)) | 0;
+  result = imul(result, 31) + (this.h28_1 == null ? 0 : getStringHashCode(this.h28_1)) | 0;
+  result = imul(result, 31) + (this.i28_1 == null ? 0 : hashCode(this.i28_1)) | 0;
+  result = imul(result, 31) + (this.j28_1 == null ? 0 : this.j28_1) | 0;
+  result = imul(result, 31) + getStringHashCode(this.k28_1) | 0;
+  result = imul(result, 31) + getStringHashCode(this.l28_1) | 0;
+  result = imul(result, 31) + (this.m28_1 == null ? 0 : hashCode(this.m28_1)) | 0;
+  result = imul(result, 31) + getStringHashCode(this.n28_1) | 0;
+  result = imul(result, 31) + (this.o28_1 == null ? 0 : this.o28_1) | 0;
   return result;
 };
 protoOf(Rule).equals = function (other) {
@@ -12451,69 +12698,69 @@ protoOf(Rule).equals = function (other) {
     return true;
   if (!(other instanceof Rule))
     return false;
-  if (!(this.r27_1 === other.r27_1))
-    return false;
-  if (!(this.s27_1 === other.s27_1))
-    return false;
-  if (!(this.t27_1 === other.t27_1))
-    return false;
-  if (!(this.u27_1 === other.u27_1))
-    return false;
-  if (!this.v27_1.equals(other.v27_1))
-    return false;
-  if (!equals(this.w27_1, other.w27_1))
-    return false;
-  if (!(this.x27_1 == other.x27_1))
-    return false;
-  if (!(this.y27_1 == other.y27_1))
-    return false;
-  if (!equals(this.z27_1, other.z27_1))
-    return false;
-  if (!(this.a28_1 == other.a28_1))
+  if (!(this.a28_1 === other.a28_1))
     return false;
   if (!(this.b28_1 === other.b28_1))
     return false;
   if (!(this.c28_1 === other.c28_1))
     return false;
-  if (!equals(this.d28_1, other.d28_1))
+  if (!(this.d28_1 === other.d28_1))
     return false;
-  if (!(this.e28_1 === other.e28_1))
+  if (!this.e28_1.equals(other.e28_1))
     return false;
-  if (!(this.f28_1 == other.f28_1))
+  if (!equals(this.f28_1, other.f28_1))
+    return false;
+  if (!(this.g28_1 == other.g28_1))
+    return false;
+  if (!(this.h28_1 == other.h28_1))
+    return false;
+  if (!equals(this.i28_1, other.i28_1))
+    return false;
+  if (!(this.j28_1 == other.j28_1))
+    return false;
+  if (!(this.k28_1 === other.k28_1))
+    return false;
+  if (!(this.l28_1 === other.l28_1))
+    return false;
+  if (!equals(this.m28_1, other.m28_1))
+    return false;
+  if (!(this.n28_1 === other.n28_1))
+    return false;
+  if (!(this.o28_1 == other.o28_1))
     return false;
   return true;
 };
 function DayView(date, fields) {
-  this.g28_1 = date;
-  this.h28_1 = fields;
+  this.p28_1 = date;
+  this.q28_1 = fields;
 }
 function PeriodView$fields$delegate$lambda(this$0) {
   return function () {
-    return linkedMapOf([to('kind', this$0.d27_1.k25_1), to('start', this$0.e27_1), to('end', this$0.f27_1), to('days', this$0.g27_1)]);
+    return linkedMapOf([to('kind', this$0.m27_1.t25_1), to('start', this$0.n27_1), to('end', this$0.o27_1), to('days', this$0.p27_1)]);
   };
 }
 function PeriodView$_get_fields_$ref_xjhhpd() {
   return constructCallableReference(function (p0) {
-    return p0.i28();
+    return p0.r28();
   }, 1, 0, 51);
 }
 function PeriodView(kind, start, end, days) {
-  this.d27_1 = kind;
-  this.e27_1 = start;
-  this.f27_1 = end;
-  this.g27_1 = days;
+  this.m27_1 = kind;
+  this.n27_1 = start;
+  this.o27_1 = end;
+  this.p27_1 = days;
   var tmp = this;
-  tmp.h27_1 = lazy(PeriodView$fields$delegate$lambda(this));
+  tmp.q27_1 = lazy(PeriodView$fields$delegate$lambda(this));
 }
-protoOf(PeriodView).i28 = function () {
-  var tmp0 = this.h27_1;
+protoOf(PeriodView).r28 = function () {
+  var tmp0 = this.q27_1;
   var tmp = KProperty1;
   // Inline function 'kotlin.getValue' call
   getPropertyCallableRef('fields', 1, tmp, PeriodView$_get_fields_$ref_xjhhpd(), null);
   return tmp0.y();
 };
 function Rec(fields) {
-  this.l27_1 = fields;
+  this.u27_1 = fields;
 }
 function shift(date, days) {
   _init_properties_Regole_kt__plhv2k();
@@ -12777,7 +13024,7 @@ function readRules(raw) {
     }
     var tmp5_elvis_lhs = tmp_13;
     var tmp_14 = tmp5_elvis_lhs == null ? '' : tmp5_elvis_lhs;
-    var tmp_15 = ensureNotNull(Companion_instance_3.h25(readRules$str(record, 'each')));
+    var tmp_15 = ensureNotNull(Companion_instance_3.q25(readRules$str(record, 'each')));
     var tmp_16 = ensureNotNull(record._v.lc('when'));
     var tmp_17;
     var tmp_18 = record._v.lc('edge');
@@ -13253,9 +13500,9 @@ function runRuleNow(rule, data) {
   _init_properties_Regole_kt__plhv2k();
   var calendar = calendarFor(data);
   var runner = new Runner(calendar);
-  var items = rule.v27_1.equals(RulePeriod_DAY_getInstance()) ? calendar.a27(calendar.c26_1, calendar.d26_1) : calendar.c27(rule.v27_1, calendar.c26_1, calendar.d26_1);
-  var whenNode = toNode(rule.w27_1);
-  var tmp0_safe_receiver = rule.z27_1;
+  var items = rule.e28_1.equals(RulePeriod_DAY_getInstance()) ? calendar.j27(calendar.l26_1, calendar.m26_1) : calendar.l27(rule.e28_1, calendar.l26_1, calendar.m26_1);
+  var whenNode = toNode(rule.f28_1);
+  var tmp0_safe_receiver = rule.i28_1;
   var tmp;
   if (tmp0_safe_receiver == null) {
     tmp = null;
@@ -13265,7 +13512,7 @@ function runRuleNow(rule, data) {
   }
   var onNode = tmp;
   // Inline function 'kotlin.collections.map' call
-  var this_0 = valueEntries(rule.d28_1);
+  var this_0 = valueEntries(rule.m28_1);
   // Inline function 'kotlin.collections.mapTo' call
   var destination = ArrayList_init_$Create$_0(collectionSizeOrDefault(this_0, 10));
   var _iterator__ex2g4s = this_0.i();
@@ -13276,37 +13523,37 @@ function runRuleNow(rule, data) {
   }
   var valueNodes = destination;
   var firings = ArrayList_init_$Create$();
-  var minutes = clock_0(rule.b28_1);
+  var minutes = clock_0(rule.k28_1);
   var before = false;
   var _iterator__ex2g4s_0 = items.i();
   $l$loop: while (_iterator__ex2g4s_0.j()) {
     var item_0 = _iterator__ex2g4s_0.k();
-    var scope = linkedMapOf([to('item', item_0), to('today', data.y24_1)]);
-    var now = truthy(runner.n28(whenNode, scope));
-    var fire = now && (rule.x27_1 === false || !before);
+    var scope = linkedMapOf([to('item', item_0), to('today', data.h25_1)]);
+    var now = truthy(runner.w28(whenNode, scope));
+    var fire = now && (rule.g28_1 === false || !before);
     before = now;
     if (!fire)
       continue $l$loop;
     var tmp_0;
     if (item_0 instanceof PeriodView) {
-      tmp_0 = item_0.e27_1;
+      tmp_0 = item_0.n27_1;
     } else {
-      tmp_0 = (item_0 instanceof DayView ? item_0 : THROW_CCE()).g28_1;
+      tmp_0 = (item_0 instanceof DayView ? item_0 : THROW_CCE()).p28_1;
     }
     var start = tmp_0;
     var tmp_1;
     if (item_0 instanceof PeriodView) {
-      tmp_1 = item_0.f27_1;
+      tmp_1 = item_0.o27_1;
     } else {
-      tmp_1 = (item_0 instanceof DayView ? item_0 : THROW_CCE()).g28_1;
+      tmp_1 = (item_0 instanceof DayView ? item_0 : THROW_CCE()).p28_1;
     }
     var end = tmp_1;
     var tmp_2;
     var tmp_3;
-    if (rule.z27_1 == null) {
+    if (rule.i28_1 == null) {
       tmp_3 = true;
     } else {
-      var tmp_4 = rule.z27_1;
+      var tmp_4 = rule.i28_1;
       var tmp1_safe_receiver = tmp_4 instanceof JsonPrimitive ? tmp_4 : null;
       var tmp_5;
       if (tmp1_safe_receiver == null) {
@@ -13320,7 +13567,7 @@ function runRuleNow(rule, data) {
     if (tmp_3) {
       tmp_2 = start;
     } else {
-      var tmp_6 = rule.z27_1;
+      var tmp_6 = rule.i28_1;
       var tmp2_safe_receiver = tmp_6 instanceof JsonPrimitive ? tmp_6 : null;
       var tmp_7;
       if (tmp2_safe_receiver == null) {
@@ -13332,12 +13579,12 @@ function runRuleNow(rule, data) {
       if (tmp_7 === true) {
         tmp_2 = end;
       } else {
-        tmp_2 = toDate(runner.n28(onNode, scope));
+        tmp_2 = toDate(runner.w28(onNode, scope));
       }
     }
     var date = tmp_2;
     var tmp_8 = date;
-    var tmp3_elvis_lhs = rule.a28_1;
+    var tmp3_elvis_lhs = rule.j28_1;
     date = shift(tmp_8, numberToInt(jsRound_0(tmp3_elvis_lhs == null ? 0 : tmp3_elvis_lhs)));
     var values = LinkedHashMap_init_$Create$_0();
     var _iterator__ex2g4s_1 = valueNodes.i();
@@ -13346,13 +13593,13 @@ function runRuleNow(rule, data) {
       var name = _destruct__k2r9zo.pe();
       var expr = _destruct__k2r9zo.qe();
       // Inline function 'kotlin.collections.set' call
-      var value = runner.n28(expr, scope);
+      var value = runner.w28(expr, scope);
       values.f2(name, value);
     }
     var day = ensureNotNull(isoDay_0(date));
-    var at = OraLocale_getInstance().r24(day.j1b_1, day.m1b().j2_1, day.k1b_1, minutes / 60 | 0, minutes % 60 | 0);
+    var at = OraLocale_getInstance().a25(day.j1b_1, day.m1b().j2_1, day.k1b_1, minutes / 60 | 0, minutes % 60 | 0);
     // Inline function 'kotlin.collections.plusAssign' call
-    var element = new RuleFiring(date, at, fill(rule.c28_1, values), end);
+    var element = new RuleFiring(date, at, fill(rule.l28_1, values), end);
     firings.h(element);
   }
   return firings;
@@ -13425,8 +13672,8 @@ function valueEntries(values) {
 function calendarFor(data) {
   _init_properties_Regole_kt__plhv2k();
   var now = get_sharedCalendar();
-  if (!(now == null) && now.l25_1 === data && now.m25_1 === Bands_getInstance().r1w_1)
-    return now.n25_1;
+  if (!(now == null) && now.u25_1 === data && now.v25_1 === Bands_getInstance().r1w_1)
+    return now.w25_1;
   var calendar = new Calendar(data);
   set_sharedCalendar(new Shared(data, Bands_getInstance().r1w_1, calendar));
   return calendar;
@@ -13473,11 +13720,11 @@ function lambda($this, args, scope, apply) {
     tmp = Missing_instance;
   }
   var tmp$ret$0 = tmp;
-  var list = itemsOf($this.n28(tmp$ret$0, scope));
+  var list = itemsOf($this.w28(tmp$ret$0, scope));
   return apply(list, tester($this, args, 2, scope));
 }
 function isPure($this, node, name) {
-  var tmp0_safe_receiver = $this.m28_1.w1(node);
+  var tmp0_safe_receiver = $this.v28_1.w1(node);
   if (tmp0_safe_receiver == null)
     null;
   else {
@@ -13511,12 +13758,12 @@ function isPure($this, node, name) {
   }
   var result = tmp$ret$2;
   // Inline function 'kotlin.collections.set' call
-  $this.m28_1.f2(node, result);
+  $this.v28_1.f2(node, result);
   return result;
 }
 function Runner$lambda(this$0) {
   return function (it) {
-    this$0.o28(it);
+    this$0.x28(it);
     return Unit_instance;
   };
 }
@@ -13526,7 +13773,7 @@ function run$arg(args, i) {
 function run$value(known, this$0, $scope, args, i) {
   if (!known.u1(i)) {
     // Inline function 'kotlin.collections.set' call
-    var value = this$0.n28(run$arg(args, i), $scope);
+    var value = this$0.w28(run$arg(args, i), $scope);
     known.f2(i, value);
   }
   return known.w1(i);
@@ -13729,10 +13976,10 @@ function Runner$run$lambda_8($known, this$0, $scope, $args) {
 }
 function Runner$tester$lambda(this$0, $cacheable, $body, $scope, $name) {
   return function (item) {
-    this$0.p28();
+    this$0.y28();
     var tmp;
     if ($cacheable && !(item == null) && isObject_0(item)) {
-      var tmp0 = this$0.l28_1;
+      var tmp0 = this$0.u28_1;
       // Inline function 'kotlin.collections.getOrPut' call
       var key = ensureNotNull($body);
       var value = tmp0.w1(key);
@@ -13754,7 +14001,7 @@ function Runner$tester$lambda(this$0, $cacheable, $body, $scope, $name) {
         // Inline function 'kotlin.collections.set' call
         var key_1 = $name;
         inner.f2(key_1, item);
-        var result = this$0.n28($body, inner);
+        var result = this$0.w28($body, inner);
         // Inline function 'kotlin.collections.set' call
         cache.f2(key_0, result);
         tmp_1 = result;
@@ -13765,40 +14012,40 @@ function Runner$tester$lambda(this$0, $cacheable, $body, $scope, $name) {
       // Inline function 'kotlin.collections.set' call
       var key_2 = $name;
       inner_0.f2(key_2, item);
-      tmp = this$0.n28($body, inner_0);
+      tmp = this$0.w28($body, inner_0);
     }
     return tmp;
   };
 }
 function Runner(calendar) {
-  this.j28_1 = calendar;
-  this.k28_1 = new Long(0, 0);
-  this.l28_1 = HashMap_init_$Create$();
-  this.m28_1 = HashMap_init_$Create$();
-  var tmp = this.j28_1;
-  tmp.e26_1 = Runner$lambda(this);
+  this.s28_1 = calendar;
+  this.t28_1 = new Long(0, 0);
+  this.u28_1 = HashMap_init_$Create$();
+  this.v28_1 = HashMap_init_$Create$();
+  var tmp = this.s28_1;
+  tmp.n26_1 = Runner$lambda(this);
 }
-protoOf(Runner).o28 = function (count) {
+protoOf(Runner).x28 = function (count) {
   var tmp = this;
   // Inline function 'kotlin.Long.plus' call
-  var this_0 = this.k28_1;
-  tmp.k28_1 = add(this_0, fromInt(count));
-  if (compare(this.k28_1, new Long(6000000, 0)) > 0)
+  var this_0 = this.t28_1;
+  tmp.t28_1 = add(this_0, fromInt(count));
+  if (compare(this.t28_1, new Long(6000000, 0)) > 0)
     throw new RuleError('La regola \xE8 troppo pesante da calcolare.');
 };
-protoOf(Runner).p28 = function (count, $super) {
+protoOf(Runner).y28 = function (count, $super) {
   count = count === VOID ? 1 : count;
   var tmp;
   if ($super === VOID) {
-    this.o28(count);
+    this.x28(count);
     tmp = Unit_instance;
   } else {
-    tmp = $super.o28.call(this, count);
+    tmp = $super.x28.call(this, count);
   }
   return tmp;
 };
-protoOf(Runner).n28 = function (node, scope) {
-  this.p28();
+protoOf(Runner).w28 = function (node, scope) {
+  this.y28();
   var tmp;
   var tmp_0;
   var tmp_1;
@@ -13821,13 +14068,13 @@ protoOf(Runner).n28 = function (node, scope) {
     return node;
   if (node instanceof NArr) {
     // Inline function 'kotlin.collections.map' call
-    var this_0 = node.q28_1;
+    var this_0 = node.z28_1;
     // Inline function 'kotlin.collections.mapTo' call
     var destination = ArrayList_init_$Create$_0(collectionSizeOrDefault(this_0, 10));
     var _iterator__ex2g4s = this_0.i();
     while (_iterator__ex2g4s.j()) {
       var item = _iterator__ex2g4s.k();
-      var tmp$ret$2 = this.n28(item, scope);
+      var tmp$ret$2 = this.w28(item, scope);
       destination.h(tmp$ret$2);
     }
     return destination;
@@ -13843,7 +14090,7 @@ protoOf(Runner).n28 = function (node, scope) {
   var op = parsed.pe();
   var args = parsed.qe();
   var known = HashMap_init_$Create$();
-  var cal = this.j28_1;
+  var cal = this.s28_1;
   var dateArgs = get_DATE_ARGS().w1(op);
   var tmp_3;
   if (!(dateArgs == null)) {
@@ -13915,18 +14162,18 @@ protoOf(Runner).n28 = function (node, scope) {
         return null;
       throw new RuleError('Il dato \xAB' + field + "\xBB non c'\xE8 in Cartellino.");
     case 'day':
-      return cal.y26(run$text(known, this, scope, args, 0));
+      return cal.h27(run$text(known, this, scope, args, 0));
     case 'days':
-      return cal.a27(run$text(known, this, scope, args, 0), run$text(known, this, scope, args, 1));
+      return cal.j27(run$text(known, this, scope, args, 0), run$text(known, this, scope, args, 1));
     case 'periods':
-      return cal.c27(periodName(run$value(known, this, scope, args, 0)), run$text(known, this, scope, args, 1), run$text(known, this, scope, args, 2));
+      return cal.l27(periodName(run$value(known, this, scope, args, 0)), run$text(known, this, scope, args, 1), run$text(known, this, scope, args, 2));
     case 'history':
       var item_0 = scope.w1('item');
       if (!truthy(item_0))
         throw new RuleError('\xABhistory\xBB si usa solo dentro la condizione.');
       var kind = periodName(run$value(known, this, scope, args, 0));
       var end = lastDay_0(item_0);
-      return kind.equals(RulePeriod_DAY_getInstance()) ? cal.a27(cal.c26_1, end) : cal.c27(kind, cal.c26_1, end);
+      return kind.equals(RulePeriod_DAY_getInstance()) ? cal.j27(cal.l26_1, end) : cal.l27(kind, cal.l26_1, end);
     case 'recent':
       var item_1 = scope.w1('item');
       if (!truthy(item_1))
@@ -13944,22 +14191,22 @@ protoOf(Runner).n28 = function (node, scope) {
       if (end_0 == null)
         throw IllegalStateException_init_$Create$('Cannot read properties of undefined');
       if (kind_0.equals(RulePeriod_DAY_getInstance()))
-        return cal.a27(shift(end_0, 1 - count | 0), end_0);
+        return cal.j27(shift(end_0, 1 - count | 0), end_0);
       var span = kind_0.equals(RulePeriod_YEAR_getInstance()) ? 366 : kind_0.equals(RulePeriod_MONTH_getInstance()) ? 31 : 7;
-      return takeLast(cal.c27(kind_0, shift(end_0, imul(-span | 0, count)), end_0), count);
+      return takeLast(cal.l27(kind_0, shift(end_0, imul(-span | 0, count)), end_0), count);
     case 'ledger':
-      return cal.i27(run$text(known, this, scope, args, 0), run$text(known, this, scope, args, 1));
+      return cal.r27(run$text(known, this, scope, args, 0), run$text(known, this, scope, args, 1));
     case 'named':
       var tmp_7 = run$text(known, this, scope, args, 0);
       var tmp_8 = run$text(known, this, scope, args, 1);
       var tmp2_elvis_lhs = run$value(known, this, scope, args, 2);
-      return cal.k27(tmp_7, tmp_8, jsStringOf(tmp2_elvis_lhs == null ? '' : tmp2_elvis_lhs));
+      return cal.t27(tmp_7, tmp_8, jsStringOf(tmp2_elvis_lhs == null ? '' : tmp2_elvis_lhs));
     case 'quota':
-      return cal.m27(numberToInt(jsRound_0(run$num(known, this, scope, args, 0))));
+      return cal.v27(numberToInt(jsRound_0(run$num(known, this, scope, args, 0))));
     case 'balance':
-      return cal.n27(numberToInt(jsRound_0(run$num(known, this, scope, args, 0))), args.l() > 1 ? numberToInt(jsRound_0(run$num(known, this, scope, args, 1))) : null);
+      return cal.w27(numberToInt(jsRound_0(run$num(known, this, scope, args, 0))), args.l() > 1 ? numberToInt(jsRound_0(run$num(known, this, scope, args, 1))) : null);
     case 'comporto':
-      return cal.o27(run$text(known, this, scope, args, 0));
+      return cal.x27(run$text(known, this, scope, args, 0));
     case 'congedo':
       var tmp_9 = run$text(known, this, scope, args, 0);
       var tmp_10;
@@ -13979,7 +14226,7 @@ protoOf(Runner).n28 = function (node, scope) {
         tmp_10 = null;
       }
 
-      return cal.q27(tmp_9, tmp_10);
+      return cal.z27(tmp_9, tmp_10);
     case 'malattiaFiglio':
       var tmp_12 = run$text(known, this, scope, args, 0);
       var tmp_13;
@@ -13999,7 +14246,7 @@ protoOf(Runner).n28 = function (node, scope) {
         tmp_13 = null;
       }
 
-      return cal.p27(tmp_12, tmp_13);
+      return cal.y27(tmp_12, tmp_13);
     case 'let':
       var bindings = run$arg(args, 0);
       if (!(bindings instanceof NObj))
@@ -14007,7 +14254,7 @@ protoOf(Runner).n28 = function (node, scope) {
       var inner = LinkedHashMap_init_$Create$_1(scope);
       // Inline function 'kotlin.collections.iterator' call
 
-      var _iterator__ex2g4s_2 = bindings.r28_1.w().i();
+      var _iterator__ex2g4s_2 = bindings.a29_1.w().i();
       while (_iterator__ex2g4s_2.j()) {
         var _destruct__k2r9zo = _iterator__ex2g4s_2.k();
         // Inline function 'kotlin.collections.component1' call
@@ -14015,11 +14262,11 @@ protoOf(Runner).n28 = function (node, scope) {
         // Inline function 'kotlin.collections.component2' call
         var expr = _destruct__k2r9zo.y();
         // Inline function 'kotlin.collections.set' call
-        var value = this.n28(expr, inner);
+        var value = this.w28(expr, inner);
         inner.f2(name_1, value);
       }
 
-      return this.n28(run$arg(args, 1), inner);
+      return this.w28(run$arg(args, 1), inner);
     case 'if':
       return truthy(run$value(known, this, scope, args, 0)) ? run$value(known, this, scope, args, 1) : run$value(known, this, scope, args, 2);
     case 'and':
@@ -14323,7 +14570,7 @@ protoOf(Runner).n28 = function (node, scope) {
     case 'next':
     case 'previous':
       var test = tester(this, args, 2, scope);
-      var _iterator__ex2g4s_7 = cal.z26(run$text(known, this, scope, args, 0), op === 'next').i();
+      var _iterator__ex2g4s_7 = cal.i27(run$text(known, this, scope, args, 0), op === 'next').i();
       while (_iterator__ex2g4s_7.j()) {
         var day = _iterator__ex2g4s_7.k();
         if (truthy(test(day)))
@@ -14361,7 +14608,7 @@ protoOf(Runner).n28 = function (node, scope) {
           $l$loop_0: do {
             var i_3 = inductionVariable_6;
             inductionVariable_6 = inductionVariable_6 + -1 | 0;
-            this.p28();
+            this.y28();
             if (!(skip == null) && truthy(skip(list_0.m(i_3))))
               continue $l$loop_0;
             if (!truthy(hit(list_0.m(i_3))))
@@ -14377,7 +14624,7 @@ protoOf(Runner).n28 = function (node, scope) {
       var _iterator__ex2g4s_8 = list_0.i();
       $l$loop_1: while (_iterator__ex2g4s_8.j()) {
         var item_8 = _iterator__ex2g4s_8.k();
-        this.p28();
+        this.y28();
         if (!(skip == null) && truthy(skip(item_8)))
           continue $l$loop_1;
         run = truthy(hit(item_8)) ? run + 1 | 0 : 0;
@@ -14405,9 +14652,9 @@ protoOf(Runner).n28 = function (node, scope) {
       var a_3 = isoDay_0(run$text(known, this, scope, args, 0));
       return a_3 == null || b_4 == null ? NaN : toNumber(subtract(b_4.x1m(), a_3.x1m()));
     case 'startOf':
-      return startOf_0(periodName(run$value(known, this, scope, args, 0)).k25_1, run$text(known, this, scope, args, 1));
+      return startOf_0(periodName(run$value(known, this, scope, args, 0)).t25_1, run$text(known, this, scope, args, 1));
     case 'endOf':
-      return endOf_0(periodName(run$value(known, this, scope, args, 0)).k25_1, run$text(known, this, scope, args, 1));
+      return endOf_0(periodName(run$value(known, this, scope, args, 0)).t25_1, run$text(known, this, scope, args, 1));
     case 'weekday':
       return weekdayOf_0(run$text(known, this, scope, args, 0));
     case 'hours':
@@ -14422,7 +14669,7 @@ protoOf(Runner).n28 = function (node, scope) {
     case 'duration':
       return hoursText(run$num(known, this, scope, args, 0));
     case 'inDays':
-      return daysText(run$num(known, this, scope, args, 0), cal.j27(args.l() > 1 ? run$text(known, this, scope, args, 1) : cal.v25_1.y24_1));
+      return daysText(run$num(known, this, scope, args, 0), cal.s27(args.l() > 1 ? run$text(known, this, scope, args, 1) : cal.e26_1.h25_1));
     case 'text':
       var tmp_24 = get_indices_0(args);
       return joinToString(tmp_24, '', VOID, VOID, VOID, VOID, Runner$run$lambda_8(known, this, scope, args));
@@ -14437,7 +14684,7 @@ protoOf(Runner).n28 = function (node, scope) {
 
       var date = tmp_25;
       var day_0 = toDate(date);
-      return dateText(day_0, take_0(day_0, 4) === take_0(cal.v25_1.y24_1, 4));
+      return dateText(day_0, take_0(day_0, 4) === take_0(cal.e26_1.h25_1, 4));
     default:
       throw new RuleError("L'operazione \xAB" + op + '\xBB non esiste.');
   }
@@ -14582,34 +14829,34 @@ function nodeProblems(node, names) {
   return distinct(problems);
 }
 function Ident(o) {
-  this.s28_1 = o;
+  this.b29_1 = o;
 }
 protoOf(Ident).equals = function (other) {
   var tmp;
   if (other instanceof Ident) {
-    tmp = other.s28_1 === this.s28_1;
+    tmp = other.b29_1 === this.b29_1;
   } else {
     tmp = false;
   }
   return tmp;
 };
 protoOf(Ident).hashCode = function () {
-  return hashCode(this.s28_1);
+  return hashCode(this.b29_1);
 };
 function RuleError(message) {
   Exception_init_$Init$(message, this);
   captureStack(this, RuleError);
 }
 function NArr(items) {
-  this.q28_1 = items;
+  this.z28_1 = items;
 }
 function opOf(node) {
   _init_properties_Regole_kt__plhv2k();
   if (!(node instanceof NObj))
     return null;
-  if (!(node.r28_1.l() === 1))
+  if (!(node.a29_1.l() === 1))
     return null;
-  var _destruct__k2r9zo = first(node.r28_1.w());
+  var _destruct__k2r9zo = first(node.a29_1.w());
   // Inline function 'kotlin.collections.component1' call
   var key = _destruct__k2r9zo.x();
   // Inline function 'kotlin.collections.component2' call
@@ -14618,7 +14865,7 @@ function opOf(node) {
   var op = tmp0_elvis_lhs == null ? key : tmp0_elvis_lhs;
   var tmp;
   if (value instanceof NArr) {
-    tmp = value.q28_1;
+    tmp = value.z28_1;
   } else {
     tmp = listOf_0(value);
   }
@@ -14727,7 +14974,7 @@ function jsStringOf(value) {
               tmp = joinToString(value, ',', VOID, VOID, VOID, VOID, jsStringOf$lambda);
             } else {
               if (value instanceof NArr) {
-                tmp = joinToString(value.q28_1, ',', VOID, VOID, VOID, VOID, jsStringOf$lambda_0);
+                tmp = joinToString(value.z28_1, ',', VOID, VOID, VOID, VOID, jsStringOf$lambda_0);
               } else {
                 tmp = '[object Object]';
               }
@@ -14813,7 +15060,7 @@ function periodName(value) {
   _init_properties_Regole_kt__plhv2k();
   var tmp;
   if (!(value == null) ? typeof value === 'string' : false) {
-    tmp = Companion_instance_3.h25(value);
+    tmp = Companion_instance_3.q25(value);
   } else {
     tmp = null;
   }
@@ -14830,13 +15077,13 @@ function lastDay_0(item) {
   _init_properties_Regole_kt__plhv2k();
   var tmp;
   if (item instanceof PeriodView) {
-    tmp = item.f27_1;
+    tmp = item.o27_1;
   } else {
     if (item instanceof DayView) {
-      tmp = item.g28_1;
+      tmp = item.p28_1;
     } else {
       if (item instanceof Rec) {
-        var tmp_0 = item.l27_1.w1('date');
+        var tmp_0 = item.u27_1.w1('date');
         tmp = (!(tmp_0 == null) ? typeof tmp_0 === 'string' : false) ? tmp_0 : null;
       } else {
         tmp = null;
@@ -14846,7 +15093,7 @@ function lastDay_0(item) {
   return tmp;
 }
 function NObj(map) {
-  this.r28_1 = map;
+  this.a29_1 = map;
 }
 function strictEquals(a, b) {
   _init_properties_Regole_kt__plhv2k();
@@ -14941,7 +15188,7 @@ function itemsOf(value) {
   if (!(value == null) ? isInterface(value, KtList) : false)
     return value;
   if (value instanceof PeriodView)
-    return value.g27_1;
+    return value.p27_1;
   throw new RuleError('Qui serve un elenco di giorni o di periodi.');
 }
 function hoursText(minutes) {
@@ -15039,7 +15286,7 @@ function collectVars(node, vars, bound) {
   bound = bound === VOID ? emptySet() : bound;
   _init_properties_Regole_kt__plhv2k();
   if (node instanceof NArr) {
-    var _iterator__ex2g4s = node.q28_1.i();
+    var _iterator__ex2g4s = node.z28_1.i();
     while (_iterator__ex2g4s.j()) {
       var item = _iterator__ex2g4s.k();
       collectVars(item, vars, bound);
@@ -15120,7 +15367,7 @@ function collectVars(node, vars, bound) {
     var inner = LinkedHashSet_init_$Create$_0(bound);
     if (first instanceof NObj) {
       // Inline function 'kotlin.collections.iterator' call
-      var _iterator__ex2g4s_0 = first.r28_1.w().i();
+      var _iterator__ex2g4s_0 = first.a29_1.w().i();
       while (_iterator__ex2g4s_0.j()) {
         var _destruct__k2r9zo_0 = _iterator__ex2g4s_0.k();
         // Inline function 'kotlin.collections.component1' call
@@ -15138,7 +15385,7 @@ function collectVars(node, vars, bound) {
     if (first instanceof NArr) {
       // Inline function 'kotlin.collections.forEachIndexed' call
       var index = 0;
-      var _iterator__ex2g4s_1 = first.q28_1.i();
+      var _iterator__ex2g4s_1 = first.z28_1.i();
       while (_iterator__ex2g4s_1.j()) {
         var item_0 = _iterator__ex2g4s_1.k();
         var _unary__edvuaz = index;
@@ -15155,7 +15402,7 @@ function collectVars(node, vars, bound) {
   }
   var tmp_7;
   var tmp1_safe_receiver = get_RULE_OPS().w1(op);
-  if ((tmp1_safe_receiver == null ? null : tmp1_safe_receiver.d25_1) === true) {
+  if ((tmp1_safe_receiver == null ? null : tmp1_safe_receiver.m25_1) === true) {
     tmp_7 = args.l() >= 3;
   } else {
     tmp_7 = false;
@@ -15254,12 +15501,12 @@ function comparedField(args) {
     var tmp;
     if (side instanceof NObj) {
       // Inline function 'kotlin.collections.isNotEmpty' call
-      tmp = !side.r28_1.r();
+      tmp = !side.a29_1.r();
     } else {
       tmp = false;
     }
     if (tmp) {
-      var _destruct__k2r9zo = first(side.r28_1.w());
+      var _destruct__k2r9zo = first(side.a29_1.w());
       // Inline function 'kotlin.collections.component1' call
       var key = _destruct__k2r9zo.x();
       // Inline function 'kotlin.collections.component2' call
@@ -15272,7 +15519,7 @@ function comparedField(args) {
       }
       if (tmp_0) {
         // Inline function 'kotlin.collections.getOrElse' call
-        var this_0 = value.q28_1;
+        var this_0 = value.z28_1;
         var tmp_1;
         if (0 <= 1 ? 1 < this_0.l() : false) {
           tmp_1 = this_0.m(1);
@@ -15310,7 +15557,7 @@ function aliasValue(value, field) {
   } else {
     if (value instanceof NArr) {
       // Inline function 'kotlin.collections.map' call
-      var this_0 = value.q28_1;
+      var this_0 = value.z28_1;
       // Inline function 'kotlin.collections.mapTo' call
       var destination = ArrayList_init_$Create$_0(collectionSizeOrDefault(this_0, 10));
       var _iterator__ex2g4s = this_0.i();
@@ -15330,13 +15577,13 @@ function recordOf_0(target) {
   _init_properties_Regole_kt__plhv2k();
   var tmp;
   if (target instanceof DayView) {
-    tmp = target.h28_1;
+    tmp = target.q28_1;
   } else {
     if (target instanceof PeriodView) {
-      tmp = target.i28();
+      tmp = target.r28();
     } else {
       if (target instanceof Rec) {
-        tmp = target.l27_1;
+        tmp = target.u27_1;
       } else {
         tmp = null;
       }
@@ -15413,7 +15660,7 @@ function nodeProblems$walk(problems, node, names) {
   if (tmp)
     return Unit_instance;
   if (node instanceof NArr) {
-    var _iterator__ex2g4s = node.q28_1.i();
+    var _iterator__ex2g4s = node.z28_1.i();
     while (_iterator__ex2g4s.j()) {
       var item = _iterator__ex2g4s.k();
       nodeProblems$walk(problems, item, names);
@@ -15442,9 +15689,9 @@ function nodeProblems$walk(problems, node, names) {
     problems.h(element_0);
     return Unit_instance;
   }
-  if (args.l() < spec.b25_1 || args.l() > spec.c25_1) {
-    var want = spec.b25_1 === spec.c25_1 ? '' + spec.b25_1 : spec.c25_1 >= 99 ? 'almeno ' + spec.b25_1 : 'da ' + spec.b25_1 + ' a ' + spec.c25_1;
-    var shape = get_LETTER_START().vb(op) ? spec.d25_1 ? ' (si scrive ' + op + '(elenco, d, condizione))' : '' : spec.b25_1 === 2 && spec.c25_1 === 2 ? ' (si scrive a ' + op + ' b, con un solo valore per lato)' : '';
+  if (args.l() < spec.k25_1 || args.l() > spec.l25_1) {
+    var want = spec.k25_1 === spec.l25_1 ? '' + spec.k25_1 : spec.l25_1 >= 99 ? 'almeno ' + spec.k25_1 : 'da ' + spec.k25_1 + ' a ' + spec.l25_1;
+    var shape = get_LETTER_START().vb(op) ? spec.m25_1 ? ' (si scrive ' + op + '(elenco, d, condizione))' : '' : spec.k25_1 === 2 && spec.l25_1 === 2 ? ' (si scrive a ' + op + ' b, con un solo valore per lato)' : '';
     // Inline function 'kotlin.collections.plusAssign' call
     var element_1 = '\xAB' + op + '\xBB vuole ' + want + ' parti e qui ne ha ' + args.l() + shape + '.';
     problems.h(element_1);
@@ -15486,7 +15733,7 @@ function nodeProblems$walk(problems, node, names) {
       var element_2 = _iterator__ex2g4s_1.k();
       var tmp_4;
       if (element_2 instanceof NArr) {
-        tmp_4 = element_2.q28_1;
+        tmp_4 = element_2.z28_1;
       } else {
         tmp_4 = listOf_0(element_2);
       }
@@ -15597,7 +15844,7 @@ function nodeProblems$walk(problems, node, names) {
     var inner = LinkedHashSet_init_$Create$_0(names);
     if (first_0 instanceof NObj) {
       // Inline function 'kotlin.collections.iterator' call
-      var _iterator__ex2g4s_3 = first_0.r28_1.w().i();
+      var _iterator__ex2g4s_3 = first_0.a29_1.w().i();
       while (_iterator__ex2g4s_3.j()) {
         var _destruct__k2r9zo = _iterator__ex2g4s_3.k();
         // Inline function 'kotlin.collections.component1' call
@@ -15624,7 +15871,7 @@ function nodeProblems$walk(problems, node, names) {
     nodeProblems$walk(problems, tmp$ret$29, inner);
     return Unit_instance;
   }
-  if (spec.d25_1 && args.l() >= 3) {
+  if (spec.m25_1 && args.l() >= 3) {
     nodeProblems$walk(problems, args.m(0), names);
     var tmp_15 = args.m(1);
     if (!(!(tmp_15 == null) ? typeof tmp_15 === 'string' : false)) {
@@ -15689,7 +15936,7 @@ function _init_properties_Regole_kt__plhv2k() {
     var _iterator__ex2g4s = this_0.i();
     while (_iterator__ex2g4s.j()) {
       var item = _iterator__ex2g4s.k();
-      var tmp$ret$2 = item.k25_1;
+      var tmp$ret$2 = item.t25_1;
       destination.h(tmp$ret$2);
     }
     PERIODS = destination;
@@ -15783,23 +16030,23 @@ function parseJsonText(value) {
 }
 function SummaryLayout(items, at) {
   at = at === VOID ? null : at;
-  this.t28_1 = items;
-  this.u28_1 = at;
+  this.c29_1 = items;
+  this.d29_1 = at;
 }
-protoOf(SummaryLayout).v28 = function (items, at) {
+protoOf(SummaryLayout).e29 = function (items, at) {
   return new SummaryLayout(items, at);
 };
-protoOf(SummaryLayout).w28 = function (items, at, $super) {
-  items = items === VOID ? this.t28_1 : items;
-  at = at === VOID ? this.u28_1 : at;
-  return $super === VOID ? this.v28(items, at) : $super.v28.call(this, items, at);
+protoOf(SummaryLayout).f29 = function (items, at, $super) {
+  items = items === VOID ? this.c29_1 : items;
+  at = at === VOID ? this.d29_1 : at;
+  return $super === VOID ? this.e29(items, at) : $super.e29.call(this, items, at);
 };
 protoOf(SummaryLayout).toString = function () {
-  return 'SummaryLayout(items=' + toString_1(this.t28_1) + ', at=' + this.u28_1 + ')';
+  return 'SummaryLayout(items=' + toString_1(this.c29_1) + ', at=' + this.d29_1 + ')';
 };
 protoOf(SummaryLayout).hashCode = function () {
-  var result = hashCode(this.t28_1);
-  result = imul(result, 31) + (this.u28_1 == null ? 0 : getStringHashCode(this.u28_1)) | 0;
+  var result = hashCode(this.c29_1);
+  result = imul(result, 31) + (this.d29_1 == null ? 0 : getStringHashCode(this.d29_1)) | 0;
   return result;
 };
 protoOf(SummaryLayout).equals = function (other) {
@@ -15807,9 +16054,9 @@ protoOf(SummaryLayout).equals = function (other) {
     return true;
   if (!(other instanceof SummaryLayout))
     return false;
-  if (!equals(this.t28_1, other.t28_1))
+  if (!equals(this.c29_1, other.c29_1))
     return false;
-  if (!(this.u28_1 == other.u28_1))
+  if (!(this.d29_1 == other.d29_1))
     return false;
   return true;
 };
@@ -15881,11 +16128,11 @@ function readSummaryLayout(value) {
           }
           tmp_5 = tmp_6;
         }
-        next = tmp_3.h29(VOID, VOID, VOID, VOID, VOID, VOID, hue, chroma, tmp_4, tmp_5);
+        next = tmp_3.q29(VOID, VOID, VOID, VOID, VOID, VOID, hue, chroma, tmp_4, tmp_5);
       } else {
         var color = intero_0(item.lc('color'));
         if (!(color == null) && color >= 1 && color <= 10)
-          next = next.h29(VOID, VOID, VOID, VOID, VOID, numberToInt(color));
+          next = next.q29(VOID, VOID, VOID, VOID, VOID, numberToInt(color));
       }
       // Inline function 'kotlin.collections.plusAssign' call
       var element = next;
@@ -15905,47 +16152,47 @@ function SummaryItem(id, off, half, side, alone, color, hue, chroma, tone, vivid
   chroma = chroma === VOID ? null : chroma;
   tone = tone === VOID ? null : tone;
   vivid = vivid === VOID ? null : vivid;
-  this.x28_1 = id;
-  this.y28_1 = off;
-  this.z28_1 = half;
-  this.a29_1 = side;
-  this.b29_1 = alone;
-  this.c29_1 = color;
-  this.d29_1 = hue;
-  this.e29_1 = chroma;
-  this.f29_1 = tone;
-  this.g29_1 = vivid;
+  this.g29_1 = id;
+  this.h29_1 = off;
+  this.i29_1 = half;
+  this.j29_1 = side;
+  this.k29_1 = alone;
+  this.l29_1 = color;
+  this.m29_1 = hue;
+  this.n29_1 = chroma;
+  this.o29_1 = tone;
+  this.p29_1 = vivid;
 }
-protoOf(SummaryItem).i29 = function (id, off, half, side, alone, color, hue, chroma, tone, vivid) {
+protoOf(SummaryItem).r29 = function (id, off, half, side, alone, color, hue, chroma, tone, vivid) {
   return new SummaryItem(id, off, half, side, alone, color, hue, chroma, tone, vivid);
 };
-protoOf(SummaryItem).h29 = function (id, off, half, side, alone, color, hue, chroma, tone, vivid, $super) {
-  id = id === VOID ? this.x28_1 : id;
-  off = off === VOID ? this.y28_1 : off;
-  half = half === VOID ? this.z28_1 : half;
-  side = side === VOID ? this.a29_1 : side;
-  alone = alone === VOID ? this.b29_1 : alone;
-  color = color === VOID ? this.c29_1 : color;
-  hue = hue === VOID ? this.d29_1 : hue;
-  chroma = chroma === VOID ? this.e29_1 : chroma;
-  tone = tone === VOID ? this.f29_1 : tone;
-  vivid = vivid === VOID ? this.g29_1 : vivid;
-  return $super === VOID ? this.i29(id, off, half, side, alone, color, hue, chroma, tone, vivid) : $super.i29.call(this, id, off, half, side, alone, color, hue, chroma, tone, vivid);
+protoOf(SummaryItem).q29 = function (id, off, half, side, alone, color, hue, chroma, tone, vivid, $super) {
+  id = id === VOID ? this.g29_1 : id;
+  off = off === VOID ? this.h29_1 : off;
+  half = half === VOID ? this.i29_1 : half;
+  side = side === VOID ? this.j29_1 : side;
+  alone = alone === VOID ? this.k29_1 : alone;
+  color = color === VOID ? this.l29_1 : color;
+  hue = hue === VOID ? this.m29_1 : hue;
+  chroma = chroma === VOID ? this.n29_1 : chroma;
+  tone = tone === VOID ? this.o29_1 : tone;
+  vivid = vivid === VOID ? this.p29_1 : vivid;
+  return $super === VOID ? this.r29(id, off, half, side, alone, color, hue, chroma, tone, vivid) : $super.r29.call(this, id, off, half, side, alone, color, hue, chroma, tone, vivid);
 };
 protoOf(SummaryItem).toString = function () {
-  return 'SummaryItem(id=' + this.x28_1 + ', off=' + this.y28_1 + ', half=' + this.z28_1 + ', side=' + this.a29_1 + ', alone=' + this.b29_1 + ', color=' + this.c29_1 + ', hue=' + this.d29_1 + ', chroma=' + this.e29_1 + ', tone=' + this.f29_1 + ', vivid=' + this.g29_1 + ')';
+  return 'SummaryItem(id=' + this.g29_1 + ', off=' + this.h29_1 + ', half=' + this.i29_1 + ', side=' + this.j29_1 + ', alone=' + this.k29_1 + ', color=' + this.l29_1 + ', hue=' + this.m29_1 + ', chroma=' + this.n29_1 + ', tone=' + this.o29_1 + ', vivid=' + this.p29_1 + ')';
 };
 protoOf(SummaryItem).hashCode = function () {
-  var result = getStringHashCode(this.x28_1);
-  result = imul(result, 31) + getBooleanHashCode(this.y28_1) | 0;
-  result = imul(result, 31) + getBooleanHashCode(this.z28_1) | 0;
-  result = imul(result, 31) + (this.a29_1 == null ? 0 : getStringHashCode(this.a29_1)) | 0;
-  result = imul(result, 31) + getBooleanHashCode(this.b29_1) | 0;
-  result = imul(result, 31) + (this.c29_1 == null ? 0 : this.c29_1) | 0;
-  result = imul(result, 31) + (this.d29_1 == null ? 0 : this.d29_1) | 0;
-  result = imul(result, 31) + (this.e29_1 == null ? 0 : this.e29_1) | 0;
-  result = imul(result, 31) + (this.f29_1 == null ? 0 : this.f29_1) | 0;
-  result = imul(result, 31) + (this.g29_1 == null ? 0 : this.g29_1) | 0;
+  var result = getStringHashCode(this.g29_1);
+  result = imul(result, 31) + getBooleanHashCode(this.h29_1) | 0;
+  result = imul(result, 31) + getBooleanHashCode(this.i29_1) | 0;
+  result = imul(result, 31) + (this.j29_1 == null ? 0 : getStringHashCode(this.j29_1)) | 0;
+  result = imul(result, 31) + getBooleanHashCode(this.k29_1) | 0;
+  result = imul(result, 31) + (this.l29_1 == null ? 0 : this.l29_1) | 0;
+  result = imul(result, 31) + (this.m29_1 == null ? 0 : this.m29_1) | 0;
+  result = imul(result, 31) + (this.n29_1 == null ? 0 : this.n29_1) | 0;
+  result = imul(result, 31) + (this.o29_1 == null ? 0 : this.o29_1) | 0;
+  result = imul(result, 31) + (this.p29_1 == null ? 0 : this.p29_1) | 0;
   return result;
 };
 protoOf(SummaryItem).equals = function (other) {
@@ -15953,25 +16200,25 @@ protoOf(SummaryItem).equals = function (other) {
     return true;
   if (!(other instanceof SummaryItem))
     return false;
-  if (!(this.x28_1 === other.x28_1))
+  if (!(this.g29_1 === other.g29_1))
     return false;
-  if (!(this.y28_1 === other.y28_1))
+  if (!(this.h29_1 === other.h29_1))
     return false;
-  if (!(this.z28_1 === other.z28_1))
+  if (!(this.i29_1 === other.i29_1))
     return false;
-  if (!(this.a29_1 == other.a29_1))
+  if (!(this.j29_1 == other.j29_1))
     return false;
-  if (!(this.b29_1 === other.b29_1))
+  if (!(this.k29_1 === other.k29_1))
     return false;
-  if (!(this.c29_1 == other.c29_1))
+  if (!(this.l29_1 == other.l29_1))
     return false;
-  if (!(this.d29_1 == other.d29_1))
+  if (!(this.m29_1 == other.m29_1))
     return false;
-  if (!(this.e29_1 == other.e29_1))
+  if (!(this.n29_1 == other.n29_1))
     return false;
-  if (!(this.f29_1 == other.f29_1))
+  if (!(this.o29_1 == other.o29_1))
     return false;
-  if (!(this.g29_1 == other.g29_1))
+  if (!(this.p29_1 == other.p29_1))
     return false;
   return true;
 };
@@ -15987,11 +16234,11 @@ var StatsPane_MESE_instance;
 var StatsPane_ANNO_instance;
 function StatsPane(name, ordinal, id) {
   Enum.call(this, name, ordinal);
-  this.l29_1 = id;
+  this.u29_1 = id;
 }
 function copyLayout(layout) {
   _init_properties_Riquadri_kt__d6gtyj();
-  return layout.w28(toList(layout.t28_1));
+  return layout.f29(toList(layout.c29_1));
 }
 function testo_0(_this__u8e3s4) {
   _init_properties_Riquadri_kt__d6gtyj();
@@ -16123,14 +16370,14 @@ function intero_0(_this__u8e3s4) {
 }
 function assistantItem(layout) {
   _init_properties_Riquadri_kt__d6gtyj();
-  var tmp0 = layout.t28_1;
+  var tmp0 = layout.c29_1;
   var tmp$ret$0;
   $l$block: {
     // Inline function 'kotlin.collections.firstOrNull' call
     var _iterator__ex2g4s = tmp0.i();
     while (_iterator__ex2g4s.j()) {
       var element = _iterator__ex2g4s.k();
-      if (element.x28_1 === 'assistente') {
+      if (element.g29_1 === 'assistente') {
         tmp$ret$0 = element;
         break $l$block;
       }
@@ -16326,7 +16573,7 @@ function jsDateParse(text) {
     tmp_6 = false;
   }
   if (tmp_6)
-    return timeClip(OraLocale_getInstance().r24(date.j1b_1, date.m1b().j2_1, date.k1b_1, hour, minute) + second * 1000.0 + ms);
+    return timeClip(OraLocale_getInstance().a25(date.j1b_1, date.m1b().j2_1, date.k1b_1, hour, minute) + second * 1000.0 + ms);
   // Inline function 'kotlin.Long.times' call
   var this_7 = date.x1m();
   var utc = toNumber(this_7) * 8.64E7 + hour * 3600000.0 + minute * 60000.0 + second * 1000.0 + ms;
@@ -16369,9 +16616,9 @@ function _init_properties_DataJs_kt__8o7otv() {
 }
 function OraLocale() {
   OraLocale_instance = this;
-  this.n22_1 = Companion_getInstance_1().p1n();
+  this.w22_1 = Companion_getInstance_1().p1n();
 }
-protoOf(OraLocale).r24 = function (year, monthIndex, day, hours, minutes) {
+protoOf(OraLocale).a25 = function (year, monthIndex, day, hours, minutes) {
   var y = (0 <= year ? year <= 99 : false) ? 1900 + year | 0 : year;
   var date = plus_2(plus_2(LocalDate_init_$Create$(y, 1, 1), DatePeriod_init_$Create$(VOID, monthIndex)), DatePeriod_init_$Create$(VOID, VOID, day - 1 | 0));
   // Inline function 'kotlin.math.floor' call
@@ -16382,15 +16629,15 @@ protoOf(OraLocale).r24 = function (year, monthIndex, day, hours, minutes) {
   var r = (imul(hours, 60) + minutes | 0) % 1440 | 0;
   var within = r + (1440 & ((r ^ 1440) & (r | (-r | 0))) >> 31) | 0;
   var local = new LocalDateTime(plus_2(date, DatePeriod_init_$Create$(VOID, VOID, extraDays)), LocalTime_init_$Create$(within / 60 | 0, within % 60 | 0));
-  return toNumber(toInstant(local, this.n22_1).li());
+  return toNumber(toInstant(local, this.w22_1).li());
 };
-protoOf(OraLocale).q24 = function (year, monthIndex, day, hours, minutes, $super) {
+protoOf(OraLocale).z24 = function (year, monthIndex, day, hours, minutes, $super) {
   hours = hours === VOID ? 0 : hours;
   minutes = minutes === VOID ? 0 : minutes;
-  return $super === VOID ? this.r24(year, monthIndex, day, hours, minutes) : $super.r24.call(this, year, monthIndex, day, hours, minutes);
+  return $super === VOID ? this.a25(year, monthIndex, day, hours, minutes) : $super.a25.call(this, year, monthIndex, day, hours, minutes);
 };
-protoOf(OraLocale).o22 = function (ms) {
-  var local = toLocalDateTime(Companion_getInstance().di(numberToLong(ms)), this.n22_1);
+protoOf(OraLocale).x22 = function (ms) {
+  var local = toLocalDateTime(Companion_getInstance().di(numberToLong(ms)), this.w22_1);
   return new Campi(local.i1b(), local.m1b().j2_1, local.c1b(), local.p1d(), local.j1d(), get_isoDayNumber(local.e1b()));
 };
 var OraLocale_instance;
@@ -16400,23 +16647,23 @@ function OraLocale_getInstance() {
   return OraLocale_instance;
 }
 function Campi(year, monthIndex, day, hours, minutes, isoWeekday) {
-  this.p22_1 = year;
-  this.q22_1 = monthIndex;
-  this.r22_1 = day;
-  this.s22_1 = hours;
-  this.t22_1 = minutes;
-  this.u22_1 = isoWeekday;
+  this.y22_1 = year;
+  this.z22_1 = monthIndex;
+  this.a23_1 = day;
+  this.b23_1 = hours;
+  this.c23_1 = minutes;
+  this.d23_1 = isoWeekday;
 }
 protoOf(Campi).toString = function () {
-  return 'Campi(year=' + this.p22_1 + ', monthIndex=' + this.q22_1 + ', day=' + this.r22_1 + ', hours=' + this.s22_1 + ', minutes=' + this.t22_1 + ', isoWeekday=' + this.u22_1 + ')';
+  return 'Campi(year=' + this.y22_1 + ', monthIndex=' + this.z22_1 + ', day=' + this.a23_1 + ', hours=' + this.b23_1 + ', minutes=' + this.c23_1 + ', isoWeekday=' + this.d23_1 + ')';
 };
 protoOf(Campi).hashCode = function () {
-  var result = this.p22_1;
-  result = imul(result, 31) + this.q22_1 | 0;
-  result = imul(result, 31) + this.r22_1 | 0;
-  result = imul(result, 31) + this.s22_1 | 0;
-  result = imul(result, 31) + this.t22_1 | 0;
-  result = imul(result, 31) + this.u22_1 | 0;
+  var result = this.y22_1;
+  result = imul(result, 31) + this.z22_1 | 0;
+  result = imul(result, 31) + this.a23_1 | 0;
+  result = imul(result, 31) + this.b23_1 | 0;
+  result = imul(result, 31) + this.c23_1 | 0;
+  result = imul(result, 31) + this.d23_1 | 0;
   return result;
 };
 protoOf(Campi).equals = function (other) {
@@ -16424,17 +16671,17 @@ protoOf(Campi).equals = function (other) {
     return true;
   if (!(other instanceof Campi))
     return false;
-  if (!(this.p22_1 === other.p22_1))
+  if (!(this.y22_1 === other.y22_1))
     return false;
-  if (!(this.q22_1 === other.q22_1))
+  if (!(this.z22_1 === other.z22_1))
     return false;
-  if (!(this.r22_1 === other.r22_1))
+  if (!(this.a23_1 === other.a23_1))
     return false;
-  if (!(this.s22_1 === other.s22_1))
+  if (!(this.b23_1 === other.b23_1))
     return false;
-  if (!(this.t22_1 === other.t22_1))
+  if (!(this.c23_1 === other.c23_1))
     return false;
-  if (!(this.u22_1 === other.u22_1))
+  if (!(this.d23_1 === other.d23_1))
     return false;
   return true;
 };
@@ -16497,12 +16744,15 @@ export {
   netWorkedMinutes as netWorkedMinutes3co8ln5oq1x7v,
   overtimeMinutes as overtimeMinutesi0fpp1xy03kg,
   realBreak as realBreak152eg3qdtcm8g,
+  rollingStart as rollingStart1czjg003d9ypt,
   sanitizeEntry as sanitizeEntry1yv7g42jxe7tc,
   sanitizeQuota as sanitizeQuota30k7yu7vhk9ge,
   shiftBand as shiftBand1ovmjlyunk5gc,
   splitNotes as splitNotes9290i2jpypcp,
   splitParts as splitParts26fvufkrxv3nb,
   summarize as summarize3220lwhd4sa2r,
+  unjustifiedMinutes as unjustifiedMinutes3953o35b5t3m1,
+  weeklyAverage as weeklyAverage3sjctf4vl3yvl,
   BalanceCount as BalanceCount3vsdtxp6vpii1,
   GreetingAlert as GreetingAlertx4nvmmbpanrd,
   GreetingBridge as GreetingBridge1hgo78l6k4e18,
@@ -16528,6 +16778,7 @@ export {
   readSummaryLayout as readSummaryLayout21rhpz3ggou72,
   giornoUtc as giornoUtc1wflqngwub0xr,
   jsDateParse as jsDateParse2nbqzrjjzoto9,
+  jsIsoString as jsIsoString37parvze0qybz,
   jsonParse as jsonParse3m1auisn2udfe,
   BalanceKey_BANCA_ORE_getInstance as BalanceKey_BANCA_ORE_getInstance10vj97upst9d0,
   BalanceKey_EX_FESTIVITA_getInstance as BalanceKey_EX_FESTIVITA_getInstance4uzhg287jzum,
