@@ -1,6 +1,0 @@
-/app/version.json
-  Access-Control-Allow-Origin: *
-  Cache-Control: no-cache
-/app/*.apk
-  Access-Control-Allow-Origin: *
-  Content-Type: application/vnd.android.package-archive
