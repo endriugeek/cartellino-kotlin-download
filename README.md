@@ -3,6 +3,6 @@
 Qui ci sono solo gli APK di prova di Cartellino Kotlin e il file `version.json`, che l'app legge per sapere se c'è
 una versione nuova. Il codice non è qui.
 
-- Ultima prova: [cartellino-kotlin-prova-25.apk](cartellino-kotlin-prova-25.apk)
+- Ultima prova: [cartellino-kotlin-prova-26.apk](cartellino-kotlin-prova-26.apk)
 
 È un'app separata da Cartellino: si installa accanto e non tocca i suoi dati.
